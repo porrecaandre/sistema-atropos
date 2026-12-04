@@ -28,7 +28,34 @@
   },
   "TRE-AM": {
    "nome": "TRE-AM",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-AM 1.127/2025)",
+     "red": true
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria TRE-AM 1.127/2025)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portaria TRE-AM 1.127/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria TRE-AM 1.127/2025)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (Portaria TRE-AM 1.127/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ]
   },
   "TRE-AP": {
    "nome": "TRE-AP",
@@ -220,16 +247,15 @@
     [
      9,
      5,
-     "Elevação do Amazonas (feriado estadual)"
+     "Elevação do Amazonas à categoria de Província (Portaria TRE-AM 1.127/2025)"
     ],
     [
      10,
      24,
-     "Aniversário de Manaus (feriado municipal)"
+     "Elevação de Manaus à categoria de Cidade (Portaria TRE-AM 1.127/2025)"
     ]
    ],
-   "conf": [],
-   "pendente": "Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."
+   "conf": []
   },
   {
    "id": "tre-ap",
