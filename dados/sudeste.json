@@ -1,0 +1,2679 @@
+{
+ "regiao": "sudeste",
+ "nome": "Sudeste",
+ "atualizado_em": "2026-12-04",
+ "verificado_em": "2026-12-04",
+ "tribunais": {
+  "TRF2": {
+   "nome": "TRF da 2ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portarias PRES/TRF2 843 e 844/2025)",
+     "red": true
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portarias PRES/TRF2 843 e 844/2025)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  },
+  "TRF3": {
+   "nome": "TRF da 3ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (calendário TRF3 2026)",
+     "red": true
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (calendário TRF3 2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (calendário TRF3 2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  },
+  "TRF6": {
+   "nome": "TRF da 6ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF6 1/2026)",
+     "red": true
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  }
+ },
+ "secoes": {
+  "RJ": {
+   "dias": {
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    },
+    "2026-06-29": {
+     "n": "Suspensão do expediente (Portaria PRES/TRF2 338/2026)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    }
+   }
+  }
+ },
+ "locais": [
+  {
+   "id": "mg-belohorizonte",
+   "nome": "Belo Horizonte",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-08-15": {
+     "n": "Assunção de Nossa Senhora (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-15",
+     "Assunção de Nossa Senhora (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-divinopolis",
+   "nome": "Divinópolis",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-06-01": {
+     "n": "São Firmino (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-01",
+     "São Firmino (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-governadorvaladares",
+   "nome": "Governador Valadares",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-01-30": {
+     "n": "Aniversário da cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-06-13": {
+     "n": "Padroeiro (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-30",
+     "Aniversário da cidade (provável)"
+    ],
+    [
+     "2027-06-13",
+     "Padroeiro (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-ipatinga",
+   "nome": "Ipatinga",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-04-29": {
+     "n": "Emancipação (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-08-15": {
+     "n": "Assunção (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-29",
+     "Emancipação (provável)"
+    ],
+    [
+     "2027-08-15",
+     "Assunção (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-ituiutaba",
+   "nome": "Ituiutaba",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-03-19": {
+     "n": "São José (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-08-15": {
+     "n": "N. Sra. da Abadia (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-09-16": {
+     "n": "Centenário do Município (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-03-19",
+     "São José (provável)"
+    ],
+    [
+     "2027-08-15",
+     "N. Sra. da Abadia (provável)"
+    ],
+    [
+     "2027-09-16",
+     "Centenário do Município (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-janauba",
+   "nome": "Janaúba",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-06-12": {
+     "n": "Sagrado Coração de Jesus (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-06-24": {
+     "n": "São João (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-12",
+     "Sagrado Coração de Jesus (provável)"
+    ],
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-juizdefora",
+   "nome": "Juiz de Fora",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-06-13": {
+     "n": "Santo Antônio (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-13",
+     "Santo Antônio (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-lavras",
+   "nome": "Lavras",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-07-26": {
+     "n": "Sant'Anna (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-10-13": {
+     "n": "Santo Eduardo (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-07-26",
+     "Sant'Anna (provável)"
+    ],
+    [
+     "2027-10-13",
+     "Santo Eduardo (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-manhuacu",
+   "nome": "Manhuaçu",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-08-10": {
+     "n": "São Lourenço (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-11-05": {
+     "n": "Aniversário da cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-10",
+     "São Lourenço (provável)"
+    ],
+    [
+     "2027-11-05",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-montesclaros",
+   "nome": "Montes Claros",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-07-03": {
+     "n": "Dia da Cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-07-03",
+     "Dia da Cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-muriae",
+   "nome": "Muriaé",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-06-29": {
+     "n": "São Paulo (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-09-06": {
+     "n": "Dia do Muriaeense (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-29",
+     "São Paulo (provável)"
+    ],
+    [
+     "2027-09-06",
+     "Dia do Muriaeense (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-paracatu",
+   "nome": "Paracatu",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-06-13": {
+     "n": "Santo Antônio (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-10-20": {
+     "n": "Data Magna (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-10-31": {
+     "n": "Reforma Protestante (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-13",
+     "Santo Antônio (provável)"
+    ],
+    [
+     "2027-10-20",
+     "Data Magna (provável)"
+    ],
+    [
+     "2027-10-31",
+     "Reforma Protestante (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-passos",
+   "nome": "Passos",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-05-14": {
+     "n": "Aniversário da cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-08-06": {
+     "n": "Bom Jesus dos Passos (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-14",
+     "Aniversário da cidade (provável)"
+    ],
+    [
+     "2027-08-06",
+     "Bom Jesus dos Passos (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-patosdeminas",
+   "nome": "Patos de Minas",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-05-24": {
+     "n": "Aniversário da cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-06-13": {
+     "n": "Santo Antônio (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-08-15": {
+     "n": "Assunção (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-24",
+     "Aniversário da cidade (provável)"
+    ],
+    [
+     "2027-06-13",
+     "Santo Antônio (provável)"
+    ],
+    [
+     "2027-08-15",
+     "Assunção (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-pocosdecaldas",
+   "nome": "Poços de Caldas",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-05-13": {
+     "n": "São Benedito (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-11-06": {
+     "n": "Fundação e N. Sra. da Saúde (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-13",
+     "São Benedito (provável)"
+    ],
+    [
+     "2027-11-06",
+     "Fundação e N. Sra. da Saúde (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-pontenova",
+   "nome": "Ponte Nova",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-01-20": {
+     "n": "Padroeiro (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-10-30": {
+     "n": "Aniversário da cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-20",
+     "Padroeiro (provável)"
+    ],
+    [
+     "2027-10-30",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-pousoalegre",
+   "nome": "Pouso Alegre",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-08-06": {
+     "n": "Bom Jesus, padroeiro (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-10-19": {
+     "n": "São Paulo da Cruz (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-06",
+     "Bom Jesus, padroeiro (provável)"
+    ],
+    [
+     "2027-10-19",
+     "São Paulo da Cruz (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-saojoaodelrei",
+   "nome": "São João del-Rei",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-06-14": {
+     "n": "Nhá Chica (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-08-15": {
+     "n": "Assunção (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-14",
+     "Nhá Chica (provável)"
+    ],
+    [
+     "2027-08-15",
+     "Assunção (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-saosebastiaodoparaiso",
+   "nome": "São Sebastião do Paraíso",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-01-20": {
+     "n": "São Sebastião (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-10-25": {
+     "n": "Aniversário da cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-20",
+     "São Sebastião (provável)"
+    ],
+    [
+     "2027-10-25",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-setelagoas",
+   "nome": "Sete Lagoas",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-06-13": {
+     "n": "Padroeiro (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-13",
+     "Padroeiro (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-teofilootoni",
+   "nome": "Teófilo Otoni",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-06-29": {
+     "n": "São Pedro e São Paulo (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-29",
+     "São Pedro e São Paulo (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-uberaba",
+   "nome": "Uberaba",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-03-02": {
+     "n": "Dia de Uberaba (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-08-15": {
+     "n": "Assunção (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-03-02",
+     "Dia de Uberaba (provável)"
+    ],
+    [
+     "2027-08-15",
+     "Assunção (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-uberlandia",
+   "nome": "Uberlândia",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-08-15": {
+     "n": "N. Sra. da Abadia (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-08-31": {
+     "n": "São Raimundo (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-15",
+     "N. Sra. da Abadia (provável)"
+    ],
+    [
+     "2027-08-31",
+     "São Raimundo (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-unai",
+   "nome": "Unaí",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-01-15": {
+     "n": "Aniversário da cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-06-13": {
+     "n": "Santo Antônio do Boqueirão (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-15",
+     "Aniversário da cidade (provável)"
+    ],
+    [
+     "2027-06-13",
+     "Santo Antônio do Boqueirão (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-varginha",
+   "nome": "Varginha",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-10-07": {
+     "n": "N. Sra. do Rosário (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-10-07",
+     "N. Sra. do Rosário (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "mg-vicosa",
+   "nome": "Viçosa",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-05-22": {
+     "n": "Padroeiro (Portaria Presi TRF6 1/2026, art. 2º)"
+    },
+    "2026-09-30": {
+     "n": "Aniversário da cidade (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-22",
+     "Padroeiro (provável)"
+    ],
+    [
+     "2027-09-30",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-riodejaneiro",
+   "nome": "Rio de Janeiro",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-20": {
+     "n": "São Sebastião (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-02-13": {
+     "n": "Suspensão do expediente (Portarias PRES/TRF2 17 e 78/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-20",
+     "São Sebastião (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-angradosreis",
+   "nome": "Angra dos Reis",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-03-19": {
+     "n": "Suspensão do expediente (Portaria PRES/TRF2 125/2026)"
+    },
+    "2026-04-06": {
+     "n": "São Benedito (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-06",
+     "São Benedito (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-barradopirai",
+   "nome": "Barra do Piraí",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-03-10": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-03-10",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-camposdosgoytacazes",
+   "nome": "Campos dos Goytacazes",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-15": {
+     "n": "Santo Amaro (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-08-06": {
+     "n": "São Salvador (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-15",
+     "Santo Amaro (provável)"
+    ],
+    [
+     "2027-08-06",
+     "São Salvador (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-itaborai",
+   "nome": "Itaboraí",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-05-22": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-06-24": {
+     "n": "São João (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-22",
+     "Aniversário da cidade (provável)"
+    ],
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-itaperuna",
+   "nome": "Itaperuna",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-03-19": {
+     "n": "São José (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-03-19",
+     "São José (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-macae",
+   "nome": "Macaé",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-24": {
+     "n": "São João (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-07-29": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ],
+    [
+     "2027-07-29",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-mage",
+   "nome": "Magé",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-09": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-09-15": {
+     "n": "N. Sra. da Piedade (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-09",
+     "Aniversário da cidade (provável)"
+    ],
+    [
+     "2027-09-15",
+     "N. Sra. da Piedade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-niteroi",
+   "nome": "Niterói",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-24": {
+     "n": "São João (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-petropolis",
+   "nome": "Petrópolis",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-03-16": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-06-29": {
+     "n": "Dia do Colono (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-10-19": {
+     "n": "São Pedro de Alcântara (Portaria PRES/TRF2 476/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-03-16",
+     "Aniversário da cidade (provável)"
+    ],
+    [
+     "2027-06-29",
+     "Dia do Colono (provável)"
+    ],
+    [
+     "2027-10-19",
+     "São Pedro de Alcântara (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-resende",
+   "nome": "Resende",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-09-29": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-09-29",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-saogoncalo",
+   "nome": "São Gonçalo",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-09-22": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-09-22",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-saojoaodemeriti",
+   "nome": "São João de Meriti",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-24": {
+     "n": "São João (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-08-21": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ],
+    [
+     "2027-08-21",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-saopedrodaaldeia",
+   "nome": "São Pedro da Aldeia",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-29": {
+     "n": "São Pedro (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-29",
+     "São Pedro (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-teresopolis",
+   "nome": "Teresópolis",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-07-06": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-10-15": {
+     "n": "Santa Teresa (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-07-06",
+     "Aniversário da cidade (provável)"
+    ],
+    [
+     "2027-10-15",
+     "Santa Teresa (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-tresrios",
+   "nome": "Três Rios",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-20": {
+     "n": "São Sebastião (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-20",
+     "São Sebastião (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-voltaredonda",
+   "nome": "Volta Redonda",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-14": {
+     "n": "Suspensão do expediente (Portaria PRES/TRF2 13/2026)"
+    },
+    "2026-07-17": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-07-17",
+     "Aniversário da cidade (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "rj-duquedecaxias",
+   "nome": "Duque de Caxias",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "pendente": "Não constam feriados municipais desta subseção no calendário de 2026 da JFRJ."
+  },
+  {
+   "id": "rj-novafriburgo",
+   "nome": "Nova Friburgo",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "pendente": "Não constam feriados municipais desta subseção no calendário de 2026 da JFRJ."
+  },
+  {
+   "id": "rj-novaiguacu",
+   "nome": "Nova Iguaçu",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "pendente": "Não constam feriados municipais desta subseção no calendário de 2026 da JFRJ."
+  },
+  {
+   "id": "es-vitoria",
+   "nome": "Vitória",
+   "uf": "ES",
+   "trf": "TRF2",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "es-cachoeirodeitapemirim",
+   "nome": "Cachoeiro de Itapemirim",
+   "uf": "ES",
+   "trf": "TRF2",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "es-colatina",
+   "nome": "Colatina",
+   "uf": "ES",
+   "trf": "TRF2",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "es-linhares",
+   "nome": "Linhares",
+   "uf": "ES",
+   "trf": "TRF2",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "es-saomateus",
+   "nome": "São Mateus",
+   "uf": "ES",
+   "trf": "TRF2",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "es-serra",
+   "nome": "Serra",
+   "uf": "ES",
+   "trf": "TRF2",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sp-americana",
+   "nome": "Americana",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-13": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-13",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-andradina",
+   "nome": "Andradina",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-20": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-08-06": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-20",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-08-06",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-aracatuba",
+   "nome": "Araçatuba",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-12-02": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-12-02",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-araraquara",
+   "nome": "Araraquara",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-07-11": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-08-22": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-07-11",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-08-22",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-assis",
+   "nome": "Assis",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-07-01": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-10-04": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-07-01",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-10-04",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-avare",
+   "nome": "Avaré",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-09-15": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-09-15",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-barretos",
+   "nome": "Barretos",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-25": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-25",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-barueri",
+   "nome": "Barueri",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-24": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-24",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-bauru",
+   "nome": "Bauru",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-01": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-01",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-botucatu",
+   "nome": "Botucatu",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-04-14": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-07-26": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-14",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-07-26",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-bragancapaulista",
+   "nome": "Bragança Paulista",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-campinas",
+   "nome": "Campinas",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-12": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-12",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-caraguatatuba",
+   "nome": "Caraguatatuba",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-04-20": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-06-13": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-20",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-06-13",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-catanduva",
+   "nome": "Catanduva",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-04-14": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-08-10": {
+     "n": "Feriado municipal (Portaria DFORSP 342/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-14",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-08-10",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-franca",
+   "nome": "Franca",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-11-28": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-11-28",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-guaratingueta",
+   "nome": "Guaratinguetá",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-04-06": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-06-13": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-10-25": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-06",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-06-13",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-10-25",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-guarulhos",
+   "nome": "Guarulhos",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-itapeva",
+   "nome": "Itapeva",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-07-26": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-09-20": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-07-26",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-09-20",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-jales",
+   "nome": "Jales",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-04-15": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-08-15": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-15",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-08-15",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-jau",
+   "nome": "Jaú",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-15": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-15",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-jundiai",
+   "nome": "Jundiaí",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-15": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-15",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-limeira",
+   "nome": "Limeira",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-09-15": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-09-15",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-lins",
+   "nome": "Lins",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-04-21": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-06-13": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-21",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-06-13",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-marilia",
+   "nome": "Marília",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-04-04": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-04",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-maua",
+   "nome": "Mauá",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-mogidascruzes",
+   "nome": "Mogi das Cruzes",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-07-26": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-09-01": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-07-26",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-09-01",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-osasco",
+   "nome": "Osasco",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-02-19": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-06-13": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-02-19",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-06-13",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-ourinhos",
+   "nome": "Ourinhos",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-06": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-12-13": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-06",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-12-13",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-piracicaba",
+   "nome": "Piracicaba",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-13": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-13",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-presidenteprudente",
+   "nome": "Presidente Prudente",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-20": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-09-14": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-20",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-09-14",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-registro",
+   "nome": "Registro",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-11-30": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-12-03": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-11-30",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-12-03",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-ribeiraopreto",
+   "nome": "Ribeirão Preto",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-20": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-06-19": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-20",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-06-19",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-santoandre",
+   "nome": "Santo André",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-04-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-santos",
+   "nome": "Santos",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-26": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-09-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-26",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-09-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-saobernardodocampo",
+   "nome": "São Bernardo do Campo",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-20": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-20",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-saocarlos",
+   "nome": "São Carlos",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-15": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-11-04": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-15",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-11-04",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-saojoaodaboavista",
+   "nome": "São João da Boa Vista",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-24": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-24",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-saojosedoriopreto",
+   "nome": "São José do Rio Preto",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-03-19": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-12-08": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-03-19",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-12-08",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-saojosedoscampos",
+   "nome": "São José dos Campos",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-03-19": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-07-27": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-03-19",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-07-27",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-saopaulo",
+   "nome": "São Paulo",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-25": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-25",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-saovicente",
+   "nome": "São Vicente",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-22": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-22",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-sorocaba",
+   "nome": "Sorocaba",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-08-15": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-15",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-taubate",
+   "nome": "Taubaté",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-02-05": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-04-06": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-10-04": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-02-05",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-04-06",
+     "Feriado municipal (provável)"
+    ],
+    [
+     "2027-10-04",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "sp-tupa",
+   "nome": "Tupã",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-06-29": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-06-29",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "trf": "TRF3",
+   "texto": "<b>TRF3.</b> Datas de 2026 do calendário oficial ligadas aos jogos da Seleção e à Portaria CATRF3R 48/2025 ainda estão em conferência. Confira o calendário do tribunal."
+  },
+  {
+   "ufs": [
+    "ES"
+   ],
+   "texto": "<b>Espírito Santo.</b> Pontos facultativos de 2026 da Seção Judiciária ainda não confirmados. Confira as portarias da JFES."
+  }
+ ],
+ "nacional": {
+  "atualizado_em": "2026-12-04",
+  "dias": {
+   "2026-11-12": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   },
+   "2026-11-13": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   }
+  }
+ }
+}

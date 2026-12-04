@@ -1,0 +1,759 @@
+{
+ "regiao": "sul",
+ "nome": "Sul",
+ "atualizado_em": "2026-12-04",
+ "verificado_em": "2026-12-04",
+ "tribunais": {
+  "TRF4": {
+   "nome": "TRF da 4ª Região",
+   "dias": {},
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-28",
+     "Dia do Servidor"
+    ]
+   ],
+   "pendente_ano": 2026
+  }
+ },
+ "secoes": {},
+ "locais": [
+  {
+   "id": "pr-curitiba",
+   "nome": "Curitiba",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-apucarana",
+   "nome": "Apucarana",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-campomourao",
+   "nome": "Campo Mourão",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-cascavel",
+   "nome": "Cascavel",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-fozdoiguacu",
+   "nome": "Foz do Iguaçu",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-franciscobeltrao",
+   "nome": "Francisco Beltrão",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-guaira",
+   "nome": "Guaíra",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-guarapuava",
+   "nome": "Guarapuava",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-ivaipora",
+   "nome": "Ivaiporã",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-jacarezinho",
+   "nome": "Jacarezinho",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-londrina",
+   "nome": "Londrina",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-maringa",
+   "nome": "Maringá",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-paranagua",
+   "nome": "Paranaguá",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-paranavai",
+   "nome": "Paranavaí",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-patobranco",
+   "nome": "Pato Branco",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-pontagrossa",
+   "nome": "Ponta Grossa",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-toledo",
+   "nome": "Toledo",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-umuarama",
+   "nome": "Umuarama",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "pr-uniaodavitoria",
+   "nome": "União da Vitória",
+   "uf": "PR",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-florianopolis",
+   "nome": "Florianópolis",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-blumenau",
+   "nome": "Blumenau",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-brusque",
+   "nome": "Brusque",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-cacador",
+   "nome": "Caçador",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-chapeco",
+   "nome": "Chapecó",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-concordia",
+   "nome": "Concórdia",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-criciuma",
+   "nome": "Criciúma",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-itajai",
+   "nome": "Itajaí",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-jaraguadosul",
+   "nome": "Jaraguá do Sul",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-joacaba",
+   "nome": "Joaçaba",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-joinville",
+   "nome": "Joinville",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-lages",
+   "nome": "Lages",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-laguna",
+   "nome": "Laguna",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-mafra",
+   "nome": "Mafra",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-riodosul",
+   "nome": "Rio do Sul",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-saomigueldooeste",
+   "nome": "São Miguel do Oeste",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "sc-tubarao",
+   "nome": "Tubarão",
+   "uf": "SC",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "rs-portoalegre",
+   "nome": "Porto Alegre",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-bage",
+   "nome": "Bagé",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-bentogoncalves",
+   "nome": "Bento Gonçalves",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-cachoeiradosul",
+   "nome": "Cachoeira do Sul",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-canoas",
+   "nome": "Canoas",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-capaodacanoa",
+   "nome": "Capão da Canoa",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-carazinho",
+   "nome": "Carazinho",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-caxiasdosul",
+   "nome": "Caxias do Sul",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-cruzalta",
+   "nome": "Cruz Alta",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-erechim",
+   "nome": "Erechim",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-gravatai",
+   "nome": "Gravataí",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-ijui",
+   "nome": "Ijuí",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-lajeado",
+   "nome": "Lajeado",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-novohamburgo",
+   "nome": "Novo Hamburgo",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-palmeiradasmissoes",
+   "nome": "Palmeira das Missões",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-passofundo",
+   "nome": "Passo Fundo",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-pelotas",
+   "nome": "Pelotas",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-riogrande",
+   "nome": "Rio Grande",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-santacruzdosul",
+   "nome": "Santa Cruz do Sul",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-santamaria",
+   "nome": "Santa Maria",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-santarosa",
+   "nome": "Santa Rosa",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-santanadolivramento",
+   "nome": "Santana do Livramento",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-santiago",
+   "nome": "Santiago",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-santoangelo",
+   "nome": "Santo Ângelo",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-uruguaiana",
+   "nome": "Uruguaiana",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rs-vacaria",
+   "nome": "Vacaria",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  }
+ ],
+ "avisos": [
+  {
+   "trf": "TRF4",
+   "texto": "<b>TRF4.</b> Pontos facultativos e feriados locais de 2026 ainda em conferência nas fontes oficiais. Confira as portarias do tribunal e da Seção Judiciária."
+  }
+ ],
+ "nacional": {
+  "atualizado_em": "2026-12-04",
+  "dias": {
+   "2026-11-12": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   },
+   "2026-11-13": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   }
+  }
+ }
+}

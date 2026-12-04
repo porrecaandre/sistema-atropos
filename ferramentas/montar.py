@@ -12,7 +12,7 @@ def data_ok(s):
     except Exception: return False
 regs = {}
 for f in sorted(D.glob("*.json")):
-    if f.name == "indice.json": continue
+    if f.name in ("indice.json", "nacional.json"): continue
     d = json.loads(f.read_text(encoding="utf-8"))
     rid = d.get("regiao")
     if rid != f.stem: erros.append(f"{f.name}: campo regiao difere do nome do arquivo")
@@ -35,6 +35,13 @@ for f in sorted(D.glob("*.json")):
         for k in l.get("dias", {}):
             if not data_ok(k): erros.append(f"{f.name}: {l['id']} data inválida {k}")
     regs[rid] = d
+NAC = json.loads((D / "nacional.json").read_text(encoding="utf-8"))
+for k in NAC.get("dias", {}):
+    if not data_ok(k): erros.append(f"nacional.json: data inválida {k}")
+for rid, d in regs.items():
+    if d.get("nacional") != NAC:
+        d["nacional"] = NAC
+        (D / f"{rid}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 if erros:
     print("\n".join(erros)); sys.exit(1)
 indice = {

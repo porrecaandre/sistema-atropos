@@ -1,0 +1,1245 @@
+{
+ "regiao": "nordeste",
+ "nome": "Nordeste",
+ "atualizado_em": "2026-12-04",
+ "verificado_em": "2026-12-04",
+ "tribunais": {
+  "TRF1": {
+   "nome": "TRF da 1ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF1 5/2026)",
+     "red": true
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (previsto)",
+     "red": true
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-05-28",
+     "Emenda de Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  },
+  "TRF5": {
+   "nome": "TRF da 5ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Ato TRF5 219/2026 e Portaria JFAL 199/2025)",
+     "red": true
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Ato TRF5 219/2026)"
+    },
+    "2026-10-28": {
+     "n": "Dia do Servidor, ponto facultativo (Ato TRF5 219/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-28",
+     "Dia do Servidor"
+    ]
+   ],
+   "pendente_ano": 2027
+  }
+ },
+ "secoes": {
+  "AL": {
+   "dias": {
+    "2026-06-24": {
+     "n": "São João (Portaria JFAL 199/2025)"
+    },
+    "2026-06-29": {
+     "n": "São Pedro (Portaria JFAL 199/2025)"
+    },
+    "2026-09-16": {
+     "n": "Emancipação Política de Alagoas (Portaria JFAL 199/2025)"
+    }
+   }
+  }
+ },
+ "locais": [
+  {
+   "id": "ma-saoluis",
+   "nome": "São Luís",
+   "uf": "MA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     28,
+     "Adesão do Maranhão (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ma-bacabal",
+   "nome": "Bacabal",
+   "uf": "MA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     28,
+     "Adesão do Maranhão (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ma-balsas",
+   "nome": "Balsas",
+   "uf": "MA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     28,
+     "Adesão do Maranhão (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ma-caxias",
+   "nome": "Caxias",
+   "uf": "MA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     28,
+     "Adesão do Maranhão (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ma-imperatriz",
+   "nome": "Imperatriz",
+   "uf": "MA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     28,
+     "Adesão do Maranhão (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pi-teresina",
+   "nome": "Teresina",
+   "uf": "PI",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     19,
+     "Dia do Piauí (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pi-corrente",
+   "nome": "Corrente",
+   "uf": "PI",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     19,
+     "Dia do Piauí (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pi-floriano",
+   "nome": "Floriano",
+   "uf": "PI",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     19,
+     "Dia do Piauí (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pi-parnaiba",
+   "nome": "Parnaíba",
+   "uf": "PI",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     19,
+     "Dia do Piauí (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pi-picos",
+   "nome": "Picos",
+   "uf": "PI",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     19,
+     "Dia do Piauí (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pi-saoraimundononato",
+   "nome": "São Raimundo Nonato",
+   "uf": "PI",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     19,
+     "Dia do Piauí (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-salvador",
+   "nome": "Salvador",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-alagoinhas",
+   "nome": "Alagoinhas",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-barreiras",
+   "nome": "Barreiras",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-bomjesusdalapa",
+   "nome": "Bom Jesus da Lapa",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-campoformoso",
+   "nome": "Campo Formoso",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-eunapolis",
+   "nome": "Eunápolis",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-feiradesantana",
+   "nome": "Feira de Santana",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-guanambi",
+   "nome": "Guanambi",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-ilheus",
+   "nome": "Ilhéus",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-irece",
+   "nome": "Irecê",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-itabuna",
+   "nome": "Itabuna",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-jequie",
+   "nome": "Jequié",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-juazeiro",
+   "nome": "Juazeiro",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-pauloafonso",
+   "nome": "Paulo Afonso",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-teixeiradefreitas",
+   "nome": "Teixeira de Freitas",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ba-vitoriadaconquista",
+   "nome": "Vitória da Conquista",
+   "uf": "BA",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     2,
+     "Independência da Bahia (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-fortaleza",
+   "nome": "Fortaleza",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-crateus",
+   "nome": "Crateús",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-iguatu",
+   "nome": "Iguatu",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-itapipoca",
+   "nome": "Itapipoca",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-juazeirodonorte",
+   "nome": "Juazeiro do Norte",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-limoeirodonorte",
+   "nome": "Limoeiro do Norte",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-quixada",
+   "nome": "Quixadá",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-sobral",
+   "nome": "Sobral",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ce-taua",
+   "nome": "Tauá",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rn-natal",
+   "nome": "Natal",
+   "uf": "RN",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     3,
+     "Mártires de Cunhaú e Uruaçu (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rn-assu",
+   "nome": "Assu",
+   "uf": "RN",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     3,
+     "Mártires de Cunhaú e Uruaçu (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rn-caico",
+   "nome": "Caicó",
+   "uf": "RN",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     3,
+     "Mártires de Cunhaú e Uruaçu (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rn-cearamirim",
+   "nome": "Ceará-Mirim",
+   "uf": "RN",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     3,
+     "Mártires de Cunhaú e Uruaçu (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rn-mossoro",
+   "nome": "Mossoró",
+   "uf": "RN",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     3,
+     "Mártires de Cunhaú e Uruaçu (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "rn-paudosferros",
+   "nome": "Pau dos Ferros",
+   "uf": "RN",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     3,
+     "Mártires de Cunhaú e Uruaçu (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pb-joaopessoa",
+   "nome": "João Pessoa",
+   "uf": "PB",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     8,
+     5,
+     "Fundação do Estado da Paraíba (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pb-campinagrande",
+   "nome": "Campina Grande",
+   "uf": "PB",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     8,
+     5,
+     "Fundação do Estado da Paraíba (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pb-guarabira",
+   "nome": "Guarabira",
+   "uf": "PB",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     8,
+     5,
+     "Fundação do Estado da Paraíba (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pb-monteiro",
+   "nome": "Monteiro",
+   "uf": "PB",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     8,
+     5,
+     "Fundação do Estado da Paraíba (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pb-patos",
+   "nome": "Patos",
+   "uf": "PB",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     8,
+     5,
+     "Fundação do Estado da Paraíba (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pb-sousa",
+   "nome": "Sousa",
+   "uf": "PB",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     8,
+     5,
+     "Fundação do Estado da Paraíba (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-recife",
+   "nome": "Recife",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": "Datas do Ato TRF5 219/2026 (sede do tribunal) aplicadas; falta a portaria da Seção Judiciária de Pernambuco.",
+   "dias": {
+    "2026-06-23": {
+     "n": "Véspera de São João, ponto facultativo (Ato TRF5 219/2026)"
+    },
+    "2026-06-24": {
+     "n": "São João (Ato TRF5 219/2026)"
+    },
+    "2026-07-16": {
+     "n": "N. Sra. do Carmo (Ato TRF5 219/2026)"
+    },
+    "2026-03-06": {
+     "n": "Data Magna de Pernambuco (Ato TRF5 219/2026)"
+    }
+   }
+  },
+  {
+   "id": "pe-arcoverde",
+   "nome": "Arcoverde",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-cabodesantoagostinho",
+   "nome": "Cabo de Santo Agostinho",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-caruaru",
+   "nome": "Caruaru",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-garanhuns",
+   "nome": "Garanhuns",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-goiana",
+   "nome": "Goiana",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-jaboataodosguararapes",
+   "nome": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-ouricuri",
+   "nome": "Ouricuri",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-palmares",
+   "nome": "Palmares",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-petrolina",
+   "nome": "Petrolina",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-salgueiro",
+   "nome": "Salgueiro",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "pe-serratalhada",
+   "nome": "Serra Talhada",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "al-maceio",
+   "nome": "Maceió",
+   "uf": "AL",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-08-27": {
+     "n": "N. Sra. dos Prazeres (Portaria JFAL 199/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-27",
+     "N. Sra. dos Prazeres (provável)"
+    ],
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ],
+    [
+     "2027-06-29",
+     "São Pedro (provável)"
+    ],
+    [
+     "2027-09-16",
+     "Emancipação Política de Alagoas (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "al-arapiraca",
+   "nome": "Arapiraca",
+   "uf": "AL",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-02-02": {
+     "n": "N. Sra. do Bom Conselho (Portaria JFAL 199/2025)"
+    },
+    "2026-10-30": {
+     "n": "Emancipação Política (Portaria JFAL 199/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-02-02",
+     "N. Sra. do Bom Conselho (provável)"
+    ],
+    [
+     "2027-10-30",
+     "Emancipação Política (provável)"
+    ],
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ],
+    [
+     "2027-06-29",
+     "São Pedro (provável)"
+    ],
+    [
+     "2027-09-16",
+     "Emancipação Política de Alagoas (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "al-santanadoipanema",
+   "nome": "Santana do Ipanema",
+   "uf": "AL",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-04-24": {
+     "n": "Emancipação Política (Portaria JFAL 199/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-04-24",
+     "Emancipação Política (provável)"
+    ],
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ],
+    [
+     "2027-06-29",
+     "São Pedro (provável)"
+    ],
+    [
+     "2027-09-16",
+     "Emancipação Política de Alagoas (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "al-uniaodospalmares",
+   "nome": "União dos Palmares",
+   "uf": "AL",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-02-02": {
+     "n": "Festividades da padroeira (Portaria JFAL 199/2025)"
+    },
+    "2026-07-22": {
+     "n": "Santa Maria Madalena (Portaria JFAL 199/2025)"
+    },
+    "2026-10-13": {
+     "n": "Emancipação Política (Portaria JFAL 199/2025)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-02-02",
+     "Festividades da padroeira (provável)"
+    ],
+    [
+     "2027-07-22",
+     "Santa Maria Madalena (provável)"
+    ],
+    [
+     "2027-10-13",
+     "Emancipação Política (provável)"
+    ],
+    [
+     "2027-06-24",
+     "São João (provável)"
+    ],
+    [
+     "2027-06-29",
+     "São Pedro (provável)"
+    ],
+    [
+     "2027-09-16",
+     "Emancipação Política de Alagoas (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "se-aracaju",
+   "nome": "Aracaju",
+   "uf": "SE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     8,
+     "Emancipação Política de Sergipe (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "se-estancia",
+   "nome": "Estância",
+   "uf": "SE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     8,
+     "Emancipação Política de Sergipe (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "se-itabaiana",
+   "nome": "Itabaiana",
+   "uf": "SE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     8,
+     "Emancipação Política de Sergipe (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "se-lagarto",
+   "nome": "Lagarto",
+   "uf": "SE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     8,
+     "Emancipação Política de Sergipe (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "se-propria",
+   "nome": "Propriá",
+   "uf": "SE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     7,
+     8,
+     "Emancipação Política de Sergipe (estadual)"
+    ]
+   ],
+   "pendente": true
+  }
+ ],
+ "avisos": [],
+ "nacional": {
+  "atualizado_em": "2026-12-04",
+  "dias": {
+   "2026-11-12": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   },
+   "2026-11-13": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   }
+  }
+ }
+}

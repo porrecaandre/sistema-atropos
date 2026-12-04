@@ -1,0 +1,366 @@
+{
+ "regiao": "centro-oeste",
+ "nome": "Centro-Oeste",
+ "atualizado_em": "2026-12-04",
+ "verificado_em": "2026-12-04",
+ "tribunais": {
+  "TRF1": {
+   "nome": "TRF da 1ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF1 5/2026)",
+     "red": true
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (previsto)",
+     "red": true
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-05-28",
+     "Emenda de Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  },
+  "TRF3": {
+   "nome": "TRF da 3ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (calendário TRF3 2026)",
+     "red": true
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (calendário TRF3 2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (calendário TRF3 2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  }
+ },
+ "secoes": {},
+ "locais": [
+  {
+   "id": "go-goiania",
+   "nome": "Goiânia",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "go-anapolis",
+   "nome": "Anápolis",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "go-aparecidadegoiania",
+   "nome": "Aparecida de Goiânia",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "go-formosa",
+   "nome": "Formosa",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "go-itumbiara",
+   "nome": "Itumbiara",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "go-jatai",
+   "nome": "Jataí",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "go-luziania",
+   "nome": "Luziânia",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "go-rioverde",
+   "nome": "Rio Verde",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "go-uruacu",
+   "nome": "Uruaçu",
+   "uf": "GO",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "mt-cuiaba",
+   "nome": "Cuiabá",
+   "uf": "MT",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "mt-barradogarcas",
+   "nome": "Barra do Garças",
+   "uf": "MT",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "mt-caceres",
+   "nome": "Cáceres",
+   "uf": "MT",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "mt-diamantino",
+   "nome": "Diamantino",
+   "uf": "MT",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "mt-juina",
+   "nome": "Juína",
+   "uf": "MT",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "mt-rondonopolis",
+   "nome": "Rondonópolis",
+   "uf": "MT",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "mt-sinop",
+   "nome": "Sinop",
+   "uf": "MT",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "df-brasilia",
+   "nome": "Brasília",
+   "uf": "DF",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     11,
+     30,
+     "Dia do Evangélico (distrital)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ms-campogrande",
+   "nome": "Campo Grande",
+   "uf": "MS",
+   "trf": "TRF3",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     11,
+     "Criação do Estado de Mato Grosso do Sul (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ms-corumba",
+   "nome": "Corumbá",
+   "uf": "MS",
+   "trf": "TRF3",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     11,
+     "Criação do Estado de Mato Grosso do Sul (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ms-coxim",
+   "nome": "Coxim",
+   "uf": "MS",
+   "trf": "TRF3",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     11,
+     "Criação do Estado de Mato Grosso do Sul (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ms-dourados",
+   "nome": "Dourados",
+   "uf": "MS",
+   "trf": "TRF3",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     11,
+     "Criação do Estado de Mato Grosso do Sul (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ms-navirai",
+   "nome": "Naviraí",
+   "uf": "MS",
+   "trf": "TRF3",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     11,
+     "Criação do Estado de Mato Grosso do Sul (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ms-pontapora",
+   "nome": "Ponta Porã",
+   "uf": "MS",
+   "trf": "TRF3",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     11,
+     "Criação do Estado de Mato Grosso do Sul (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "ms-treslagoas",
+   "nome": "Três Lagoas",
+   "uf": "MS",
+   "trf": "TRF3",
+   "fer": [],
+   "conf": [
+    [
+     10,
+     11,
+     "Criação do Estado de Mato Grosso do Sul (estadual)"
+    ]
+   ],
+   "pendente": true
+  }
+ ],
+ "avisos": [
+  {
+   "trf": "TRF3",
+   "texto": "<b>TRF3.</b> Datas de 2026 do calendário oficial ligadas aos jogos da Seleção e à Portaria CATRF3R 48/2025 ainda estão em conferência. Confira o calendário do tribunal."
+  }
+ ],
+ "nacional": {
+  "atualizado_em": "2026-12-04",
+  "dias": {
+   "2026-11-12": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   },
+   "2026-11-13": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   }
+  }
+ }
+}
