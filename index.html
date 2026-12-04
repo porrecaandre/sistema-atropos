@@ -910,14 +910,13 @@ const tipoAtual=()=>TIPOS.find(t=>t.id===$("tipo").value);
 function atualizarCampos(){
   const t=tipoAtual(); if(!t) return;
   const judicial=t.judicial||st.override;
-  $("boxReu").classList.toggle("hide",st.area!=="penal"||!!t.presoFixo||!!t.ciencia||!!t.calc||(!!t.decad&&!st.override));
+  $("boxReu").classList.toggle("hide",st.area!=="penal"||!!t.presoFixo||(!!t.ciencia&&!st.override)||!!t.calc||(!!t.decad&&!st.override));
   const ar=t.calc||st.area;
   $("boxLegal").classList.toggle("hide",!!t.judicial);
-  $("btnOverride").parentNode.classList.toggle("hide",!!t.ciencia);
   $("boxDias").classList.toggle("hide",!judicial);
   $("boxDobro").classList.toggle("hide",!(judicial&&ar==="civel"));
   $("lblDias").textContent = t.id==="pj_prorrog" ? "Prazo da vista (em dias)" : "Prazo fixado pelo juízo (em dias)";
-  $("btnOverride").textContent=st.override?"Voltar ao prazo legal":"O juízo fixou prazo diferente?";
+  $("btnOverride").textContent=t.ciencia?(st.override?"Não houve prazo concedido":"O juízo concedeu prazo para manifestação? Informe aqui (opcional)"):(st.override?"Voltar ao prazo legal":"O juízo fixou prazo diferente?");
   $("boxForma").classList.toggle("hide",!!t.evento);
   { const v=$("dataDisp").value, q=(cfg.atu==="tre"&&st.area==="eleitoral"&&v&&REG)?periodoEleitoral(parse(v)):null;
     $("hintPeriodo").classList.toggle("hide",!q);
@@ -925,8 +924,10 @@ function atualizarCampos(){
   $("boxRegiao").classList.toggle("hide",cfg.atu!=="jf");
   $("lblLocal").textContent=cfg.atu==="jf"?"Local do juízo":"Tribunal";
   $("lblDias").textContent = /^(tpj|tcj|ej|epj)_/.test(t.id)||cfg.atu!=="jf" ? "Prazo fixado pelo relator (em dias)" : $("lblDias").textContent;
+  if(t.ciencia) $("lblDias").textContent = /^(tpj|tcj|ej|epj|tp_|tc_|e_|ep_)/.test(t.id)||cfg.atu!=="jf" ? "Prazo concedido pelo relator (em dias)" : "Prazo concedido pelo juízo (em dias)";
   $("lblData").textContent = t.evento ? t.evento : {eletronica:"Data de ingresso dos autos no Sistema Único",ciencia:"Data em que o usuário deu ciência",email:"Data de recebimento do e-mail pela COJUD"}[st.forma];
-  if(t.ciencia){ $("legalTxt").innerHTML=`<b>Sem prazo para manifestação</b><div class="hint" style="margin-top:4px">Os autos chegam apenas para ciência. O app indica a data em que a intimação se considera feita, da qual corre eventual prazo recursal.</div>`; }
+  if(t.ciencia&&st.override){ $("legalTxt").innerHTML=`<b>Prazo concedido pelo juízo</b><div class="hint" style="margin-top:4px">Informe abaixo o prazo concedido. O app conta a leitura de 10 dias e, em seguida, o prazo concedido.</div>`; }
+  else if(t.ciencia){ $("legalTxt").innerHTML=`<b>Sem prazo para manifestação</b><div class="hint" style="margin-top:4px">Os autos chegam apenas para ciência. O app conta o prazo de leitura e indica a data em que a intimação se considera feita, da qual corre eventual prazo recursal. Se o juízo concedeu prazo, use a opção abaixo.</div>`; }
   else if(!t.judicial){
     const d=t.reu?t[st.reu]:t.dias;
     let txt=`<b>Prazo legal: ${d} dia${d>1?"s":""}</b>`;
@@ -958,7 +959,7 @@ function render(){
   const out=$("out"),t=tipoAtual(),v=$("dataDisp").value;
   if(!REG){ out.innerHTML=`<div class="empty">Aguardando a base de dados da região.</div>`; return; }
   if(!v||!t){ out.innerHTML=`<div class="empty">Informe a data e escolha a manifestação.</div>`; return; }
-  if(t.ciencia){
+  if(t.ciencia&&!st.override){
     const d=parse(v), el=cfg.atu==="tre"&&st.area==="eleitoral"&&periodoEleitoral(d);
     const intim = st.forma==="eletronica"&&!el ? add(d,10) : d;
     const txt = st.forma==="eletronica"&&!el ? `A leitura corre de ${br(add(d,1))} a ${br(intim)}; a intimação considera-se feita em <b>${br(intim)} (${wd(intim)})</b> (Lei 11.419/2006, art. 5º, §3º).`
