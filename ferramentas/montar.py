@@ -5,14 +5,17 @@ import json, re, sys, datetime, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 D = R / "dados"
 ORDEM = ["norte", "nordeste", "centro-oeste", "sudeste", "sul"]
-EMBUTIR = ["norte"]
+EMBUTIR = ["norte", "trf", "eleitoral"]
+SEDES = {"TRF1": ("centro-oeste", "df-brasilia", "Brasília"), "TRF2": ("sudeste", "rj-riodejaneiro", "Rio de Janeiro"),
+         "TRF3": ("sudeste", "sp-saopaulo", "São Paulo"), "TRF4": ("sul", "rs-portoalegre", "Porto Alegre"),
+         "TRF5": ("nordeste", "pe-recife", "Recife"), "TRF6": ("sudeste", "mg-belohorizonte", "Belo Horizonte")}
 erros = []
 def data_ok(s):
     try: datetime.date.fromisoformat(s); return True
     except Exception: return False
 regs = {}
 for f in sorted(D.glob("*.json")):
-    if f.name in ("indice.json", "nacional.json"): continue
+    if f.name in ("indice.json", "nacional.json", "trf.json"): continue
     d = json.loads(f.read_text(encoding="utf-8"))
     rid = d.get("regiao")
     if rid != f.stem: erros.append(f"{f.name}: campo regiao difere do nome do arquivo")
@@ -44,12 +47,26 @@ for rid, d in regs.items():
         (D / f"{rid}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 if erros:
     print("\n".join(erros)); sys.exit(1)
+# 2º grau: um "local" por TRF, com os dados do tribunal e da cidade-sede (gerado a partir das regiões)
+trf = {"regiao": "trf", "nome": "2º grau (TRFs)", "tribunais": {}, "secoes": {}, "locais": [], "avisos": [],
+       "atualizado_em": max(regs[r]["atualizado_em"] for r, _, _ in SEDES.values()),
+       "verificado_em": max(regs[r].get("verificado_em", "") for r, _, _ in SEDES.values()), "nacional": NAC}
+for t, (rid, lid, cidade) in SEDES.items():
+    rg = regs[rid]; l = dict(next(x for x in rg["locais"] if x["id"] == lid))
+    l["id"] = t.lower(); l["nome"] = f"{t} · {cidade}/{l['uf']}"
+    trf["tribunais"][t] = rg["tribunais"][t]
+    if l["uf"] in rg.get("secoes", {}): trf["secoes"][l["uf"]] = rg["secoes"][l["uf"]]
+    trf["locais"].append(l)
+    trf["avisos"] += [a for a in rg.get("avisos", []) if a.get("trf") == t and a not in trf["avisos"]]
+(D / "trf.json").write_text(json.dumps(trf, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+regs["trf"] = trf
 indice = {
     "atualizado_em": max(r["atualizado_em"] for r in regs.values()),
     "verificado_em": max(r.get("verificado_em", r["atualizado_em"]) for r in regs.values()),
     "regioes": [{"id": i, "nome": regs[i]["nome"], "ufs": sorted({l["uf"] for l in regs[i]["locais"]}),
                  "locais": len(regs[i]["locais"]), "atualizado_em": regs[i]["atualizado_em"]}
                 for i in ORDEM if i in regs],
+    "outros": [i for i in ("trf", "eleitoral") if i in regs],
 }
 (D / "indice.json").write_text(json.dumps(indice, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 html = (R / "index.html").read_text(encoding="utf-8")

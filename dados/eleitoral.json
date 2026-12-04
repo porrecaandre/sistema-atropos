@@ -1,0 +1,517 @@
+{
+ "regiao": "eleitoral",
+ "nome": "Eleitoral (TREs)",
+ "atualizado_em": "2026-12-04",
+ "verificado_em": "2026-12-04",
+ "periodos": [
+  {
+   "nome": "Eleições 2026",
+   "inicio": "2026-08-15",
+   "fim": "2026-12-18",
+   "fonte": "LC 64/1990, art. 16; Res. TSE 23.608/2019, art. 7º; diplomação até 18/12/2026 (calendário eleitoral)"
+  },
+  {
+   "nome": "Eleições 2028",
+   "inicio": "2028-08-15",
+   "fim": null,
+   "fonte": "LC 64/1990, art. 16; data final a confirmar no calendário eleitoral de 2028"
+  }
+ ],
+ "tribunais": {
+  "TRE-AC": {
+   "nome": "TRE-AC",
+   "dias": {}
+  },
+  "TRE-AL": {
+   "nome": "TRE-AL",
+   "dias": {}
+  },
+  "TRE-AM": {
+   "nome": "TRE-AM",
+   "dias": {}
+  },
+  "TRE-AP": {
+   "nome": "TRE-AP",
+   "dias": {}
+  },
+  "TRE-BA": {
+   "nome": "TRE-BA",
+   "dias": {}
+  },
+  "TRE-CE": {
+   "nome": "TRE-CE",
+   "dias": {}
+  },
+  "TRE-DF": {
+   "nome": "TRE-DF",
+   "dias": {}
+  },
+  "TRE-ES": {
+   "nome": "TRE-ES",
+   "dias": {}
+  },
+  "TRE-GO": {
+   "nome": "TRE-GO",
+   "dias": {}
+  },
+  "TRE-MA": {
+   "nome": "TRE-MA",
+   "dias": {}
+  },
+  "TRE-MG": {
+   "nome": "TRE-MG",
+   "dias": {}
+  },
+  "TRE-MS": {
+   "nome": "TRE-MS",
+   "dias": {}
+  },
+  "TRE-MT": {
+   "nome": "TRE-MT",
+   "dias": {}
+  },
+  "TRE-PA": {
+   "nome": "TRE-PA",
+   "dias": {}
+  },
+  "TRE-PB": {
+   "nome": "TRE-PB",
+   "dias": {}
+  },
+  "TRE-PE": {
+   "nome": "TRE-PE",
+   "dias": {}
+  },
+  "TRE-PI": {
+   "nome": "TRE-PI",
+   "dias": {}
+  },
+  "TRE-PR": {
+   "nome": "TRE-PR",
+   "dias": {}
+  },
+  "TRE-RJ": {
+   "nome": "TRE-RJ",
+   "dias": {}
+  },
+  "TRE-RN": {
+   "nome": "TRE-RN",
+   "dias": {}
+  },
+  "TRE-RO": {
+   "nome": "TRE-RO",
+   "dias": {}
+  },
+  "TRE-RR": {
+   "nome": "TRE-RR",
+   "dias": {}
+  },
+  "TRE-RS": {
+   "nome": "TRE-RS",
+   "dias": {}
+  },
+  "TRE-SC": {
+   "nome": "TRE-SC",
+   "dias": {}
+  },
+  "TRE-SE": {
+   "nome": "TRE-SE",
+   "dias": {}
+  },
+  "TRE-SP": {
+   "nome": "TRE-SP",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria TRE-SP 261/2025)",
+     "red": true
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria TRE-SP 261/2025, redação da Portaria TRE-SP 122/2026)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (Portaria TRE-SP 261/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria TRE-SP 122/2026)"
+    },
+    "2026-07-10": {
+     "n": "Ponto facultativo (Portaria TRE-SP 122/2026)"
+    },
+    "2026-08-10": {
+     "n": "Dia dos Cursos Jurídicos, antecipado de 11/8 (Portaria TRE-SP 245/2026)"
+    },
+    "2026-08-11": {
+     "n": "Expediente normal: feriado antecipado para 10/8 (Portaria TRE-SP 245/2026)",
+     "util": true
+    },
+    "2026-10-28": {
+     "n": "Dia do Servidor Público (Portaria TRE-SP 261/2025)"
+    }
+   }
+  },
+  "TRE-TO": {
+   "nome": "TRE-TO",
+   "dias": {}
+  }
+ },
+ "secoes": {},
+ "locais": [
+  {
+   "id": "tre-ac",
+   "nome": "TRE-AC · Rio Branco",
+   "uf": "AC",
+   "trf": "TRE-AC",
+   "fer": [
+    [
+     6,
+     15,
+     "Aniversário do Acre (feriado estadual)"
+    ],
+    [
+     12,
+     28,
+     "Fundação de Rio Branco (feriado municipal)"
+    ]
+   ],
+   "conf": [
+    [
+     1,
+     20,
+     "Dia do Católico (estadual)"
+    ],
+    [
+     1,
+     23,
+     "Dia do Evangélico (estadual)"
+    ],
+    [
+     3,
+     8,
+     "Dia Internacional da Mulher (estadual)"
+    ],
+    [
+     9,
+     5,
+     "Dia da Amazônia (estadual)"
+    ],
+    [
+     11,
+     17,
+     "Tratado de Petrópolis (estadual)"
+    ]
+   ],
+   "pendente": "Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."
+  },
+  {
+   "id": "tre-al",
+   "nome": "TRE-AL · Maceió",
+   "uf": "AL",
+   "trf": "TRE-AL",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-am",
+   "nome": "TRE-AM · Manaus",
+   "uf": "AM",
+   "trf": "TRE-AM",
+   "fer": [
+    [
+     9,
+     5,
+     "Elevação do Amazonas (feriado estadual)"
+    ],
+    [
+     10,
+     24,
+     "Aniversário de Manaus (feriado municipal)"
+    ]
+   ],
+   "conf": [],
+   "pendente": "Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."
+  },
+  {
+   "id": "tre-ap",
+   "nome": "TRE-AP · Macapá",
+   "uf": "AP",
+   "trf": "TRE-AP",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-ba",
+   "nome": "TRE-BA · Salvador",
+   "uf": "BA",
+   "trf": "TRE-BA",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-ce",
+   "nome": "TRE-CE · Fortaleza",
+   "uf": "CE",
+   "trf": "TRE-CE",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-df",
+   "nome": "TRE-DF · Brasília",
+   "uf": "DF",
+   "trf": "TRE-DF",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-es",
+   "nome": "TRE-ES · Vitória",
+   "uf": "ES",
+   "trf": "TRE-ES",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-go",
+   "nome": "TRE-GO · Goiânia",
+   "uf": "GO",
+   "trf": "TRE-GO",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-ma",
+   "nome": "TRE-MA · São Luís",
+   "uf": "MA",
+   "trf": "TRE-MA",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-mg",
+   "nome": "TRE-MG · Belo Horizonte",
+   "uf": "MG",
+   "trf": "TRE-MG",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-ms",
+   "nome": "TRE-MS · Campo Grande",
+   "uf": "MS",
+   "trf": "TRE-MS",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-mt",
+   "nome": "TRE-MT · Cuiabá",
+   "uf": "MT",
+   "trf": "TRE-MT",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-pa",
+   "nome": "TRE-PA · Belém",
+   "uf": "PA",
+   "trf": "TRE-PA",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-pb",
+   "nome": "TRE-PB · João Pessoa",
+   "uf": "PB",
+   "trf": "TRE-PB",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-pe",
+   "nome": "TRE-PE · Recife",
+   "uf": "PE",
+   "trf": "TRE-PE",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-pi",
+   "nome": "TRE-PI · Teresina",
+   "uf": "PI",
+   "trf": "TRE-PI",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-pr",
+   "nome": "TRE-PR · Curitiba",
+   "uf": "PR",
+   "trf": "TRE-PR",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-rj",
+   "nome": "TRE-RJ · Rio de Janeiro",
+   "uf": "RJ",
+   "trf": "TRE-RJ",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-rn",
+   "nome": "TRE-RN · Natal",
+   "uf": "RN",
+   "trf": "TRE-RN",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-ro",
+   "nome": "TRE-RO · Porto Velho",
+   "uf": "RO",
+   "trf": "TRE-RO",
+   "fer": [
+    [
+     1,
+     4,
+     "Criação do Estado de Rondônia (feriado estadual)"
+    ],
+    [
+     1,
+     24,
+     "São Francisco de Sales (feriado municipal)"
+    ],
+    [
+     5,
+     24,
+     "N. Sra. Auxiliadora (feriado municipal)"
+    ],
+    [
+     10,
+     2,
+     "Santa Teresinha (feriado municipal)"
+    ]
+   ],
+   "conf": [],
+   "pendente": "Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."
+  },
+  {
+   "id": "tre-rr",
+   "nome": "TRE-RR · Boa Vista",
+   "uf": "RR",
+   "trf": "TRE-RR",
+   "fer": [
+    [
+     1,
+     20,
+     "São Sebastião (feriado municipal)"
+    ],
+    [
+     6,
+     29,
+     "São Pedro (feriado municipal)"
+    ],
+    [
+     7,
+     9,
+     "Aniversário de Boa Vista (feriado municipal)"
+    ],
+    [
+     10,
+     5,
+     "Dia do Estado de Roraima (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "pendente": "Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."
+  },
+  {
+   "id": "tre-rs",
+   "nome": "TRE-RS · Porto Alegre",
+   "uf": "RS",
+   "trf": "TRE-RS",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-sc",
+   "nome": "TRE-SC · Florianópolis",
+   "uf": "SC",
+   "trf": "TRE-SC",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-se",
+   "nome": "TRE-SE · Aracaju",
+   "uf": "SE",
+   "trf": "TRE-SE",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  },
+  {
+   "id": "tre-sp",
+   "nome": "TRE-SP · São Paulo",
+   "uf": "SP",
+   "trf": "TRE-SP",
+   "fer": [
+    [
+     1,
+     25,
+     "Fundação da Cidade de São Paulo (Secretaria e cartórios da Capital)"
+    ],
+    [
+     7,
+     9,
+     "Data Magna do Estado de São Paulo (feriado estadual)"
+    ]
+   ],
+   "conf": []
+  },
+  {
+   "id": "tre-to",
+   "nome": "TRE-TO · Palmas",
+   "uf": "TO",
+   "trf": "TRE-TO",
+   "fer": [],
+   "conf": [],
+   "pendente": true
+  }
+ ],
+ "avisos": [],
+ "nacional": {
+  "atualizado_em": "2026-12-04",
+  "dias": {
+   "2026-11-12": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   },
+   "2026-11-13": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   }
+  }
+ }
+}

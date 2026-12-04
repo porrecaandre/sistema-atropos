@@ -1,0 +1,362 @@
+{
+ "regiao": "trf",
+ "nome": "2º grau (TRFs)",
+ "tribunais": {
+  "TRF1": {
+   "nome": "TRF da 1ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF1 5/2026)",
+     "red": true
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (previsto)",
+     "red": true
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-05-28",
+     "Emenda de Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  },
+  "TRF2": {
+   "nome": "TRF da 2ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portarias PRES/TRF2 843 e 844/2025)",
+     "red": true
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portarias PRES/TRF2 843 e 844/2025)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  },
+  "TRF3": {
+   "nome": "TRF da 3ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (calendário TRF3 2026)",
+     "red": true
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (calendário TRF3 2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (calendário TRF3 2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  },
+  "TRF4": {
+   "nome": "TRF da 4ª Região",
+   "dias": {},
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-28",
+     "Dia do Servidor"
+    ]
+   ],
+   "pendente_ano": 2026
+  },
+  "TRF5": {
+   "nome": "TRF da 5ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Ato TRF5 219/2026 e Portaria JFAL 199/2025)",
+     "red": true
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Ato TRF5 219/2026)"
+    },
+    "2026-10-28": {
+     "n": "Dia do Servidor, ponto facultativo (Ato TRF5 219/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-28",
+     "Dia do Servidor"
+    ]
+   ],
+   "pendente_ano": 2027
+  },
+  "TRF6": {
+   "nome": "TRF da 6ª Região",
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF6 1/2026)",
+     "red": true
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor, transferido (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-05-27",
+     "Corpus Christi"
+    ],
+    [
+     "2027-10-29",
+     "Dia do Servidor (se transferido)"
+    ]
+   ],
+   "pendente_ano": 2027
+  }
+ },
+ "secoes": {
+  "RJ": {
+   "dias": {
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    },
+    "2026-06-29": {
+     "n": "Suspensão do expediente (Portaria PRES/TRF2 338/2026)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    }
+   }
+  }
+ },
+ "locais": [
+  {
+   "id": "trf1",
+   "nome": "TRF1 · Brasília/DF",
+   "uf": "DF",
+   "trf": "TRF1",
+   "fer": [],
+   "conf": [
+    [
+     11,
+     30,
+     "Dia do Evangélico (distrital)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "trf2",
+   "nome": "TRF2 · Rio de Janeiro/RJ",
+   "uf": "RJ",
+   "trf": "TRF2",
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-20": {
+     "n": "São Sebastião (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-02-13": {
+     "n": "Suspensão do expediente (Portarias PRES/TRF2 17 e 78/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-20",
+     "São Sebastião (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "trf3",
+   "nome": "TRF3 · São Paulo/SP",
+   "uf": "SP",
+   "trf": "TRF3",
+   "fer": [
+    [
+     7,
+     9,
+     "Revolução Constitucionalista (feriado estadual)"
+    ]
+   ],
+   "conf": [],
+   "dias": {
+    "2026-01-25": {
+     "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-01-25",
+     "Feriado municipal (provável)"
+    ]
+   ]
+  },
+  {
+   "id": "trf4",
+   "nome": "TRF4 · Porto Alegre/RS",
+   "uf": "RS",
+   "trf": "TRF4",
+   "fer": [],
+   "conf": [
+    [
+     9,
+     20,
+     "Revolução Farroupilha (estadual)"
+    ]
+   ],
+   "pendente": true
+  },
+  {
+   "id": "trf5",
+   "nome": "TRF5 · Recife/PE",
+   "uf": "PE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (estadual)"
+    ]
+   ],
+   "pendente": "Datas do Ato TRF5 219/2026 (sede do tribunal) aplicadas; falta a portaria da Seção Judiciária de Pernambuco.",
+   "dias": {
+    "2026-06-23": {
+     "n": "Véspera de São João, ponto facultativo (Ato TRF5 219/2026)"
+    },
+    "2026-06-24": {
+     "n": "São João (Ato TRF5 219/2026)"
+    },
+    "2026-07-16": {
+     "n": "N. Sra. do Carmo (Ato TRF5 219/2026)"
+    },
+    "2026-03-06": {
+     "n": "Data Magna de Pernambuco (Ato TRF5 219/2026)"
+    }
+   }
+  },
+  {
+   "id": "trf6",
+   "nome": "TRF6 · Belo Horizonte/MG",
+   "uf": "MG",
+   "trf": "TRF6",
+   "fer": [],
+   "conf": [],
+   "dias": {
+    "2026-08-15": {
+     "n": "Assunção de Nossa Senhora (Portaria Presi TRF6 1/2026, art. 2º)"
+    }
+   },
+   "provaveis": [
+    [
+     "2027-08-15",
+     "Assunção de Nossa Senhora (provável)"
+    ]
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "trf": "TRF3",
+   "texto": "<b>TRF3.</b> Datas de 2026 do calendário oficial ligadas aos jogos da Seleção e à Portaria CATRF3R 48/2025 ainda estão em conferência. Confira o calendário do tribunal."
+  },
+  {
+   "trf": "TRF4",
+   "texto": "<b>TRF4.</b> Pontos facultativos e feriados locais de 2026 ainda em conferência nas fontes oficiais. Confira as portarias do tribunal e da Seção Judiciária."
+  }
+ ],
+ "atualizado_em": "2026-12-04",
+ "verificado_em": "2026-12-04",
+ "nacional": {
+  "atualizado_em": "2026-12-04",
+  "dias": {
+   "2026-11-12": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   },
+   "2026-11-13": {
+    "n": "Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)",
+    "susp": true
+   }
+  }
+ }
+}

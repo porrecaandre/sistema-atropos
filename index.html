@@ -50,6 +50,8 @@
   select{appearance:auto}
   .seg{display:flex;background:#eef1f5;border-radius:9px;padding:3px;gap:3px}
   .seg button{flex:1;border:0;background:transparent;padding:9px 6px;border-radius:7px;font:inherit;font-weight:600;color:var(--muted);cursor:pointer}
+  .seg button.hide{display:none}
+  #segAtu button{font-size:13.5px;padding:9px 4px}
   .seg button.on{background:#fff;color:var(--blue);box-shadow:0 1px 3px rgba(0,0,0,.12)}
   .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
   .chip{border:1px solid #c9d2dc;background:#fff;border-radius:999px;padding:4px 11px;font-size:12.5px;cursor:pointer;color:var(--ink)}
@@ -231,6 +233,15 @@
       <h2>Dados da intimação</h2>
 
       <div class="field">
+        <span class="lbl">Atuação</span>
+        <div class="seg" id="segAtu">
+          <button type="button" data-v="jf" class="on">1º grau · JF</button>
+          <button type="button" data-v="trf">2º grau · TRF</button>
+          <button type="button" data-v="tre">Eleitoral · TRE</button>
+        </div>
+      </div>
+
+      <div class="field" id="boxForma">
         <span class="lbl">Como os autos chegaram</span>
         <label class="opt on" id="optE"><input type="radio" name="forma" value="eletronica" checked>
           <div><b>Recebidos no Sistema Único, sem ciência</b><span>Corre o prazo de leitura de 10 dias corridos. A intimação ocorre no 10º dia.</span></div></label>
@@ -246,13 +257,13 @@
         <input type="date" id="dataDisp">
       </div>
 
-      <div class="field">
+      <div class="field" id="boxRegiao">
         <label for="regiao">Região</label>
         <select id="regiao"></select>
       </div>
 
       <div class="field">
-        <label for="local">Local do juízo</label>
+        <label for="local" id="lblLocal">Local do juízo</label>
         <select id="local"></select>
         <div class="hint">Define os feriados estaduais e municipais aplicados.</div>
         <div class="base" id="baseInfo"></div>
@@ -264,6 +275,7 @@
         <div class="seg" id="segArea">
           <button type="button" data-v="penal" class="on">Penal</button>
           <button type="button" data-v="civel">Cível</button>
+          <button type="button" data-v="eleitoral" class="hide">Eleitoral</button>
         </div>
       </div>
 
@@ -343,11 +355,11 @@
 <div class="modal" id="ajuda" role="dialog" aria-modal="true" aria-labelledby="ajTit" hidden>
   <div class="mbox">
     <div class="mhead"><h2 id="ajTit">Como funciona o Sistema Átropos</h2><button type="button" class="mx" data-fecha aria-label="Fechar">×</button></div>
-    <nav class="mnav"><a href="#aj-o">Visão geral</a><a href="#aj-l">Prazo de leitura</a><a href="#aj-c">“Dar ciência”</a><a href="#aj-e">E-mail</a><a href="#aj-p">Área penal</a><a href="#aj-v">Área cível</a><a href="#aj-f">Feriados</a><a href="#aj-x">Alertas</a></nav>
+    <nav class="mnav"><a href="#aj-o">Visão geral</a><a href="#aj-l">Prazo de leitura</a><a href="#aj-c">“Dar ciência”</a><a href="#aj-e">E-mail</a><a href="#aj-p">Área penal</a><a href="#aj-v">Área cível</a><a href="#aj-t">2º grau</a><a href="#aj-el">Eleitoral</a><a href="#aj-f">Feriados</a><a href="#aj-x">Alertas</a></nav>
     <div class="mbody">
       <section id="aj-o"><h3>Visão geral</h3>
-        <p>O Sistema Átropos indica três datas para as manifestações do MPF na primeira instância da Justiça Federal: o fim do prazo de leitura da intimação eletrônica e o início e o término do prazo processual.</p>
-        <ol><li>Selecione a forma de intimação.</li>
+        <p>O Sistema Átropos indica três datas para as manifestações do MPF na Justiça Federal (1º e 2º graus) e nos Tribunais Regionais Eleitorais: o fim do prazo de leitura da intimação eletrônica e o início e o término do prazo processual.</p>
+        <ol><li>Escolha a atuação: 1º grau da Justiça Federal, 2º grau (TRF) ou eleitoral (TRE).</li><li>Selecione a forma de intimação.</li>
         <li>Informe a data, o local do juízo e a área.</li>
         <li>Escolha a manifestação. Se o juízo fixou prazo diverso, use “O juízo fixou prazo diferente?”.</li>
         <li>Na área penal, indique se há investigado ou réu preso.</li></ol>
@@ -371,6 +383,18 @@
         <li>Os prazos suspendem-se de 20/12 a 20/1 (CPC, art. 220).</li>
         <li>Terminando em dia de expediente reduzido, o prazo prorroga-se para o dia útil seguinte (CPC, art. 224, §1º).</li>
         <li>A impetração de mandado de segurança tem prazo decadencial de 120 dias corridos (Lei 12.016/2009, art. 23). Se o último dia não for útil, a calculadora antecipa o término para o dia útil anterior.</li></ul></section>
+      <section id="aj-t"><h3>2º grau (TRF)</h3>
+        <ul><li>Valem as mesmas regras de leitura e de contagem do 1º grau: dias corridos no penal (CPP, art. 798) e dias úteis no cível (CPC, art. 219).</li>
+        <li>Recursos aos tribunais superiores são interpostos no TRF. No penal, o prazo de 15 dias do recurso especial, do extraordinário e do agravo contra a inadmissão corre em dias corridos e sem dobra.</li>
+        <li>Pareceres do MP como fiscal da ordem jurídica têm prazo próprio, sem dobra (CPC, art. 178 e art. 180, §2º).</li>
+        <li>Os feriados são os da sede do tribunal e as datas fixadas pelo próprio TRF.</li></ul></section>
+      <section id="aj-el"><h3>Eleitoral (TRE)</h3>
+        <ul><li>Os prazos correm em dias corridos (Res. TSE 23.478/2016, art. 7º). Não há prazo em dobro para o MP.</li>
+        <li>No período eleitoral, de 15 de agosto até a data fixada no calendário, os prazos são contínuos e peremptórios e não se suspendem nem se prorrogam em sábados, domingos e feriados (LC 64/1990, art. 16).</li>
+        <li>Nesse período, a intimação do MP pelo PJe abre o prazo de imediato, sem prazo de leitura (Res. TSE 23.608/2019, art. 12, §7º). A calculadora adota essa regra para todos os feitos, por segurança.</li>
+        <li>Fora do período, o início e o término passam para o primeiro dia útil (CPC, art. 224) e os prazos ficam suspensos de 20/12 a 20/1 (Res. TSE 23.478/2016, art. 10).</li>
+        <li>Prazos em horas são convertidos em dias (24 horas = 1 dia). Na dúvida entre dois prazos, adota-se o menor.</li>
+        <li>Crimes eleitorais seguem as regras do CPP.</li></ul></section>
       <section id="aj-f"><h3>Feriados e dias sem expediente</h3>
         <p>Excluem-se sábados, domingos, feriados nacionais, feriados da Justiça Federal (Lei 5.010/1966, art. 62), inclusive o recesso de 20/12 a 6/1, feriados estaduais e municipais do local escolhido e dias sem expediente fixados pelo TRF ou pela Seção Judiciária.</p>
         <p>Dias com prazos suspensos por portaria não são contados. Indisponibilidade do sistema e expediente reduzido protraem o início e o término do prazo para o primeiro dia útil seguinte (CPC, art. 224, §1º).</p>
@@ -391,7 +415,12 @@ const G = {
   ipl:"Inquérito e denúncia", iplp:"Inquérito com investigado preso", cautelar:"Medidas cautelares e incidentes",
   instr:"Instrução e julgamento", rec:"Recursos e contrarrazões", jec:"Juizado Especial Criminal (Turma Recursal)",
   ms:"Mandado de segurança", cms:"Mandado de segurança", jud:"Prazo fixado pelo juízo (informe os dias)",
-  crec:"Recursos e contrarrazões", cdef:"Defesa, réplica e instrução", cprop:"Prazos próprios do MP (sem dobra)", cjud:"Prazo fixado pelo juízo (informe os dias)"
+  crec:"Recursos e contrarrazões", cdef:"Defesa, réplica e instrução", cprop:"Prazos próprios do MP (sem dobra)", cjud:"Prazo fixado pelo juízo (informe os dias)",
+  tpar:"Pareceres", tori:"Ação penal originária", trec:"Recursos e contrarrazões", tjud:"Prazo fixado pelo relator (informe os dias)",
+  tcpar:"Pareceres (prazos próprios, sem dobra)", tcrec:"Recursos e contrarrazões", tcjud:"Prazo fixado pelo relator (informe os dias)",
+  erep:"Representações e direito de resposta", ereg:"Registro de candidatura", eaije:"Ação de investigação judicial eleitoral (AIJE)",
+  edip:"Ações após a diplomação", erec:"Pareceres e recursos em geral", ejud:"Prazo fixado pelo relator (informe os dias)",
+  epori:"Ação penal originária", eprec:"Pareceres e recursos", epjud:"Prazo fixado pelo relator (informe os dias)"
 };
 const P46 = "CPP, art. 46 (réu preso: 5 dias; solto: 15 dias, contados do recebimento dos autos)";
 const TIPOS = [
@@ -464,14 +493,96 @@ const TIPOS = [
  {g:"cjud",a:"civel",id:"cj_acp",n:"Ação civil pública ou improbidade",...J},
  {g:"cjud",a:"civel",id:"cj_acordo",n:"Acordo, cumprimento de sentença ou execução",...J},
  {g:"cjud",a:"civel",id:"cj_outro",n:"Outra manifestação",...J},
+
+ /* ===== 2º grau: Procuradorias Regionais da República (TRF) ===== */
+ {at:"trf",g:"tpar",a:"penal",id:"tp_apelrec",n:"Parecer em apelação (crime punido com reclusão)",dias:10,base:"CPP, art. 610, c/c art. 613, II (prazo dobrado: 10 dias)"},
+ {at:"trf",g:"tpar",a:"penal",id:"tp_apeldet",n:"Parecer em apelação (detenção ou contravenção) ou em RESE",dias:5,base:"CPP, art. 610"},
+ {at:"trf",g:"tpar",a:"penal",id:"tp_hc",n:"Parecer em habeas corpus",dias:2,base:"Decreto-Lei 552/1969, art. 1º (2 dias)"},
+ {at:"trf",g:"tpar",a:"penal",id:"tp_ms",n:"Parecer em mandado de segurança",dias:10,base:"Lei 12.016/2009, art. 12 (prazo improrrogável)"},
+ {at:"trf",g:"tpar",a:"penal",id:"tp_rev",n:"Parecer em revisão criminal",dias:10,base:"CPP, art. 625, §5º"},
+ {at:"trf",g:"tori",a:"penal",id:"tp_den",n:"Denúncia ou arquivamento",reu:true,preso:5,solto:15,base:"Lei 8.038/1990, art. 1º, aplicável aos TRFs (Lei 8.658/1993)"},
+ {at:"trf",g:"tori",a:"penal",id:"tp_dil",n:"Requerimento de diligências após a instrução",dias:5,base:"Lei 8.038/1990, art. 10"},
+ {at:"trf",g:"tori",a:"penal",id:"tp_alf",n:"Alegações escritas",dias:15,base:"Lei 8.038/1990, art. 11"},
+ {at:"trf",g:"trec",a:"penal",id:"tp_resp",n:"Recurso especial ou extraordinário",dias:15,per:"rec",base:"CPC, art. 1.003, §5º, c/c CPP, art. 798 (dias corridos)",
+  nota:"O art. 26 da Lei 8.038/1990 foi revogado pelo CPC (art. 1.072, IV). No processo penal, o prazo corre em dias corridos e sem dobra para o MP."},
+ {at:"trf",g:"trec",a:"penal",id:"tp_respcontra",n:"Contrarrazões a recurso especial ou extraordinário",dias:15,base:"CPC, art. 1.030, c/c CPP, art. 798"},
+ {at:"trf",g:"trec",a:"penal",id:"tp_aresp",n:"Agravo em recurso especial ou extraordinário",dias:15,per:"rec",base:"CPC, art. 1.042, c/c CPP, art. 798 (dias corridos)",
+  nota:"Após o CPC/2015, o prazo é de 15 dias corridos (STF, ARE 993.407 e ARE 1.009.351 AgR). Há precedentes que aplicaram 5 dias (Súmula 699/STF) a agravos regidos pela lei anterior."},
+ {at:"trf",g:"trec",a:"penal",id:"tp_arespcontra",n:"Contrarrazões a agravo em recurso especial ou extraordinário",dias:15,base:"CPC, art. 1.042, §3º, c/c CPP, art. 798"},
+ {at:"trf",g:"trec",a:"penal",id:"tp_agint",n:"Agravo regimental ou interno",dias:5,per:"rec",base:"Lei 8.038/1990, art. 39 (5 dias)",nota:"Confira também o regimento interno do TRF."},
+ {at:"trf",g:"trec",a:"penal",id:"tp_ed",n:"Embargos de declaração",dias:2,per:"rec",base:"CPP, art. 619 (2 dias)"},
+ {at:"trf",g:"trec",a:"penal",id:"tp_rohc",n:"Recurso ordinário em habeas corpus (ao STJ)",dias:5,per:"rec",base:"Lei 8.038/1990, art. 30"},
+ {at:"trf",g:"trec",a:"penal",id:"tp_roms",n:"Recurso ordinário em mandado de segurança (ao STJ)",dias:15,per:"rec",base:"Lei 8.038/1990, art. 33"},
+ {at:"trf",g:"tjud",a:"penal",id:"tpj_cautelar",n:"Medida cautelar ou incidente em ação originária",...J},
+ {at:"trf",g:"tjud",a:"penal",id:"tpj_outro",n:"Outra manifestação",...J},
+
+ {at:"trf",g:"tcpar",a:"civel",id:"tc_parecer",n:"Parecer como fiscal da ordem jurídica (apelação, remessa, rescisória)",dias:30,proprio:true,base:"CPC, art. 178"},
+ {at:"trf",g:"tcpar",a:"civel",id:"tc_ai",n:"Parecer em agravo de instrumento",dias:15,proprio:true,base:"CPC, art. 1.019, III"},
+ {at:"trf",g:"tcpar",a:"civel",id:"tc_ms",n:"Parecer em mandado de segurança",dias:10,proprio:true,base:"Lei 12.016/2009, art. 12 (prazo improrrogável)"},
+ {at:"trf",g:"tcpar",a:"civel",id:"tc_cc",n:"Parecer em conflito de competência",dias:5,proprio:true,base:"CPC, art. 956"},
+ {at:"trf",g:"tcpar",a:"civel",id:"tc_irdr",n:"Parecer em incidente de resolução de demandas repetitivas",dias:15,proprio:true,base:"CPC, art. 982, III"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_resp",n:"Recurso especial ou extraordinário",dias:15,per:"rec",base:"CPC, art. 1.003, §5º"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_respcontra",n:"Contrarrazões a recurso especial ou extraordinário",dias:15,base:"CPC, art. 1.030"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_aresp",n:"Agravo em recurso especial ou extraordinário",dias:15,per:"rec",base:"CPC, art. 1.042"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_arespcontra",n:"Contrarrazões a agravo em recurso especial ou extraordinário",dias:15,base:"CPC, art. 1.042, §3º"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_agint",n:"Agravo interno",dias:15,per:"rec",base:"CPC, art. 1.021 e art. 1.003, §5º"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_agintcontra",n:"Contrarrazões a agravo interno",dias:15,base:"CPC, art. 1.021, §2º"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_ed",n:"Embargos de declaração",dias:5,per:"rec",base:"CPC, art. 1.023"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_edcontra",n:"Manifestação sobre embargos de declaração",dias:5,base:"CPC, art. 1.023, §2º"},
+ {at:"trf",g:"tcrec",a:"civel",id:"tc_roms",n:"Recurso ordinário em mandado de segurança (ao STJ)",dias:15,per:"rec",base:"CPC, art. 1.027, II, a, e art. 1.003, §5º"},
+ {at:"trf",g:"tcjud",a:"civel",id:"tcj_tutela",n:"Tutela provisória ou pedido de efeito suspensivo",...J},
+ {at:"trf",g:"tcjud",a:"civel",id:"tcj_outro",n:"Outra manifestação",...J},
+
+ /* ===== Eleitoral: Procuradorias Regionais Eleitorais (TRE) ===== */
+ {at:"tre",g:"erep",a:"eleitoral",id:"e_rep_par",n:"Parecer em representação ou direito de resposta",dias:1,base:"Res. TSE 23.608/2019, art. 19 (1 dia)"},
+ {at:"tre",g:"erep",a:"eleitoral",id:"e_rep_parrec",n:"Parecer em recurso no TRE",dias:1,base:"Res. TSE 23.608/2019, art. 23 (1 dia)"},
+ {at:"tre",g:"erep",a:"eleitoral",id:"e_rep_rec",n:"Recurso contra decisão de juiz auxiliar",dias:1,per:"rec",base:"Res. TSE 23.608/2019, art. 25 (1 dia)"},
+ {at:"tre",g:"erep",a:"eleitoral",id:"e_rep_agint",n:"Agravo interno",dias:1,per:"rec",base:"Res. TSE 23.608/2019, art. 24, §6º (1 dia)"},
+ {at:"tre",g:"erep",a:"eleitoral",id:"e_rep_ed",n:"Embargos de declaração",dias:1,per:"rec",base:"Res. TSE 23.608/2019, art. 24, §7º (1 dia)"},
+ {at:"tre",g:"erep",a:"eleitoral",id:"e_rep_respe",n:"Recurso especial ao TSE",dias:3,per:"rec",base:"Res. TSE 23.608/2019, art. 26 (3 dias)"},
+ {at:"tre",g:"ereg",a:"eleitoral",id:"e_reg_imp",n:"Impugnação ao pedido de registro (AIRC)",dias:5,per:"imp",base:"LC 64/1990, art. 3º (5 dias da publicação do pedido de registro)",
+  nota:"Informe a data de publicação do edital com o pedido de registro."},
+ {at:"tre",g:"ereg",a:"eleitoral",id:"e_reg_af",n:"Alegações finais",dias:5,base:"LC 64/1990, art. 6º"},
+ {at:"tre",g:"ereg",a:"eleitoral",id:"e_reg_par",n:"Parecer em recurso (eleições municipais)",dias:2,base:"LC 64/1990, art. 10"},
+ {at:"tre",g:"ereg",a:"eleitoral",id:"e_reg_rec",n:"Recurso ao TSE",dias:3,per:"rec",base:"LC 64/1990, art. 11, §2º"},
+ {at:"tre",g:"ereg",a:"eleitoral",id:"e_reg_contra",n:"Contrarrazões",dias:3,base:"LC 64/1990, art. 8º, §1º"},
+ {at:"tre",g:"eaije",a:"eleitoral",id:"e_aije_af",n:"Alegações finais",dias:2,base:"LC 64/1990, art. 22, X"},
+ {at:"tre",g:"eaije",a:"eleitoral",id:"e_aije_par",n:"Parecer após o relatório do corregedor",dias:2,base:"LC 64/1990, art. 22, XIII (48 horas)"},
+ {at:"tre",g:"edip",a:"eleitoral",id:"e_aime",n:"Ação de impugnação de mandato eletivo (AIME)",dias:15,decad:true,per:"decadA",evento:"Data da diplomação",base:"CF, art. 14, §10 (15 dias contados da diplomação)"},
+ {at:"tre",g:"edip",a:"eleitoral",id:"e_30a",n:"Representação por captação ou gasto ilícito (art. 30-A)",dias:15,decad:true,per:"decadA",evento:"Data da diplomação",base:"Lei 9.504/1997, art. 30-A (15 dias da diplomação)"},
+ {at:"tre",g:"edip",a:"eleitoral",id:"e_rced",n:"Recurso contra expedição de diploma (RCED)",dias:3,per:"rec",evento:"Último dia fixado para a diplomação",cont:true,base:"Código Eleitoral, art. 262, §3º (3 dias, suspenso de 20/12 a 20/1)"},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_parecer",n:"Parecer em recurso eleitoral",dias:5,base:"Código Eleitoral, art. 269, §1º"},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_ms",n:"Parecer em mandado de segurança",dias:10,base:"Lei 12.016/2009, art. 12 (prazo improrrogável)"},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_respe",n:"Recurso especial ou ordinário ao TSE",dias:3,per:"rec",base:"Código Eleitoral, art. 276, §1º"},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_respecontra",n:"Contrarrazões a recurso especial ou ordinário",dias:3,base:"Código Eleitoral, art. 278, §2º"},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_ag",n:"Agravo contra a inadmissão de recurso especial",dias:3,per:"rec",base:"Código Eleitoral, art. 279"},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_agcontra",n:"Contrarrazões ao agravo",dias:3,base:"Código Eleitoral, art. 279, §3º"},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_ed",n:"Embargos de declaração",dias:3,per:"rec",base:"Código Eleitoral, art. 275, §1º"},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_agint",n:"Agravo interno ou regimental",dias:3,per:"rec",base:"Res. TSE 23.478/2016, art. 7º, §3º; Código Eleitoral, art. 258",nota:"Confira também o regimento interno do TRE."},
+ {at:"tre",g:"erec",a:"eleitoral",id:"e_rec",n:"Outro recurso sem prazo especial",dias:3,per:"rec",base:"Código Eleitoral, art. 258"},
+ {at:"tre",g:"ejud",a:"eleitoral",id:"ej_contas",n:"Prestação de contas",...J},
+ {at:"tre",g:"ejud",a:"eleitoral",id:"ej_outro",n:"Outra manifestação",...J},
+
+ {at:"tre",g:"epori",a:"penal",id:"ep_den",n:"Denúncia ou arquivamento",reu:true,preso:5,solto:10,base:"Código Eleitoral, art. 357 (10 dias); réu preso: Lei 8.038/1990, art. 1º (5 dias)",
+  nota:"Há entendimento pela aplicação analógica da Lei 8.038/1990 (15 dias, réu solto). Por segurança, adota-se o prazo menor do Código Eleitoral."},
+ {at:"tre",g:"epori",a:"penal",id:"ep_alf",n:"Alegações finais",dias:5,base:"Código Eleitoral, art. 360 (5 dias)",
+  nota:"Se o relator adotar o rito da Lei 8.038/1990, o prazo é de 15 dias (art. 11). Por segurança, adota-se o menor."},
+ {at:"tre",g:"eprec",a:"penal",id:"ep_par",n:"Parecer em recurso criminal eleitoral",dias:5,base:"Código Eleitoral, art. 269, §1º"},
+ {at:"tre",g:"eprec",a:"penal",id:"ep_hc",n:"Parecer em habeas corpus",dias:2,base:"Decreto-Lei 552/1969, art. 1º (2 dias)"},
+ {at:"tre",g:"eprec",a:"penal",id:"ep_ms",n:"Parecer em mandado de segurança",dias:10,base:"Lei 12.016/2009, art. 12 (prazo improrrogável)"},
+ {at:"tre",g:"eprec",a:"penal",id:"ep_ed",n:"Embargos de declaração",dias:3,per:"rec",base:"Código Eleitoral, art. 275, §1º"},
+ {at:"tre",g:"eprec",a:"penal",id:"ep_respe",n:"Recurso especial ao TSE",dias:3,per:"rec",base:"Código Eleitoral, art. 276, §1º"},
+ {at:"tre",g:"eprec",a:"penal",id:"ep_respecontra",n:"Contrarrazões a recurso especial",dias:3,base:"Código Eleitoral, art. 278, §2º"},
+ {at:"tre",g:"eprec",a:"penal",id:"ep_ag",n:"Agravo contra a inadmissão de recurso especial",dias:3,per:"rec",base:"Código Eleitoral, art. 279"},
+ {at:"tre",g:"epjud",a:"penal",id:"epj_outro",n:"Outra manifestação",...J},
 ];
 
 /* =================== BASE DE DADOS =================== */
 /* Feriados locais, portarias, suspensões e avisos ficam em arquivos JSON por região (pasta dados/ do repositório).
    O app baixa só a região escolhida, guarda cópia no navegador e usa a cópia embutida abaixo se estiver sem internet. */
 const DADOS_URL=(location.hostname==="porrecaandre.github.io")?"dados/":"https://raw.githubusercontent.com/porrecaandre/sistema-atropos/main/dados/";
-const INDICE_EMB=/*INDICE*/{"atualizado_em":"2026-12-04","verificado_em":"2026-12-04","regioes":[{"id":"norte","nome":"Norte","ufs":["AC","AM","AP","PA","RO","RR","TO"],"locais":23,"atualizado_em":"2026-12-04"},{"id":"nordeste","nome":"Nordeste","ufs":["AL","BA","CE","MA","PB","PE","PI","RN","SE"],"locais":69,"atualizado_em":"2026-12-04"},{"id":"centro-oeste","nome":"Centro-Oeste","ufs":["DF","GO","MS","MT"],"locais":24,"atualizado_em":"2026-12-04"},{"id":"sudeste","nome":"Sudeste","ufs":["ES","MG","RJ","SP"],"locais":96,"atualizado_em":"2026-12-04"},{"id":"sul","nome":"Sul","ufs":["PR","RS","SC"],"locais":62,"atualizado_em":"2026-12-04"}]}/*FIM_INDICE*/;
-const EMBUTIDO=/*EMBUTIDO*/{"norte":{"regiao":"norte","nome":"Norte","atualizado_em":"2026-12-04","verificado_em":"2026-12-04","tribunais":{"TRF1":{"nome":"TRF da 1ª Região","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF1 5/2026)","red":true},"2026-04-20":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-06-04":{"n":"Corpus Christi, ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-06-05":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-08-10":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-10-30":{"n":"Dia do Servidor, transferido (Portaria Presi TRF1 5/2026)"},"2026-12-07":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2027-02-10":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (previsto)","red":true}},"provaveis":[["2027-05-27","Corpus Christi"],["2027-05-28","Emenda de Corpus Christi"],["2027-10-29","Dia do Servidor (se transferido)"]],"pendente_ano":2027}},"secoes":{},"locais":[{"id":"am-manaus","nome":"Manaus","uf":"AM","trf":"TRF1","fer":[[9,5,"Elevação do Amazonas (feriado estadual)"],[10,24,"Aniversário de Manaus (feriado municipal)"]],"conf":[]},{"id":"am-tabatinga","nome":"Tabatinga","uf":"AM","trf":"TRF1","fer":[[2,1,"Aniversário de Tabatinga (feriado municipal)"],[9,5,"Elevação do Amazonas (feriado estadual)"],[9,29,"Santos Anjos, padroeiro (feriado municipal)"]],"conf":[]},{"id":"rr-boavista","nome":"Boa Vista","uf":"RR","trf":"TRF1","fer":[[1,20,"São Sebastião (feriado municipal)"],[6,29,"São Pedro (feriado municipal)"],[7,9,"Aniversário de Boa Vista (feriado municipal)"],[10,5,"Dia do Estado de Roraima (feriado estadual)"]],"conf":[]},{"id":"ac-riobranco","nome":"Rio Branco","uf":"AC","trf":"TRF1","fer":[[6,15,"Aniversário do Acre (feriado estadual)"],[12,28,"Fundação de Rio Branco (feriado municipal)"]],"conf":[[1,20,"Dia do Católico (estadual)"],[1,23,"Dia do Evangélico (estadual)"],[3,8,"Dia Internacional da Mulher (estadual)"],[9,5,"Dia da Amazônia (estadual)"],[11,17,"Tratado de Petrópolis (estadual)"]]},{"id":"ac-cruzeirodosul","nome":"Cruzeiro do Sul","uf":"AC","trf":"TRF1","fer":[[6,15,"Aniversário do Acre (feriado estadual)"],[8,15,"N. Sra. da Glória (feriado municipal)"],[9,28,"Aniversário de Cruzeiro do Sul (feriado municipal)"]],"conf":[[1,20,"Dia do Católico (estadual)"],[1,23,"Dia do Evangélico (estadual)"],[3,8,"Dia Internacional da Mulher (estadual)"],[9,5,"Dia da Amazônia (estadual)"],[11,17,"Tratado de Petrópolis (estadual)"]]},{"id":"ro-portovelho","nome":"Porto Velho","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[1,24,"São Francisco de Sales (feriado municipal)"],[5,24,"N. Sra. Auxiliadora (feriado municipal)"],[10,2,"Santa Teresinha (feriado municipal)"]],"conf":[]},{"id":"ro-vilhena","nome":"Vilhena","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[5,24,"N. Sra. Auxiliadora (feriado municipal)"],[11,23,"Aniversário de Vilhena (feriado municipal)"]],"conf":[]},{"id":"ro-jiparana","nome":"Ji-Paraná","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[8,16,"São João Bosco (feriado municipal)"]],"conf":[[11,22,"Aniversário de Ji-Paraná (municipal)"]]},{"id":"pa-belem","nome":"Belém","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-altamira","nome":"Altamira","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-castanhal","nome":"Castanhal","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-itaituba","nome":"Itaituba","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-maraba","nome":"Marabá","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-paragominas","nome":"Paragominas","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-redencao","nome":"Redenção","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-santarem","nome":"Santarém","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-tucurui","nome":"Tucuruí","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"ap-macapa","nome":"Macapá","uf":"AP","trf":"TRF1","fer":[],"conf":[[9,13,"Criação do Território do Amapá (estadual)"]],"pendente":true},{"id":"ap-oiapoque","nome":"Oiapoque","uf":"AP","trf":"TRF1","fer":[],"conf":[[9,13,"Criação do Território do Amapá (estadual)"]],"pendente":true},{"id":"ap-laranjaldojari","nome":"Laranjal do Jari","uf":"AP","trf":"TRF1","fer":[],"conf":[[9,13,"Criação do Território do Amapá (estadual)"]],"pendente":true},{"id":"to-palmas","nome":"Palmas","uf":"TO","trf":"TRF1","fer":[],"conf":[[10,5,"Criação do Estado do Tocantins (estadual)"]],"pendente":true},{"id":"to-araguaina","nome":"Araguaína","uf":"TO","trf":"TRF1","fer":[],"conf":[[10,5,"Criação do Estado do Tocantins (estadual)"]],"pendente":true},{"id":"to-gurupi","nome":"Gurupi","uf":"TO","trf":"TRF1","fer":[],"conf":[[10,5,"Criação do Estado do Tocantins (estadual)"]],"pendente":true}],"avisos":[],"nacional":{"atualizado_em":"2026-12-04","dias":{"2026-11-12":{"n":"Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)","susp":true},"2026-11-13":{"n":"Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)","susp":true}}}}}/*FIM_EMBUTIDO*/;
+const INDICE_EMB=/*INDICE*/{"atualizado_em":"2026-12-04","verificado_em":"2026-12-04","regioes":[{"id":"norte","nome":"Norte","ufs":["AC","AM","AP","PA","RO","RR","TO"],"locais":23,"atualizado_em":"2026-12-04"},{"id":"nordeste","nome":"Nordeste","ufs":["AL","BA","CE","MA","PB","PE","PI","RN","SE"],"locais":69,"atualizado_em":"2026-12-04"},{"id":"centro-oeste","nome":"Centro-Oeste","ufs":["DF","GO","MS","MT"],"locais":24,"atualizado_em":"2026-12-04"},{"id":"sudeste","nome":"Sudeste","ufs":["ES","MG","RJ","SP"],"locais":96,"atualizado_em":"2026-12-04"},{"id":"sul","nome":"Sul","ufs":["PR","RS","SC"],"locais":62,"atualizado_em":"2026-12-04"}],"outros":["trf","eleitoral"]}/*FIM_INDICE*/;
+const EMBUTIDO=/*EMBUTIDO*/{"norte":{"regiao":"norte","nome":"Norte","atualizado_em":"2026-12-04","verificado_em":"2026-12-04","tribunais":{"TRF1":{"nome":"TRF da 1ª Região","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF1 5/2026)","red":true},"2026-04-20":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-06-04":{"n":"Corpus Christi, ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-06-05":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-08-10":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-10-30":{"n":"Dia do Servidor, transferido (Portaria Presi TRF1 5/2026)"},"2026-12-07":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2027-02-10":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (previsto)","red":true}},"provaveis":[["2027-05-27","Corpus Christi"],["2027-05-28","Emenda de Corpus Christi"],["2027-10-29","Dia do Servidor (se transferido)"]],"pendente_ano":2027}},"secoes":{},"locais":[{"id":"am-manaus","nome":"Manaus","uf":"AM","trf":"TRF1","fer":[[9,5,"Elevação do Amazonas (feriado estadual)"],[10,24,"Aniversário de Manaus (feriado municipal)"]],"conf":[]},{"id":"am-tabatinga","nome":"Tabatinga","uf":"AM","trf":"TRF1","fer":[[2,1,"Aniversário de Tabatinga (feriado municipal)"],[9,5,"Elevação do Amazonas (feriado estadual)"],[9,29,"Santos Anjos, padroeiro (feriado municipal)"]],"conf":[]},{"id":"rr-boavista","nome":"Boa Vista","uf":"RR","trf":"TRF1","fer":[[1,20,"São Sebastião (feriado municipal)"],[6,29,"São Pedro (feriado municipal)"],[7,9,"Aniversário de Boa Vista (feriado municipal)"],[10,5,"Dia do Estado de Roraima (feriado estadual)"]],"conf":[]},{"id":"ac-riobranco","nome":"Rio Branco","uf":"AC","trf":"TRF1","fer":[[6,15,"Aniversário do Acre (feriado estadual)"],[12,28,"Fundação de Rio Branco (feriado municipal)"]],"conf":[[1,20,"Dia do Católico (estadual)"],[1,23,"Dia do Evangélico (estadual)"],[3,8,"Dia Internacional da Mulher (estadual)"],[9,5,"Dia da Amazônia (estadual)"],[11,17,"Tratado de Petrópolis (estadual)"]]},{"id":"ac-cruzeirodosul","nome":"Cruzeiro do Sul","uf":"AC","trf":"TRF1","fer":[[6,15,"Aniversário do Acre (feriado estadual)"],[8,15,"N. Sra. da Glória (feriado municipal)"],[9,28,"Aniversário de Cruzeiro do Sul (feriado municipal)"]],"conf":[[1,20,"Dia do Católico (estadual)"],[1,23,"Dia do Evangélico (estadual)"],[3,8,"Dia Internacional da Mulher (estadual)"],[9,5,"Dia da Amazônia (estadual)"],[11,17,"Tratado de Petrópolis (estadual)"]]},{"id":"ro-portovelho","nome":"Porto Velho","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[1,24,"São Francisco de Sales (feriado municipal)"],[5,24,"N. Sra. Auxiliadora (feriado municipal)"],[10,2,"Santa Teresinha (feriado municipal)"]],"conf":[]},{"id":"ro-vilhena","nome":"Vilhena","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[5,24,"N. Sra. Auxiliadora (feriado municipal)"],[11,23,"Aniversário de Vilhena (feriado municipal)"]],"conf":[]},{"id":"ro-jiparana","nome":"Ji-Paraná","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[8,16,"São João Bosco (feriado municipal)"]],"conf":[[11,22,"Aniversário de Ji-Paraná (municipal)"]]},{"id":"pa-belem","nome":"Belém","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-altamira","nome":"Altamira","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-castanhal","nome":"Castanhal","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-itaituba","nome":"Itaituba","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-maraba","nome":"Marabá","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-paragominas","nome":"Paragominas","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-redencao","nome":"Redenção","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-santarem","nome":"Santarém","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"pa-tucurui","nome":"Tucuruí","uf":"PA","trf":"TRF1","fer":[],"conf":[[8,15,"Adesão do Pará (estadual)"]],"pendente":true},{"id":"ap-macapa","nome":"Macapá","uf":"AP","trf":"TRF1","fer":[],"conf":[[9,13,"Criação do Território do Amapá (estadual)"]],"pendente":true},{"id":"ap-oiapoque","nome":"Oiapoque","uf":"AP","trf":"TRF1","fer":[],"conf":[[9,13,"Criação do Território do Amapá (estadual)"]],"pendente":true},{"id":"ap-laranjaldojari","nome":"Laranjal do Jari","uf":"AP","trf":"TRF1","fer":[],"conf":[[9,13,"Criação do Território do Amapá (estadual)"]],"pendente":true},{"id":"to-palmas","nome":"Palmas","uf":"TO","trf":"TRF1","fer":[],"conf":[[10,5,"Criação do Estado do Tocantins (estadual)"]],"pendente":true},{"id":"to-araguaina","nome":"Araguaína","uf":"TO","trf":"TRF1","fer":[],"conf":[[10,5,"Criação do Estado do Tocantins (estadual)"]],"pendente":true},{"id":"to-gurupi","nome":"Gurupi","uf":"TO","trf":"TRF1","fer":[],"conf":[[10,5,"Criação do Estado do Tocantins (estadual)"]],"pendente":true}],"avisos":[],"nacional":{"atualizado_em":"2026-12-04","dias":{"2026-11-12":{"n":"Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)","susp":true},"2026-11-13":{"n":"Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)","susp":true}}}},"trf":{"regiao":"trf","nome":"2º grau (TRFs)","tribunais":{"TRF1":{"nome":"TRF da 1ª Região","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF1 5/2026)","red":true},"2026-04-20":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-06-04":{"n":"Corpus Christi, ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-06-05":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-08-10":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-10-30":{"n":"Dia do Servidor, transferido (Portaria Presi TRF1 5/2026)"},"2026-12-07":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2027-02-10":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (previsto)","red":true}},"provaveis":[["2027-05-27","Corpus Christi"],["2027-05-28","Emenda de Corpus Christi"],["2027-10-29","Dia do Servidor (se transferido)"]],"pendente_ano":2027},"TRF2":{"nome":"TRF da 2ª Região","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, ponto facultativo (Portarias PRES/TRF2 843 e 844/2025)","red":true},"2026-06-04":{"n":"Corpus Christi, ponto facultativo (Portarias PRES/TRF2 843 e 844/2025)"},"2026-10-30":{"n":"Dia do Servidor, ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"}},"provaveis":[["2027-05-27","Corpus Christi"],["2027-10-29","Dia do Servidor (se transferido)"]],"pendente_ano":2027},"TRF3":{"nome":"TRF da 3ª Região","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (calendário TRF3 2026)","red":true},"2026-06-04":{"n":"Corpus Christi (calendário TRF3 2026)"},"2026-10-30":{"n":"Dia do Servidor, transferido (calendário TRF3 2026)"}},"provaveis":[["2027-05-27","Corpus Christi"],["2027-10-29","Dia do Servidor (se transferido)"]],"pendente_ano":2027},"TRF4":{"nome":"TRF da 4ª Região","dias":{},"provaveis":[["2027-05-27","Corpus Christi"],["2027-10-28","Dia do Servidor"]],"pendente_ano":2026},"TRF5":{"nome":"TRF da 5ª Região","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, ponto facultativo (Ato TRF5 219/2026 e Portaria JFAL 199/2025)","red":true},"2026-06-04":{"n":"Corpus Christi, ponto facultativo (Ato TRF5 219/2026)"},"2026-10-28":{"n":"Dia do Servidor, ponto facultativo (Ato TRF5 219/2026)"}},"provaveis":[["2027-05-27","Corpus Christi"],["2027-10-28","Dia do Servidor"]],"pendente_ano":2027},"TRF6":{"nome":"TRF da 6ª Região","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF6 1/2026)","red":true},"2026-04-20":{"n":"Ponto facultativo (Portaria Presi TRF6 1/2026)"},"2026-06-04":{"n":"Corpus Christi (Portaria Presi TRF6 1/2026)"},"2026-06-05":{"n":"Ponto facultativo (Portaria Presi TRF6 1/2026)"},"2026-08-10":{"n":"Ponto facultativo (Portaria Presi TRF6 1/2026)"},"2026-10-30":{"n":"Dia do Servidor, transferido (Portaria Presi TRF6 1/2026)"},"2026-12-07":{"n":"Ponto facultativo (Portaria Presi TRF6 1/2026)"}},"provaveis":[["2027-05-27","Corpus Christi"],["2027-10-29","Dia do Servidor (se transferido)"]],"pendente_ano":2027}},"secoes":{"RJ":{"dias":{"2026-04-20":{"n":"Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"},"2026-06-05":{"n":"Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"},"2026-06-29":{"n":"Suspensão do expediente (Portaria PRES/TRF2 338/2026)"},"2026-08-10":{"n":"Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"},"2026-12-07":{"n":"Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"}}}},"locais":[{"id":"trf1","nome":"TRF1 · Brasília/DF","uf":"DF","trf":"TRF1","fer":[],"conf":[[11,30,"Dia do Evangélico (distrital)"]],"pendente":true},{"id":"trf2","nome":"TRF2 · Rio de Janeiro/RJ","uf":"RJ","trf":"TRF2","fer":[[4,23,"São Jorge (feriado estadual)"]],"conf":[],"dias":{"2026-01-20":{"n":"São Sebastião (Portaria PRES/TRF2 844/2025)"},"2026-02-13":{"n":"Suspensão do expediente (Portarias PRES/TRF2 17 e 78/2026)"}},"provaveis":[["2027-01-20","São Sebastião (provável)"]]},{"id":"trf3","nome":"TRF3 · São Paulo/SP","uf":"SP","trf":"TRF3","fer":[[7,9,"Revolução Constitucionalista (feriado estadual)"]],"conf":[],"dias":{"2026-01-25":{"n":"Feriado municipal (Portaria DFORSP 338/2026)"}},"provaveis":[["2027-01-25","Feriado municipal (provável)"]]},{"id":"trf4","nome":"TRF4 · Porto Alegre/RS","uf":"RS","trf":"TRF4","fer":[],"conf":[[9,20,"Revolução Farroupilha (estadual)"]],"pendente":true},{"id":"trf5","nome":"TRF5 · Recife/PE","uf":"PE","trf":"TRF5","fer":[],"conf":[[3,6,"Data Magna de Pernambuco (estadual)"]],"pendente":"Datas do Ato TRF5 219/2026 (sede do tribunal) aplicadas; falta a portaria da Seção Judiciária de Pernambuco.","dias":{"2026-06-23":{"n":"Véspera de São João, ponto facultativo (Ato TRF5 219/2026)"},"2026-06-24":{"n":"São João (Ato TRF5 219/2026)"},"2026-07-16":{"n":"N. Sra. do Carmo (Ato TRF5 219/2026)"},"2026-03-06":{"n":"Data Magna de Pernambuco (Ato TRF5 219/2026)"}}},{"id":"trf6","nome":"TRF6 · Belo Horizonte/MG","uf":"MG","trf":"TRF6","fer":[],"conf":[],"dias":{"2026-08-15":{"n":"Assunção de Nossa Senhora (Portaria Presi TRF6 1/2026, art. 2º)"}},"provaveis":[["2027-08-15","Assunção de Nossa Senhora (provável)"]]}],"avisos":[{"trf":"TRF3","texto":"<b>TRF3.</b> Datas de 2026 do calendário oficial ligadas aos jogos da Seleção e à Portaria CATRF3R 48/2025 ainda estão em conferência. Confira o calendário do tribunal."},{"trf":"TRF4","texto":"<b>TRF4.</b> Pontos facultativos e feriados locais de 2026 ainda em conferência nas fontes oficiais. Confira as portarias do tribunal e da Seção Judiciária."}],"atualizado_em":"2026-12-04","verificado_em":"2026-12-04","nacional":{"atualizado_em":"2026-12-04","dias":{"2026-11-12":{"n":"Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)","susp":true},"2026-11-13":{"n":"Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)","susp":true}}}},"eleitoral":{"regiao":"eleitoral","nome":"Eleitoral (TREs)","atualizado_em":"2026-12-04","verificado_em":"2026-12-04","periodos":[{"nome":"Eleições 2026","inicio":"2026-08-15","fim":"2026-12-18","fonte":"LC 64/1990, art. 16; Res. TSE 23.608/2019, art. 7º; diplomação até 18/12/2026 (calendário eleitoral)"},{"nome":"Eleições 2028","inicio":"2028-08-15","fim":null,"fonte":"LC 64/1990, art. 16; data final a confirmar no calendário eleitoral de 2028"}],"tribunais":{"TRE-AC":{"nome":"TRE-AC","dias":{}},"TRE-AL":{"nome":"TRE-AL","dias":{}},"TRE-AM":{"nome":"TRE-AM","dias":{}},"TRE-AP":{"nome":"TRE-AP","dias":{}},"TRE-BA":{"nome":"TRE-BA","dias":{}},"TRE-CE":{"nome":"TRE-CE","dias":{}},"TRE-DF":{"nome":"TRE-DF","dias":{}},"TRE-ES":{"nome":"TRE-ES","dias":{}},"TRE-GO":{"nome":"TRE-GO","dias":{}},"TRE-MA":{"nome":"TRE-MA","dias":{}},"TRE-MG":{"nome":"TRE-MG","dias":{}},"TRE-MS":{"nome":"TRE-MS","dias":{}},"TRE-MT":{"nome":"TRE-MT","dias":{}},"TRE-PA":{"nome":"TRE-PA","dias":{}},"TRE-PB":{"nome":"TRE-PB","dias":{}},"TRE-PE":{"nome":"TRE-PE","dias":{}},"TRE-PI":{"nome":"TRE-PI","dias":{}},"TRE-PR":{"nome":"TRE-PR","dias":{}},"TRE-RJ":{"nome":"TRE-RJ","dias":{}},"TRE-RN":{"nome":"TRE-RN","dias":{}},"TRE-RO":{"nome":"TRE-RO","dias":{}},"TRE-RR":{"nome":"TRE-RR","dias":{}},"TRE-RS":{"nome":"TRE-RS","dias":{}},"TRE-SC":{"nome":"TRE-SC","dias":{}},"TRE-SE":{"nome":"TRE-SE","dias":{}},"TRE-SP":{"nome":"TRE-SP","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (Portaria TRE-SP 261/2025)","red":true},"2026-04-20":{"n":"Ponto facultativo (Portaria TRE-SP 261/2025, redação da Portaria TRE-SP 122/2026)"},"2026-06-04":{"n":"Corpus Christi (Portaria TRE-SP 261/2025)"},"2026-06-05":{"n":"Ponto facultativo (Portaria TRE-SP 122/2026)"},"2026-07-10":{"n":"Ponto facultativo (Portaria TRE-SP 122/2026)"},"2026-08-10":{"n":"Dia dos Cursos Jurídicos, antecipado de 11/8 (Portaria TRE-SP 245/2026)"},"2026-08-11":{"n":"Expediente normal: feriado antecipado para 10/8 (Portaria TRE-SP 245/2026)","util":true},"2026-10-28":{"n":"Dia do Servidor Público (Portaria TRE-SP 261/2025)"}}},"TRE-TO":{"nome":"TRE-TO","dias":{}}},"secoes":{},"locais":[{"id":"tre-ac","nome":"TRE-AC · Rio Branco","uf":"AC","trf":"TRE-AC","fer":[[6,15,"Aniversário do Acre (feriado estadual)"],[12,28,"Fundação de Rio Branco (feriado municipal)"]],"conf":[[1,20,"Dia do Católico (estadual)"],[1,23,"Dia do Evangélico (estadual)"],[3,8,"Dia Internacional da Mulher (estadual)"],[9,5,"Dia da Amazônia (estadual)"],[11,17,"Tratado de Petrópolis (estadual)"]],"pendente":"Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."},{"id":"tre-al","nome":"TRE-AL · Maceió","uf":"AL","trf":"TRE-AL","fer":[],"conf":[],"pendente":true},{"id":"tre-am","nome":"TRE-AM · Manaus","uf":"AM","trf":"TRE-AM","fer":[[9,5,"Elevação do Amazonas (feriado estadual)"],[10,24,"Aniversário de Manaus (feriado municipal)"]],"conf":[],"pendente":"Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."},{"id":"tre-ap","nome":"TRE-AP · Macapá","uf":"AP","trf":"TRE-AP","fer":[],"conf":[],"pendente":true},{"id":"tre-ba","nome":"TRE-BA · Salvador","uf":"BA","trf":"TRE-BA","fer":[],"conf":[],"pendente":true},{"id":"tre-ce","nome":"TRE-CE · Fortaleza","uf":"CE","trf":"TRE-CE","fer":[],"conf":[],"pendente":true},{"id":"tre-df","nome":"TRE-DF · Brasília","uf":"DF","trf":"TRE-DF","fer":[],"conf":[],"pendente":true},{"id":"tre-es","nome":"TRE-ES · Vitória","uf":"ES","trf":"TRE-ES","fer":[],"conf":[],"pendente":true},{"id":"tre-go","nome":"TRE-GO · Goiânia","uf":"GO","trf":"TRE-GO","fer":[],"conf":[],"pendente":true},{"id":"tre-ma","nome":"TRE-MA · São Luís","uf":"MA","trf":"TRE-MA","fer":[],"conf":[],"pendente":true},{"id":"tre-mg","nome":"TRE-MG · Belo Horizonte","uf":"MG","trf":"TRE-MG","fer":[],"conf":[],"pendente":true},{"id":"tre-ms","nome":"TRE-MS · Campo Grande","uf":"MS","trf":"TRE-MS","fer":[],"conf":[],"pendente":true},{"id":"tre-mt","nome":"TRE-MT · Cuiabá","uf":"MT","trf":"TRE-MT","fer":[],"conf":[],"pendente":true},{"id":"tre-pa","nome":"TRE-PA · Belém","uf":"PA","trf":"TRE-PA","fer":[],"conf":[],"pendente":true},{"id":"tre-pb","nome":"TRE-PB · João Pessoa","uf":"PB","trf":"TRE-PB","fer":[],"conf":[],"pendente":true},{"id":"tre-pe","nome":"TRE-PE · Recife","uf":"PE","trf":"TRE-PE","fer":[],"conf":[],"pendente":true},{"id":"tre-pi","nome":"TRE-PI · Teresina","uf":"PI","trf":"TRE-PI","fer":[],"conf":[],"pendente":true},{"id":"tre-pr","nome":"TRE-PR · Curitiba","uf":"PR","trf":"TRE-PR","fer":[],"conf":[],"pendente":true},{"id":"tre-rj","nome":"TRE-RJ · Rio de Janeiro","uf":"RJ","trf":"TRE-RJ","fer":[],"conf":[],"pendente":true},{"id":"tre-rn","nome":"TRE-RN · Natal","uf":"RN","trf":"TRE-RN","fer":[],"conf":[],"pendente":true},{"id":"tre-ro","nome":"TRE-RO · Porto Velho","uf":"RO","trf":"TRE-RO","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[1,24,"São Francisco de Sales (feriado municipal)"],[5,24,"N. Sra. Auxiliadora (feriado municipal)"],[10,2,"Santa Teresinha (feriado municipal)"]],"conf":[],"pendente":"Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."},{"id":"tre-rr","nome":"TRE-RR · Boa Vista","uf":"RR","trf":"TRE-RR","fer":[[1,20,"São Sebastião (feriado municipal)"],[6,29,"São Pedro (feriado municipal)"],[7,9,"Aniversário de Boa Vista (feriado municipal)"],[10,5,"Dia do Estado de Roraima (feriado estadual)"]],"conf":[],"pendente":"Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."},{"id":"tre-rs","nome":"TRE-RS · Porto Alegre","uf":"RS","trf":"TRE-RS","fer":[],"conf":[],"pendente":true},{"id":"tre-sc","nome":"TRE-SC · Florianópolis","uf":"SC","trf":"TRE-SC","fer":[],"conf":[],"pendente":true},{"id":"tre-se","nome":"TRE-SE · Aracaju","uf":"SE","trf":"TRE-SE","fer":[],"conf":[],"pendente":true},{"id":"tre-sp","nome":"TRE-SP · São Paulo","uf":"SP","trf":"TRE-SP","fer":[[1,25,"Fundação da Cidade de São Paulo (Secretaria e cartórios da Capital)"],[7,9,"Data Magna do Estado de São Paulo (feriado estadual)"]],"conf":[]},{"id":"tre-to","nome":"TRE-TO · Palmas","uf":"TO","trf":"TRE-TO","fer":[],"conf":[],"pendente":true}],"avisos":[],"nacional":{"atualizado_em":"2026-12-04","dias":{"2026-11-12":{"n":"Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)","susp":true},"2026-11-13":{"n":"Prazos suspensos em todo o país (Portaria Presidência CNJ 551/2026, instabilidade do Microsoft 365)","susp":true}}}}}/*FIM_EMBUTIDO*/;
 let INDICE=INDICE_EMB, REG=null, FONTE="";
 
 const DIAS_SEM=["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"];
@@ -486,9 +597,10 @@ function pascoa(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=
  h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),
  mes=Math.floor((h+l-7*m+114)/31),dia=((h+l-7*m+114)%31)+1;return mk(y,mes,dia);}
 
-const cfg={regiao:"norte",local:"am-manaus",extras:[]};
+const cfg={atu:"jf",regiao:"norte",local:"am-manaus",locs:{},extras:[]};
+const ARQ=()=>cfg.atu==="trf"?"trf":cfg.atu==="tre"?"eleitoral":cfg.regiao;
 const locAtual=()=>REG&&(REG.locais.find(l=>l.id===cfg.local)||REG.locais[0]);
-const nomeLoc=l=>l?l.nome+"/"+l.uf:"";
+const nomeLoc=l=>l?(cfg.atu==="jf"?l.nome+"/"+l.uf:l.nome):"";
 /* Dias de portaria aplicáveis ao local: TRF, depois Seção Judiciária (UF), depois o próprio local.
    red = expediente reduzido ou indisponibilidade (CPC, art. 224, §1º); susp = prazos suspensos (dia não contado). */
 function portarias(){
@@ -515,7 +627,8 @@ function feriados(y){
   put(add(P,-48),`Carnaval (${L50}, III)`); put(add(P,-47),`Carnaval (${L50}, III)`);
   for(let i=-4;i<=0;i++) put(add(P,i),`Semana Santa (${L50}, II)`);
   if(loc) (loc.fer||[]).forEach(([m,d,n])=>put(mk(y,m,d),n));
-  Object.entries(portarias()).forEach(([k,v])=>{ if(k.startsWith(y+"-") && !v.red) put(parse(k),v.n); });
+  Object.entries(portarias()).forEach(([k,v])=>{ if(k.startsWith(y+"-") && !v.red && !v.util) put(parse(k),v.n); });
+  Object.entries(portarias()).forEach(([k,v])=>{ if(k.startsWith(y+"-") && v.util) F.delete(k); });
   cfg.extras.forEach(s=>{ if(s.startsWith(y+"-")) put(parse(s),"Dia sem expediente informado pelo usuário"); });
   cache[ck]=F; return F;
 }
@@ -526,8 +639,18 @@ const suspP=dt=>{const v=portarias()[key(dt)]; return !!(v&&v.susp);};
 const emSusp=dt=>{const m=dt.getMonth()+1,d=dt.getDate();return (m===12&&d>=20)||(m===1&&d<=20);};
 
 /* =================== CÁLCULO =================== */
+/* Período eleitoral: prazos contínuos e peremptórios, sem suspensão em sábados, domingos e feriados (LC 64/1990, art. 16; Res. TSE 23.478/2016, art. 7º, §1º). */
+function periodoEleitoral(dt){
+  const k=key(dt); return ((REG&&REG.periodos)||[]).find(q=>k>=q.inicio&&k<=(q.fim||q.inicio.slice(0,4)+"-12-31"))||null;
+}
 function contarPrazo(area,intim,n,susp){
   let d=add(intim,1);
+  if(area==="eleitper"){ const fimN=add(d,n-1); return {ini:d,fimNominal:fimN,fim:fimN}; }
+  if(area==="decadN"){ const fimN=add(d,n-1); return {ini:d,fimNominal:fimN,fim:fimN}; }
+  if(area==="eleitcont"){ // contínuo, só suspenso de 20/12 a 20/1, sem prorrogação (CE, art. 262, §3º)
+    let c=0,cur=d; while(true){ if(!emSusp(cur)){c++; if(c===n) break;} cur=add(cur,1); }
+    return {ini:d,fimNominal:cur,fim:cur};
+  }
   if(area==="decad"){ // prazo decadencial: corrido, sem suspensão; se o último dia não for útil, antecipa (critério seguro)
     const fimN=add(d,n-1); let fim=fimN;
     while(naoUtil(fim)||reduz(fim)) fim=add(fim,-1);
@@ -550,12 +673,21 @@ function contarPrazo(area,intim,n,susp){
 }
 function calcular(p){
   const r={p};
-  if(p.forma==="eletronica"){ r.lIni=add(p.disp,1); r.intim=add(p.disp,10); r.motFim=motivo(r.intim); }
-  else r.intim=p.disp;
   r.modo=p.tipo.decad&&!p.judicial?"decad":p.area;
+  if(r.modo==="eleitoral") r.per0=periodoEleitoral(p.disp);
+  if(p.forma==="eletronica"&&r.per0){ r.semLeitura=true; r.intim=p.disp; }
+  else if(p.forma==="eletronica"){ r.lIni=add(p.disp,1); r.intim=add(p.disp,10); r.motFim=motivo(r.intim); }
+  else r.intim=p.disp;
   r.base=p.diasBase; r.dobro=r.modo==="civel"&&p.dobro; r.n=r.dobro?r.base*2:r.base;
-  r.susp=r.modo==="civel"?true:r.modo==="decad"?false:!p.exc;
-  Object.assign(r,contarPrazo(r.modo,r.intim,r.n,r.susp));
+  r.susp=r.modo==="civel"?true:r.modo==="decad"?false:r.modo==="eleitoral"?true:!p.exc;
+  if(r.modo==="decad"&&p.tipo.evento){ Object.assign(r,contarPrazo("decadN",r.intim,r.n)); r.decadN=true; }
+  else if(r.modo==="eleitoral"&&p.tipo.cont){ r.cont=true; Object.assign(r,contarPrazo("eleitcont",r.intim,r.n)); }
+  else if(r.modo==="eleitoral"){
+    const q=periodoEleitoral(r.intim), e=contarPrazo("eleitper",r.intim,r.n);
+    if(q && key(e.fim)<=(q.fim||q.inicio.slice(0,4)+"-12-31")){ r.periodo=q; r.susp=false; Object.assign(r,e); }
+    else Object.assign(r,contarPrazo("penal",r.intim,r.n,true));
+  }
+  if(!r.ini) Object.assign(r,contarPrazo(r.modo,r.intim,r.n,r.susp));
   r.per = p.tipo.per||null;
   if(p.area==="penal"&&p.preso) r.per = r.per||"preso", r.preso=true;
   return r;
@@ -565,6 +697,8 @@ const PER={rec:"Perdido o prazo, o recurso não será conhecido (intempestividad
   juri:"Perdido o prazo, preclui o direito de arrolar testemunhas e requerer diligências para o plenário.",
   revelia:"Perdido o prazo, ocorre a revelia (CPC, art. 344), ressalvadas as hipóteses do art. 345.",
   decad:"Perdido o prazo, extingue-se o direito de impetrar o mandado de segurança (Lei 12.016/2009, art. 23).",
+  decadA:"Perdido o prazo, extingue-se o direito de ajuizar a ação (prazo decadencial).",
+  imp:"Perdido o prazo, o MP não poderá mais impugnar o pedido de registro (LC 64/1990, art. 3º).",
   preso:"Investigado ou réu preso: o excesso de prazo pode levar ao relaxamento da prisão."};
 function perAlerta(r){
   if(!r.per) return `<div class="info" style="background:#f4f6f8;border-color:#e1e6eb;color:#4a5866">Prazo não peremptório: o atraso não faz o MPF perder o direito processual, mas pode ter reflexos correicionais.</div>`;
@@ -574,9 +708,9 @@ function perAlerta(r){
 function barra(r){
   const p=r.p, D=p.disp, tot=diff(D,r.fim)+1, pc=(a,b)=>((diff(a,b)+1)/tot*100).toFixed(3);
   const sg=(a,b,c,t)=> diff(a,b)>=0?`<div class="sg ${c}" style="width:${pc(a,b)}%" title="${t}"></div>`:"";
-  const ini0={eletronica:"Ingresso",ciencia:"Ciência",email:"E-mail"}[p.forma];
+  const ini0=p.tipo.evento?"Referência":r.semLeitura?"Intimação":{eletronica:"Ingresso",ciencia:"Ciência",email:"E-mail"}[p.forma];
   let h=sg(D,D,"s0",ini0), leg=[];
-  if(p.forma==="eletronica"){ h+=sg(add(D,1),r.intim,"s1","Leitura"); leg.push(`<span><i class="k1"></i>Leitura ${br(r.lIni).slice(0,5)} a ${br(r.intim).slice(0,5)}</span>`); }
+  if(p.forma==="eletronica"&&!r.semLeitura){ h+=sg(add(D,1),r.intim,"s1","Leitura"); leg.push(`<span><i class="k1"></i>Leitura ${br(r.lIni).slice(0,5)} a ${br(r.intim).slice(0,5)}</span>`); }
   const ga=add(r.intim,1), gb=add(r.ini,-1);
   if(diff(ga,gb)>=0){ h+=sg(ga,gb,"s2","Sem contagem"); leg.push(`<span><i class="k2"></i>Sem contagem</span>`); }
   h+=sg(r.ini,r.fim,"s3","Prazo processual"); leg.push(`<span><i class="k3"></i>Prazo ${br(r.ini).slice(0,5)} a ${br(r.fim).slice(0,5)}</span>`);
@@ -591,7 +725,12 @@ function tocaSusp(a,b){ for(let d=a;d<=b;d=add(d,1)) if(emSusp(d)) return true; 
 /* =================== EXPLICAÇÃO (concisa) =================== */
 function explicar(r){
   const p=r.p,t=p.tipo,S=[],B=[],I=[];
-  if(p.forma==="eletronica"){
+  if(r.semLeitura){
+    S.push(`<b>Período eleitoral${r.per0.nome?" ("+r.per0.nome+")":""}:</b> a intimação do MP pelo PJe abre o prazo de imediato, sem prazo de leitura. Considera-se feita em ${br(r.intim)} (critério mais seguro).`);
+    B.push("Res. TSE 23.608/2019, art. 12, §7º (abertura automática e imediata do prazo)");
+  } else if(p.tipo.evento){
+    S.push(`<b>${p.tipo.evento}:</b> ${br(r.intim)}.`);
+  } else if(p.forma==="eletronica"){
     let s=`<b>Leitura:</b> 10 dias corridos a partir do dia seguinte ao ingresso, de ${br(r.lIni)} a ${br(r.intim)}. A intimação considera-se feita no 10º dia.`;
     if(r.motFim) s+=` Esse dia é ${r.motFim.split(" (")[0].toLowerCase()==="sábado"||r.motFim==="domingo"?r.motFim:"dia sem expediente ("+r.motFim.split(" (")[0]+")"}, mas a intimação não se prorroga (critério mais seguro).`;
     S.push(s);
@@ -607,8 +746,27 @@ function explicar(r){
   const orig = p.judicial ? "fixado pelo juízo" : `(${t.base.split(" (")[0]})`;
   if(r.modo==="decad"){
     S.push(`<b>Prazo decadencial:</b> ${r.n} dias corridos ${orig}, contados a partir de ${br(r.ini)}. Não se suspende nem se interrompe, nem no recesso.`);
-    S.push(`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)})`+(r.antecipado?`. O 120º dia (${br(r.fimNominal)}) não tem expediente; por segurança, considere o último dia útil anterior.`:"."));
+    if(r.decadN){ S.push(`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)}).`); if(naoUtil(r.fim)) I.push(`O último dia não tem expediente, mas o ajuizamento pelo PJe é possível nesse dia. A calculadora não aplica prorrogação (critério mais seguro).`); }
+    else S.push(`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)})`+(r.antecipado?`. O ${r.n}º dia (${br(r.fimNominal)}) não tem expediente; por segurança, considere o último dia útil anterior.`:"."));
     B.push(t.base);
+  } else if(r.modo==="eleitoral"){
+    if(r.cont){
+      S.push(`<b>Prazo:</b> ${r.n} dias ${orig}, contínuos a partir de ${br(r.ini)}, com suspensão de 20/12 a 20/1 e retomada da contagem em seguida.`);
+      S.push(`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)}). Sem prorrogação (critério mais seguro).`);
+    } else if(r.periodo){
+      S.push(`<b>Prazo:</b> ${r.n} dia(s) ${orig}, contínuos e peremptórios. No período eleitoral, não se suspendem nem se prorrogam em sábados, domingos e feriados. Começa em ${br(r.ini)}.`);
+      S.push(`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)}).`);
+      B.push("LC 64/1990, art. 16; Res. TSE 23.478/2016, art. 7º, §1º; Res. TSE 23.608/2019, art. 7º");
+      I.push(`Período eleitoral considerado: ${br(parse(r.periodo.inicio))} a ${r.periodo.fim?br(parse(r.periodo.fim)):"data ainda não fixada (adotado 31/12, critério mais seguro)"}.`);
+    } else {
+      S.push(`<b>Prazo:</b> ${r.n} dia(s) corridos ${orig}, sem dobra para o MP. Fora do período eleitoral, o início e o término passam para o primeiro dia útil: ${br(r.ini)}.${pulo(r)}`);
+      let f=`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)})`; if(r.prorrogado) f+=`. O último dia (${br(r.fimNominal)}) não era útil, por isso passou para o dia útil seguinte`;
+      S.push(f+".");
+      B.push("Res. TSE 23.478/2016, art. 7º, caput e §2º (dias corridos; CPC, art. 224)");
+      if(tocaSusp(r.intim,r.fim)){ I.push("Os dias de 20/12 a 20/1 não foram contados (suspensão de prazos)."); B.push("Res. TSE 23.478/2016, art. 10 (suspensão de 20/12 a 20/1)"); }
+    }
+    if(!p.judicial) B.push(t.base);
+    I.push("A calculadora não aplica prazo em dobro ao MP na Justiça Eleitoral (critério mais seguro). Prazos em horas foram convertidos em dias.");
   } else if(p.area==="penal"){
     S.push(`<b>Prazo:</b> ${r.n} dia(s) corridos ${orig}, sem dobra para o MP. Começa no primeiro dia útil após a intimação: ${br(r.ini)}.${pulo(r)}`);
     let f=`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)})`;
@@ -643,11 +801,11 @@ function linhaTempo(r){
   const ate = r.fimNominal>r.fim ? r.fimNominal : r.fim;
   for(let d=p.disp; d<=ate; d=add(d,1)){
     const k=key(d),mot=motivo(d); let cls="",tag="";
-    if(k===key(p.disp)) tag=`<span class="pill p-l">${{eletronica:"Ingresso",ciencia:"Ciência",email:"E-mail (COJUD)"}[p.forma]}</span>`;
-    else if(p.forma==="eletronica"&&d<=r.intim) tag=`<span class="pill p-l">Leitura ${diff(p.disp,d)}/10</span>`;
-    if(k===key(r.intim)){ tag+=` <span class="pill p-l">Intimação</span>`; cls="ki"; }
+    if(k===key(p.disp)) tag=`<span class="pill p-l">${p.tipo.evento?"Referência":r.semLeitura?"Intimação":{eletronica:"Ingresso",ciencia:"Ciência",email:"E-mail (COJUD)"}[p.forma]}</span>`;
+    else if(p.forma==="eletronica"&&!r.semLeitura&&d<=r.intim) tag=`<span class="pill p-l">Leitura ${diff(p.disp,d)}/10</span>`;
+    if(k===key(r.intim)&&!r.semLeitura&&!p.tipo.evento){ tag+=` <span class="pill p-l">Intimação</span>`; cls="ki"; }
     if(d>=r.ini){
-      const susp=((r.modo==="civel"||r.susp)&&emSusp(d))||(r.modo!=="decad"&&suspP(d));
+      const susp=r.cont?emSusp(d):r.decadN?false:r.periodo?false:(((r.modo==="civel"||r.susp)&&emSusp(d))||(r.modo!=="decad"&&suspP(d)));
       const conta=(r.modo!=="civel"? !susp : (!mot&&!susp)) && d<=r.fimNominal;
       if(conta){cnt++; tag+=` <span class="pill p-p">Prazo ${cnt}/${r.n}</span>`;}
       else if(susp){tag+=` <span class="pill p-s">Suspenso</span>`; cls=cls||"sus";}
@@ -668,7 +826,7 @@ function salvar(){ try{localStorage.setItem(LS,JSON.stringify(cfg));}catch(e){} 
 function carregar(){
   try{ let c=JSON.parse(localStorage.getItem(LS)||"null");
     if(!c){ const v=JSON.parse(localStorage.getItem("mpfPrazos2")||"null"); if(v) c={regiao:"norte",local:v.local,extras:v.extras}; }
-    if(c){ if(c.regiao) cfg.regiao=/^amazonia/.test(c.regiao)?"norte":c.regiao; if(c.local) cfg.local=c.local; if(Array.isArray(c.extras)) cfg.extras=c.extras; }
+    if(c){ if(c.atu) cfg.atu=c.atu; if(c.locs) cfg.locs=c.locs; if(c.regiao) cfg.regiao=/^amazonia/.test(c.regiao)?"norte":c.regiao; if(c.local) cfg.local=c.local; if(Array.isArray(c.extras)) cfg.extras=c.extras; }
   }catch(e){}
 }
 const lerCache=id=>{ try{ return JSON.parse(localStorage.getItem("atropos:r:"+id)||"null"); }catch(e){ return null; } };
@@ -683,12 +841,12 @@ function aplicarRegiao(d,fonte){
   preencherLocais(); render();
 }
 async function usarRegiao(id){
-  cfg.regiao=id; salvar();
+  if(cfg.atu==="jf") cfg.regiao=id; salvar();
   let d=lerCache(id), f="cópia salva neste navegador";
   const e=EMBUTIDO[id]; if(e&&maisNovo(e,d)){ d=e; f="cópia incluída no aplicativo"; }
   if(d) aplicarRegiao(d,f); else { REG=null; $("local").innerHTML=`<option>Carregando…</option>`; $("baseInfo").innerHTML="Baixando a base de dados da região…"; render(); }
-  try{ const n=await baixar(id+".json"); if(cfg.regiao!==id) return; gravarCache(id,n); aplicarRegiao(n,"online"); }
-  catch(err){ if(cfg.regiao!==id) return; if(!d){ $("baseInfo").innerHTML=`<span class="dot off"></span>Sem conexão e sem cópia salva desta região. Conecte-se à internet uma vez para baixá-la.`; } else FONTE=f+" (sem conexão)"; mostrarBase(); }
+  try{ const n=await baixar(id+".json"); if(ARQ()!==id) return; gravarCache(id,n); aplicarRegiao(n,"online"); }
+  catch(err){ if(ARQ()!==id) return; if(!d){ $("baseInfo").innerHTML=`<span class="dot off"></span>Sem conexão e sem cópia salva desta região. Conecte-se à internet uma vez para baixá-la.`; } else FONTE=f+" (sem conexão)"; mostrarBase(); }
 }
 async function atualizarIndice(){
   try{ const n=await baixar("indice.json"); if(maisNovo(n,INDICE)||!INDICE.regioes){ INDICE=n; try{localStorage.setItem("atropos:indice",JSON.stringify(n));}catch(e){} preencherRegioes(); } }catch(e){}
@@ -701,6 +859,7 @@ function preencherRegioes(){
 }
 function preencherLocais(){
   if(!REG) return;
+  if(cfg.atu!=="jf"){ $("local").innerHTML=REG.locais.map(l=>`<option value="${l.id}">${l.nome}</option>`).join(""); $("local").value=cfg.local; mostrarBase(); return; }
   const g={}; REG.locais.forEach(l=>(g[l.uf]=g[l.uf]||[]).push(l));
   $("local").innerHTML=Object.keys(g).sort().map(uf=>`<optgroup label="${uf}">`+g[uf].sort((a,b)=>a.nome.localeCompare(b.nome,"pt")).map(l=>`<option value="${l.id}">${l.nome}/${l.uf}</option>`).join("")+`</optgroup>`).join("");
   $("local").value=cfg.local; mostrarBase();
@@ -720,7 +879,7 @@ function avisosDo(l){
 
 function preencherTipos(){
   const sel=$("tipo"),prev=sel.value; sel.innerHTML="";
-  const grupos={}; TIPOS.filter(t=>t.a===st.area).forEach(t=>(grupos[t.g]=grupos[t.g]||[]).push(t));
+  const grupos={}; TIPOS.filter(t=>t.a===st.area&&(t.at||"jf")===cfg.atu).forEach(t=>(grupos[t.g]=grupos[t.g]||[]).push(t));
   for(const g in grupos){ const og=document.createElement("optgroup"); og.label=G[g];
     grupos[g].forEach(t=>{const o=document.createElement("option"); o.value=t.id; o.textContent=t.n+(t.judicial||t.reu?"":` (${t.dias===1?"24 horas":t.dias===2&&/horas/.test(t.base)?"48 horas":t.dias+" dias"})`); og.appendChild(o);});
     sel.appendChild(og); }
@@ -739,12 +898,17 @@ function atualizarCampos(){
   $("boxPreso").classList.toggle("hide",!!t.reu);
   $("lblDias").textContent = t.id==="pj_prorrog" ? "Prazo da vista (em dias)" : "Prazo fixado pelo juízo (em dias)";
   $("btnOverride").textContent=st.override?"Voltar ao prazo legal":"O juízo fixou prazo diferente?";
-  $("lblData").textContent = {eletronica:"Data de ingresso dos autos no Sistema Único",ciencia:"Data em que o usuário deu ciência",email:"Data de recebimento do e-mail pela COJUD"}[st.forma];
+  $("boxForma").classList.toggle("hide",!!t.evento);
+  $("boxRegiao").classList.toggle("hide",cfg.atu!=="jf");
+  $("lblLocal").textContent=cfg.atu==="jf"?"Local do juízo":"Tribunal";
+  $("lblDias").textContent = /^(tpj|tcj|ej|epj)_/.test(t.id)||cfg.atu!=="jf" ? "Prazo fixado pelo relator (em dias)" : $("lblDias").textContent;
+  $("lblData").textContent = t.evento ? t.evento : {eletronica:"Data de ingresso dos autos no Sistema Único",ciencia:"Data em que o usuário deu ciência",email:"Data de recebimento do e-mail pela COJUD"}[st.forma];
   if(!t.judicial){
     const d=t.reu?t[st.reu]:t.dias;
     let txt=`<b>Prazo legal: ${d} dia${d>1?"s":""}</b>`;
     if(st.area==="civel") txt+=t.proprio?" úteis, sem dobra":` · em dobro: <b>${d*2} dias úteis</b>`;
-    else txt+=" corridos";
+    else if(st.area==="eleitoral") txt+=" corridos, sem dobra (contínuos no período eleitoral)";
+    else if(st.area!=="eleitoral") txt+=" corridos";
     $("legalTxt").innerHTML=txt+`<div class="hint" style="margin-top:4px">${t.base}</div>`;
   }
 }
@@ -774,7 +938,7 @@ function render(){
   let diasBase;
   if(judicial){ diasBase=parseInt($("dias").value,10); if(!diasBase||diasBase<1){ out.innerHTML=`<div class="empty">Informe o prazo em dias (mínimo de 1).</div>`; return; } }
   else diasBase=t.reu?t[st.reu]:t.dias;
-  const p={disp:parse(v),forma:st.forma,area:st.area,tipo:t,judicial,diasBase,
+  const p={disp:parse(v),forma:t.evento?"ciencia":st.forma,area:st.area,tipo:t,judicial,diasBase,
     dobro:st.area==="civel"&&(judicial?$("dobro").checked:!t.proprio), override:st.override,
     preso: t.reu ? st.reu==="preso" : $("preso").checked};
   p.exc = p.preso;
@@ -784,18 +948,19 @@ function render(){
   const stt = falta<0?`<div class="status bad">Prazo encerrado em ${br(r.fim)}.</div>`
     : falta===0?`<div class="status warn">O prazo termina hoje.</div>`
     : `<div class="status ${falta<=3?"warn":"ok"}">Faltam ${falta} dia${falta>1?"s":""} para o término.</div>`;
-  const unid=r.modo==="civel"?"dias úteis":"dias corridos";
-  const leitura=p.forma==="eletronica"?`
+  const unid=r.modo==="civel"?"dias úteis":r.periodo?"dias contínuos":"dias corridos";
+  const L0=r.semLeitura?"Intimação (período eleitoral)":t.evento?t.evento:p.forma==="email"?"Intimação por e-mail":"Ciência";
+  const leitura=p.forma==="eletronica"&&!r.semLeitura?`
     <div class="phase read"><div class="ph">Prazo de leitura · 10 dias corridos (prazo Lei 11.419)</div><div class="rows">
       <div class="cell"><small>Início</small><div class="d">${br(r.lIni)}</div><div class="w">${wd(r.lIni)}</div></div>
       <div class="cell"><small>Término (intimação)</small><div class="d">${br(r.intim)}</div><div class="w">${wd(r.intim)}</div></div>
     </div></div>`:`
-    <div class="phase read"><div class="ph">${p.forma==="email"?"Intimação por e-mail":"Ciência"}</div><div class="rows">
-      <div class="cell"><small>${p.forma==="email"?"Recebido pela COJUD":"Intimação"}</small><div class="d">${br(r.intim)}</div><div class="w">${wd(r.intim)}</div></div>
+    <div class="phase read"><div class="ph">${L0}</div><div class="rows">
+      <div class="cell"><small>${t.evento?"Data de referência":p.forma==="email"?"Recebido pela COJUD":"Intimação"}</small><div class="d">${br(r.intim)}</div><div class="w">${wd(r.intim)}</div></div>
       <div class="cell"><small>Prazo de leitura</small><div class="d" style="font-size:15px;white-space:normal">Não se aplica</div></div>
     </div></div>`;
   const nome=t.n+(t.reu?` (réu ${st.reu})`:"");
-  const resumo=`${nome}: ${p.forma==="eletronica"?`leitura de ${br(r.lIni)} a ${br(r.intim)}`:p.forma==="email"?`e-mail recebido pela COJUD em ${br(r.intim)}`:`ciência em ${br(r.intim)}`}; prazo processual de ${r.n} ${unid}, de ${br(r.ini)} a ${br(r.fim)}.`;
+  const resumo=`${nome}: ${t.evento?`${t.evento.toLowerCase()} em ${br(r.intim)}`:r.semLeitura?`intimação no período eleitoral em ${br(r.intim)}`:p.forma==="eletronica"?`leitura de ${br(r.lIni)} a ${br(r.intim)}`:p.forma==="email"?`e-mail recebido pela COJUD em ${br(r.intim)}`:`ciência em ${br(r.intim)}`}; prazo processual de ${r.n} ${unid}, de ${br(r.ini)} a ${br(r.fim)}.`;
   out.innerHTML=`
     <div class="tiles">${leitura}
       <div class="phase proc"><div class="ph">Prazo processual · ${r.n} ${unid}</div><div class="rows">
@@ -826,7 +991,22 @@ function render(){
 }
 
 seg_init();
+function ajustarAreas(){
+  const b=[...$("segArea").children], ok=cfg.atu==="tre"?["eleitoral","penal"]:["penal","civel"];
+  b.forEach(x=>x.classList.toggle("hide",!ok.includes(x.dataset.v)));
+  if(cfg.atu==="tre"){ $("segArea").insertBefore(b.find(x=>x.dataset.v==="eleitoral"),$("segArea").firstChild); b.find(x=>x.dataset.v==="penal").textContent="Penal eleitoral"; }
+  else { $("segArea").insertBefore(b.find(x=>x.dataset.v==="penal"),$("segArea").firstChild); b.find(x=>x.dataset.v==="penal").textContent="Penal"; }
+  if(!ok.includes(st.area)) st.area=ok[0];
+  b.forEach(x=>x.classList.toggle("on",x.dataset.v===st.area));
+  [...$("segAtu").children].forEach(x=>x.classList.toggle("on",x.dataset.v===cfg.atu));
+}
+function trocarAtuacao(a){
+  if(a===cfg.atu) return;
+  cfg.locs[cfg.atu]=cfg.local; cfg.atu=a; cfg.local=cfg.locs[a]||""; st.override=false; if(a==="tre") st.area="eleitoral";
+  ajustarAreas(); preencherTipos(); usarRegiao(ARQ());
+}
 function seg_init(){
+  $("segAtu").addEventListener("click",e=>{const b=e.target.closest("button"); if(b) trocarAtuacao(b.dataset.v);});
   $("segArea").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; [...$("segArea").children].forEach(x=>x.classList.toggle("on",x===b)); st.area=b.dataset.v; st.override=false; preencherTipos(); render();});
   $("segReu").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; [...$("segReu").children].forEach(x=>x.classList.toggle("on",x===b)); st.reu=b.dataset.v; render();});
   document.querySelectorAll('input[name=forma]').forEach(i=>i.addEventListener("change",()=>{ st.forma=document.querySelector('input[name=forma]:checked').value;
@@ -842,13 +1022,13 @@ function seg_init(){
   $("feriadosAno").addEventListener("click",e=>{const b=e.target.closest("button[data-add]"); if(!b) return; if(!cfg.extras.includes(b.dataset.add)){cfg.extras.push(b.dataset.add); salvar(); desenharExtras(); render();}});
   $("listaDatas").addEventListener("click",e=>{const b=e.target.closest("button[data-r]"); if(!b) return; cfg.extras=cfg.extras.filter(x=>x!==b.dataset.r); salvar(); desenharExtras(); render();});
 }
-carregar();
+carregar(); ajustarAreas();
 try{ const ci=JSON.parse(localStorage.getItem("atropos:indice")||"null"); if(ci&&maisNovo(ci,INDICE)) INDICE=ci; }catch(e){}
 preencherRegioes(); desenharExtras(); preencherTipos();
 $("dataDisp").value=key(new Date());
-usarRegiao(cfg.regiao); atualizarIndice();
+usarRegiao(ARQ()); atualizarIndice();
 if("serviceWorker" in navigator && location.hostname==="porrecaandre.github.io") navigator.serviceWorker.register("sw.js").catch(()=>{});
-window.__prazos={calcular,explicar,TIPOS,cfg,parse,br,key,feriados};
+window.__prazos={calcular,explicar,TIPOS,cfg,parse,br,key,feriados,usarRegiao,trocarAtuacao};
 /* =================== COMO FUNCIONA =================== */
 (function(){
   const M=document.getElementById("ajuda"), B=M.querySelector(".mbody");
