@@ -3,38 +3,18 @@
  "verificado_em": "2026-12-04",
  "regioes": [
   {
-   "id": "amazonia-ocidental",
-   "nome": "Norte – Amazônia Ocidental",
+   "id": "norte",
+   "nome": "Norte",
    "ufs": [
     "AC",
     "AM",
-    "RO",
-    "RR"
-   ],
-   "locais": 8,
-   "atualizado_em": "2026-12-04"
-  },
-  {
-   "id": "amazonia-oriental",
-   "nome": "Norte – Amazônia Oriental",
-   "ufs": [
     "AP",
     "PA",
+    "RO",
+    "RR",
     "TO"
    ],
-   "locais": 15,
-   "atualizado_em": "2026-12-04"
-  },
-  {
-   "id": "centro-oeste",
-   "nome": "Centro-Oeste",
-   "ufs": [
-    "DF",
-    "GO",
-    "MS",
-    "MT"
-   ],
-   "locais": 24,
+   "locais": 23,
    "atualizado_em": "2026-12-04"
   },
   {
@@ -52,6 +32,18 @@
     "SE"
    ],
    "locais": 69,
+   "atualizado_em": "2026-12-04"
+  },
+  {
+   "id": "centro-oeste",
+   "nome": "Centro-Oeste",
+   "ufs": [
+    "DF",
+    "GO",
+    "MS",
+    "MT"
+   ],
+   "locais": 24,
    "atualizado_em": "2026-12-04"
   },
   {

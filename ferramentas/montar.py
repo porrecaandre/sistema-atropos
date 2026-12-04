@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Valida os arquivos de dados, gera dados/indice.json e embute no index.html
-o índice e a cópia offline da Amazônia Ocidental. Uso: python3 ferramentas/montar.py"""
+o índice e a cópia offline da Região Norte. Uso: python3 ferramentas/montar.py"""
 import json, re, sys, datetime, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 D = R / "dados"
-ORDEM = ["amazonia-ocidental", "amazonia-oriental", "centro-oeste", "nordeste", "sudeste", "sul"]
-EMBUTIR = ["amazonia-ocidental"]
+ORDEM = ["norte", "nordeste", "centro-oeste", "sudeste", "sul"]
+EMBUTIR = ["norte"]
 erros = []
 def data_ok(s):
     try: datetime.date.fromisoformat(s); return True
