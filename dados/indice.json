@@ -1,0 +1,18 @@
+{
+ "atualizado_em": "2026-12-04",
+ "verificado_em": "2026-12-04",
+ "regioes": [
+  {
+   "id": "amazonia-ocidental",
+   "nome": "Norte – Amazônia Ocidental",
+   "ufs": [
+    "AC",
+    "AM",
+    "RO",
+    "RR"
+   ],
+   "locais": 8,
+   "atualizado_em": "2026-12-04"
+  }
+ ]
+}

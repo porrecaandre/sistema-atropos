@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema Átropos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#13293f; --navy2:#0f1f2e; --slate:#2e6f8e; --ink:#1c2633; --muted:#5d6b7a; --line:#dfe5ec;
+    --bg:#f3f5f8; --card:#ffffff; --accent:#b8892b; --accent2:#f6efe0;
+    --ok:#1f7a4d; --okbg:#e7f4ed; --warn:#9a5b00; --warnbg:#fff4e0; --bad:#a32020; --badbg:#fdeaea;
+    --blue:#1f6fc0; --bluebg:#e8f1fb; --coral:#e2652b; --coralbg:#fdeee5;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Inter","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.5}
+  html,body{width:100%;min-height:100%}
+  header{position:relative;color:#fff;padding:16px 0 26px;
+    background:
+      radial-gradient(900px 220px at 12% -40%, rgba(95,179,217,.22), transparent 60%),
+      radial-gradient(700px 260px at 100% 140%, rgba(46,111,142,.30), transparent 60%),
+      radial-gradient(500px 200px at 78% 50%, rgba(255,138,76,.16), transparent 70%),
+      linear-gradient(115deg,#0b1a2c 0%,#12304d 50%,#0f4a63 100%)}
+  .hdeco{margin-left:auto;flex:none;opacity:.95}
+  @media (max-width:1240px){.hdeco{display:none}}
+  header::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:28px 28px;-webkit-mask-image:linear-gradient(90deg,#000 0%,transparent 70%);mask-image:linear-gradient(90deg,#000 0%,transparent 70%)}
+  header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,rgba(124,196,228,.55),rgba(124,196,228,0) 60%)}
+  header .wrap{position:relative}
+  .wrap{max-width:1500px;margin:0 auto;padding:0 clamp(10px,2vw,24px)}
+  header .wrap{display:flex;align-items:center;gap:14px}
+  .logo{width:44px;height:44px;flex:none;display:block}
+  .titulo{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  header h1{margin:0;font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-size:24px;font-weight:600;letter-spacing:-.01em;line-height:1.15}
+  .ver{font-size:11px;font-weight:600;letter-spacing:.02em;color:#a9c8da;border:1px solid #3b5a73;border-radius:999px;padding:2px 8px;line-height:1.4}
+  header p{margin:3px 0 0;color:#9fb2c4;font-size:13.5px}
+  main.wrap{margin-top:-14px;padding-bottom:40px;position:relative;z-index:1}
+  .grid{display:grid;grid-template-columns:minmax(0,clamp(320px,34%,460px)) minmax(0,1fr);gap:18px;align-items:start}
+  @media (max-width:900px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(15,42,71,.04),0 6px 20px -12px rgba(15,42,71,.18);padding:20px}
+  .card h2{font-size:16px;color:var(--navy);margin:0 0 16px;font-weight:650;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  .field{margin-bottom:16px}
+  .field > label, .lbl{display:block;font-weight:600;font-size:13.5px;margin-bottom:6px}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:5px}
+  input[type=date],input[type=number],select{width:100%;padding:10px 11px;border:1px solid #c9d2dc;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+  input:focus,select:focus{outline:2px solid #9fc0e6;border-color:var(--blue)}
+  select{appearance:auto}
+  .seg{display:flex;background:#eef1f5;border-radius:9px;padding:3px;gap:3px}
+  .seg button{flex:1;border:0;background:transparent;padding:9px 6px;border-radius:7px;font:inherit;font-weight:600;color:var(--muted);cursor:pointer}
+  .seg button.on{background:#fff;color:var(--blue);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .chip{border:1px solid #c9d2dc;background:#fff;border-radius:999px;padding:4px 11px;font-size:12.5px;cursor:pointer;color:var(--ink)}
+  .chip:hover{border-color:var(--blue);color:var(--blue)}
+  .check{display:flex;gap:9px;align-items:flex-start;font-size:13.5px;margin:8px 0;cursor:pointer}
+  .check input{margin-top:3px;width:16px;height:16px;flex:none}
+  .legalbox{background:var(--accent2);border:1px solid #ead9b3;border-radius:9px;padding:10px 12px;font-size:13.5px}
+  .legalbox b{color:var(--navy)}
+  .link{background:none;border:0;color:var(--blue);font:inherit;font-size:13px;cursor:pointer;padding:0;text-decoration:underline}
+  details.cfg{border-top:1px solid var(--line);margin-top:6px;padding-top:12px}
+  details.cfg summary{cursor:pointer;font-weight:600;font-size:13.5px;color:var(--navy)}
+  .addrow{display:flex;gap:6px;margin-top:6px}
+  .addrow input{flex:1}
+  .btn{border:0;background:var(--navy);color:#fff;border-radius:8px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer}
+  .btn.sec{background:#fff;color:var(--navy);border:1px solid #c9d2dc}
+  .btn:hover{filter:brightness(1.1)}
+  .taglist{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .tag{background:#eef1f5;border-radius:6px;padding:3px 8px;font-size:12.5px;display:inline-flex;gap:6px;align-items:center}
+  .tag button{border:0;background:none;color:var(--bad);cursor:pointer;font-size:14px;line-height:1;padding:0}
+  /* resultado */
+  .empty{color:var(--muted);text-align:center;padding:50px 10px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:12px}
+  @media (max-width:520px){.tiles{grid-template-columns:1fr}}
+  .phase{border:1px solid var(--line);border-radius:11px;overflow:hidden}
+  .phase.read{border-color:#c4daf2} .phase.proc{border-color:#f3c7ae}
+  .phase .ph{padding:8px 12px;font-size:12.5px;font-weight:600}
+  .phase.read .ph{background:linear-gradient(90deg,#dcebfb,#eef5fd);color:#174f8c}
+  .phase.proc .ph{background:linear-gradient(90deg,#fbe0d0,#fdf1ea);color:#a8461a}
+  .phase.proc .cell .d{color:#7c2f0c}
+  .phase .rows{display:grid;grid-template-columns:1fr 1fr}
+  .phase .cell{padding:10px 12px}
+  .phase .cell + .cell{border-left:1px solid var(--line)}
+  .cell small{display:block;color:var(--muted);font-size:12px}
+  .cell .d{font-size:20px;font-weight:700;color:var(--navy);white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+  .cell .w{font-size:12.5px;color:var(--muted)}
+  .hbtn{flex:none;display:inline-flex;align-items:center;gap:7px;margin-left:18px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:background .15s,border-color .15s}
+  .hbtn:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4)}
+  .hbtn svg{width:16px;height:16px;color:#ffb48a}
+  @media (max-width:820px){.hbtn{margin-left:auto;padding:7px 11px}}
+  header p .sm{display:none}
+  @media (max-width:860px){header p .lg{display:none} header p .sm{display:inline}}
+  @media (max-width:600px){.hbtn span{display:none} .hbtn{padding:8px} .hbtn svg{width:18px;height:18px}}
+  .ajl{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px}
+  .ajl a,.credito a{color:var(--blue);text-decoration:none;font-weight:600}
+  .ajl a:hover,.credito a:hover{text-decoration:underline}
+  .credito b{font-weight:600;color:#5d6b7a}
+  body.semscroll{overflow:hidden}
+  .modal{position:fixed;inset:0;z-index:50;background:rgba(9,20,33,.55);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:16px}
+  .modal[hidden]{display:none}
+  .mbox{background:#fff;border-radius:16px;max-width:760px;width:100%;max-height:min(88vh,820px);display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(0,0,0,.3);overflow:hidden}
+  .mhead{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;color:#fff;background:linear-gradient(115deg,#0b1a2c 0%,#12304d 55%,#0f4a63 100%)}
+  .mhead h2{margin:0;font-family:"Source Serif 4",Georgia,serif;font-size:20px;font-weight:600}
+  .mx{border:0;background:rgba(255,255,255,.1);color:#fff;width:32px;height:32px;border-radius:50%;font-size:20px;line-height:1;cursor:pointer}
+  .mx:hover{background:rgba(255,255,255,.22)}
+  .mnav{display:flex;gap:6px;flex-wrap:wrap;padding:10px 20px;border-bottom:1px solid var(--line);background:#f7f9fb}
+  .mnav a{font-size:12.5px;font-weight:600;color:#33475b;text-decoration:none;padding:4px 10px;border-radius:999px;border:1px solid #dbe2ea;background:#fff}
+  .mnav a:hover{border-color:var(--blue);color:var(--blue)}
+  .mbody{overflow-y:auto;padding:4px 22px 20px;font-size:14px;line-height:1.6}
+  .mbody section{padding:14px 0;border-bottom:1px solid #eef1f5}
+  .mbody section:last-child{border-bottom:0}
+  .mbody h3{margin:0 0 6px;font-size:15px;color:var(--navy)}
+  .mbody p{margin:0 0 8px} .mbody ul,.mbody ol{margin:0;padding-left:20px} .mbody li{margin-bottom:5px}
+  .mbody .alerta{background:#fdecec;border:1px solid #f1c2c2;border-left:4px solid #b42323;border-radius:12px;padding:14px 16px;margin:10px 0}
+  .mbody .alerta h3{display:flex;align-items:center;gap:8px;color:#9b1c1c}
+  .mbody .alerta h3 svg{width:18px;height:18px;flex:none}
+  .mbody .alerta p{margin:0;color:#5c1f1f}
+  .mbody .nota{color:var(--muted);font-size:13px}
+  @media print{.modal,.hbtn,.ajl{display:none!important}}
+  .tlbar{margin-top:14px;padding:12px 14px 10px;border:1px solid var(--line);border-radius:11px;background:linear-gradient(180deg,#fbfcfe,#f5f8fb)}
+  .tlbar .ends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-weight:600;margin-bottom:7px;font-variant-numeric:tabular-nums}
+  .tlbar .bar{position:relative;display:flex;height:14px;border-radius:999px;overflow:visible;background:#e9eef4}
+  .tlbar .sg{height:100%;min-width:3px}
+  .tlbar .sg:first-child{border-radius:999px 0 0 999px}
+  .tlbar .sg.s3{border-radius:0 999px 999px 0}
+  .tlbar .s0{background:#0f2a44}
+  .tlbar .s1{background:linear-gradient(90deg,#7fb3ea,#1f6fc0)}
+  .tlbar .s2{background:repeating-linear-gradient(135deg,#d7dee6 0 4px,#eef2f6 4px 8px)}
+  .tlbar .s3{background:linear-gradient(90deg,#f4a06f,#e2652b)}
+  .tlbar .hoje{position:absolute;top:-4px;bottom:-4px;width:2px;background:#0f2a44;border-radius:2px}
+  .tlbar .hoje span{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:10.5px;font-weight:700;color:#0f2a44;background:#fff;padding:0 4px;border-radius:4px}
+  .tlbar .leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:9px;font-size:12px;color:#4a5866}
+  .tlbar .leg span{display:inline-flex;align-items:center;gap:6px}
+  .tlbar .leg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+  .tlbar .leg i.kh{width:2px;height:12px;border-radius:1px;background:#0f2a44}
+  .k1{background:#1f6fc0} .k2{background:repeating-linear-gradient(135deg,#c9d2dc 0 3px,#eef2f6 3px 6px)} .k3{background:#e2652b}
+  .status{margin-top:12px;border-radius:10px;padding:11px 14px;font-weight:600;display:flex;gap:10px;align-items:center}
+  .status.ok{background:var(--okbg);color:var(--ok)}
+  .status.warn{background:var(--warnbg);color:var(--warn)}
+  .status.bad{background:var(--badbg);color:var(--bad)}
+  .summary{margin-top:14px;padding:12px 14px;background:#f7f9fb;border-radius:10px;border:1px solid var(--line);font-size:14px}
+  .steps{margin:16px 0 0;padding:0;list-style:none;counter-reset:s}
+  .steps li{position:relative;padding:0 0 12px 34px;font-size:14px}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:23px;height:23px;border-radius:50%;background:var(--slate);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+  .alert{background:var(--warnbg);border:1px solid #f1d6a6;color:#6b4300;border-radius:9px;padding:10px 12px;font-size:13.5px;margin-top:10px}
+  .info{background:var(--bluebg);border:1px solid #c9dbf1;color:#1b416e;border-radius:9px;padding:10px 12px;font-size:13.5px;margin-top:10px}
+  h3{font-size:14.5px;margin:18px 0 6px;color:var(--navy)}
+  .base{font-size:13.5px;margin:0;padding-left:18px}
+  .base li{margin-bottom:3px}
+  table.tl{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+  table.tl td{padding:5px 8px;border-bottom:1px solid #edf0f3}
+  table.tl tr.nu td{color:#8a96a3;background:#fafbfc}
+  table.tl tr.key td{font-weight:700;color:var(--navy);background:#fff8e8}
+  table.tl tr.ki td{font-weight:700;color:var(--blue);background:#eef4fb}
+  table.tl tr.sus td{color:#8a6d3b;background:#fdf8ee}
+  .pill{display:inline-block;font-size:11.5px;border-radius:5px;padding:1px 7px;font-weight:600}
+  .p-l{background:var(--bluebg);color:var(--blue)} .p-p{background:var(--coralbg);color:#a8461a}
+  .p-n{background:#eef1f5;color:#6b7785} .p-s{background:#fbeed5;color:#8a5a00}
+  .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  footer{color:var(--muted);font-size:12px;padding:10px 0 30px}
+  .avisos{margin:10px 0 0;padding:16px 20px 12px;border-radius:14px;text-align:left;background:linear-gradient(135deg,#fff8ec 0%,#fcf1de 100%);border:1px solid #efdcb6;box-shadow:0 1px 2px rgba(120,80,10,.05)}
+  .avt{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:650;color:#7d5410;margin-bottom:10px}
+  .avt svg{width:17px;height:17px}
+  .credito{margin:18px 0 0;padding:14px 4px 0;border-top:1px solid var(--line);font-size:12.5px;color:#6b7886;display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap}
+  .credito .autor{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px}
+  .credito .ig{display:inline-flex;align-items:center;gap:5px;color:#7a8794!important;font-weight:500!important;text-decoration:none;padding:3px 9px 3px 7px;border:1px solid #dfe5ec;border-radius:999px;background:#fff;transition:color .15s,border-color .15s}
+  .credito .ig svg{width:14px;height:14px}
+  .credito .ig:hover{color:#c13584!important;border-color:#e9b8d3;text-decoration:none!important}
+  .credito .versao{color:#8a96a3} .credito .versao span{margin:0 4px;color:#c3ccd5}
+  .avisos ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px 28px}
+  .avisos li{position:relative;padding-left:14px;font-size:12.5px;line-height:1.55;color:#5e5240}
+  .avisos li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:#d9a23f}
+  .hide{display:none !important}
+  @media print{
+    header{background:#fff;color:#000;padding:8px 0;border-bottom:1px solid #999}
+    header p{color:#333} .ver{color:#333;border-color:#999} .logo rect.bg{fill:#13293f} header::before,header::after{display:none}
+    .no-print,#form{display:none !important}
+    .grid{grid-template-columns:1fr}
+    body{background:#fff}
+    .card{box-shadow:none;border:0}
+    details{display:block}
+    details > *{display:block}
+  }
+</style>
+</head>
+<body>
+<style>
+  .field > label.opt,.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid #c9d2dc;border-radius:10px;padding:10px 12px;cursor:pointer;margin-bottom:8px;background:#fff}
+  .opt input{margin-top:4px;width:16px;height:16px;flex:none}
+  .opt b{display:block;font-size:14px;color:var(--navy)}
+  .opt span{font-size:12.5px;color:var(--muted)}
+  .opt.on{border-color:var(--blue);background:var(--bluebg)}
+  .base{font-size:12px;color:var(--muted);margin-top:6px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .base .dot{width:8px;height:8px;border-radius:50%;background:#1f7a4d;flex:none}
+  .base .dot.off{background:#9a5b00}
+  .base button{border:0;background:none;color:var(--blue);font:inherit;cursor:pointer;padding:0;text-decoration:underline}
+  .perem{margin-top:12px;background:#fdeaea;border:1px solid #f0b9b9;border-left:5px solid #a32020;color:#7a1414;border-radius:9px;padding:11px 14px;font-size:14px}
+</style>
+<header>
+  <div class="wrap">
+    <svg class="logo" viewBox="0 0 44 44" role="img" aria-label="Sistema Átropos">
+      <defs>
+        <linearGradient id="lgF" gradientUnits="userSpaceOnUse" x1="4" y1="0" x2="27" y2="0"><stop offset="0" stop-color="#7cc4e4" stop-opacity="0"/><stop offset="1" stop-color="#9fd6ee"/></linearGradient>
+        <linearGradient id="lgB" gradientUnits="userSpaceOnUse" x1="0" y1="7" x2="0" y2="32"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bcd8ec"/></linearGradient>
+      </defs>
+      <rect class="bg" x="0.5" y="0.5" width="43" height="43" rx="11" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.16)"/>
+      <path d="M4.5 24 H27.4" stroke="url(#lgF)" stroke-width="1.9" stroke-linecap="round"/>
+      <path d="M12.9 31.1 L22 8 L31.1 31.1" fill="none" stroke="url(#lgB)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="11.7" cy="34.1" r="2.9" fill="none" stroke="#bcd8ec" stroke-width="1.8"/>
+      <circle cx="32.3" cy="34.1" r="2.9" fill="none" stroke="#bcd8ec" stroke-width="1.8"/>
+      <circle cx="22" cy="15.2" r="1.25" fill="#ff8a4c"/>
+      <path d="M30.6 23.9 q2.6 .1 4 1.3 t3.8 1.1" fill="none" stroke="#ff8a4c" stroke-width="1.9" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="titulo"><h1>Sistema Átropos</h1><span class="ver">v2.0</span></div>
+      <p><span class="lg">Calcula o prazo de leitura e o prazo processual das manifestações do Ministério Público Federal</span><span class="sm">Prazos nas manifestações do Ministério Público Federal</span></p>
+    </div>
+    <svg class="hdeco" viewBox="0 0 330 44" width="330" height="44" aria-hidden="true">
+      <circle cx="6" cy="22" r="4" fill="#e8f3fa"/><rect x="18" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.35"/><rect x="36" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.41"/><rect x="54" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.48"/><rect x="72" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.54"/><rect x="90" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.61"/><rect x="108" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.68"/><rect x="126" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.74"/><rect x="144" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.80"/><rect x="162" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.87"/><rect x="180" y="15" width="14" height="14" rx="3.5" fill="#5aa9e6" fill-opacity="0.93"/><path d="M200 22h14" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="2 4" stroke-linecap="round"/><rect x="220" y="15" width="14" height="14" rx="3.5" fill="#ff8a4c" fill-opacity="0.55"/><rect x="238" y="15" width="14" height="14" rx="3.5" fill="#ff8a4c" fill-opacity="0.64"/><rect x="256" y="15" width="14" height="14" rx="3.5" fill="#ff8a4c" fill-opacity="0.73"/><rect x="274" y="15" width="14" height="14" rx="3.5" fill="#ff8a4c" fill-opacity="0.82"/><rect x="292" y="15" width="14" height="14" rx="3.5" fill="#ff8a4c" fill-opacity="0.91"/><path d="M313 8v28" stroke="#ffd2b8" stroke-width="2" stroke-linecap="round"/><path d="M314 9h11l-3 4 3 4h-11z" fill="#ff8a4c"/>
+      <text x="24" y="42" font-size="8.5" fill="#9fc3df" font-family="Inter,Arial,sans-serif">leitura</text>
+      <text x="218" y="42" font-size="8.5" fill="#ffc4a3" font-family="Inter,Arial,sans-serif">prazo processual</text>
+    </svg>
+    <button type="button" class="hbtn" data-abre="aj-o" aria-label="Como funciona" title="Como funciona"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7.7 7.6a2.4 2.4 0 1 1 3.3 2.2c-.6.3-1 .8-1 1.5v.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="10" cy="14.4" r="1" fill="currentColor"/></svg><span>Como funciona</span></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <section class="card" id="form">
+      <h2>Dados da intimação</h2>
+
+      <div class="field">
+        <span class="lbl">Como os autos chegaram</span>
+        <label class="opt on" id="optE"><input type="radio" name="forma" value="eletronica" checked>
+          <div><b>Recebidos no Sistema Único, sem ciência</b><span>Corre o prazo de leitura de 10 dias corridos. A intimação ocorre no 10º dia.</span></div></label>
+        <label class="opt" id="optC"><input type="radio" name="forma" value="ciencia">
+          <div><b>Usuário clicou em “Dar ciência”</b><span>Não há prazo de leitura. O prazo processual corre a partir da ciência.</span></div></label>
+        <label class="opt" id="optM"><input type="radio" name="forma" value="email">
+          <div><b>Intimação por e-mail (caso urgente)</b><span>Não há prazo de leitura. O prazo corre a partir do recebimento do e-mail pela COJUD.</span></div></label>
+        <div class="hint ajl"><a href="#" data-abre="aj-c">Por que nunca clicar em “Dar ciência”?</a><a href="#" data-abre="aj-e">Por que o e-mail não tem prazo de leitura?</a></div>
+      </div>
+
+      <div class="field">
+        <label for="dataDisp" id="lblData">Data de ingresso dos autos no Sistema Único</label>
+        <input type="date" id="dataDisp">
+      </div>
+
+      <div class="field">
+        <label for="regiao">Região</label>
+        <select id="regiao"></select>
+      </div>
+
+      <div class="field">
+        <label for="local">Local do juízo</label>
+        <select id="local"></select>
+        <div class="hint">Define os feriados estaduais e municipais aplicados.</div>
+        <div class="base" id="baseInfo"></div>
+        <div id="avisosLocal"></div>
+      </div>
+
+      <div class="field">
+        <span class="lbl">Área</span>
+        <div class="seg" id="segArea">
+          <button type="button" data-v="penal" class="on">Penal</button>
+          <button type="button" data-v="civel">Cível</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="tipo">Manifestação</label>
+        <select id="tipo"></select>
+      </div>
+
+      <div class="field hide" id="boxReu">
+        <span class="lbl">Investigado ou réu</span>
+        <div class="seg" id="segReu">
+          <button type="button" data-v="solto" class="on">Solto</button>
+          <button type="button" data-v="preso">Preso</button>
+        </div>
+      </div>
+
+      <div class="field" id="boxLegal">
+        <div class="legalbox" id="legalTxt"></div>
+        <div style="margin-top:6px"><button type="button" class="link" id="btnOverride">O juízo fixou prazo diferente?</button></div>
+      </div>
+
+      <div class="field hide" id="boxDias">
+        <label for="dias" id="lblDias">Prazo para manifestação (em dias)</label>
+        <input type="number" id="dias" min="1" step="1" placeholder="Ex.: 5">
+        <div class="chips" id="chipsDias">
+          <button type="button" class="chip" data-d="1">24 horas</button>
+          <button type="button" class="chip" data-d="2">48 horas</button>
+          <button type="button" class="chip" data-d="3">72 horas</button>
+          <button type="button" class="chip" data-d="5">5 dias</button>
+          <button type="button" class="chip" data-d="10">10 dias</button>
+          <button type="button" class="chip" data-d="15">15 dias</button>
+          <button type="button" class="chip" data-d="30">30 dias</button>
+        </div>
+        <div class="hint">Horas viram dias (24 horas = 1 dia). Mínimo de 1 dia.</div>
+        <label class="check hide" id="boxDobro"><input type="checkbox" id="dobro" checked> <span>Contar em dobro (CPC, art. 180). Desmarque se o juízo fixou o prazo especificamente para o MP.</span></label>
+      </div>
+
+      <div class="field" id="boxExc">
+        <label class="check" id="boxPreso"><input type="checkbox" id="preso"> <span><b>Investigado ou réu preso</b></span></label>
+        <div class="hint">Com réu preso, o prazo não fica suspenso de 20/12 a 20/1 (CPP, art. 798-A, I).</div>
+      </div>
+
+      <details class="cfg">
+        <summary>Feriados e outros dias sem expediente</summary>
+        <div class="field" style="margin-top:10px">
+          <span class="lbl">Acrescentar dia sem expediente</span>
+          <div class="addrow"><input type="date" id="novaData"><button type="button" class="btn sec" id="btnAdd">Adicionar</button></div>
+          <div class="taglist" id="listaDatas"></div>
+          <div class="hint">Ex.: suspensão de expediente por portaria ou indisponibilidade do sistema. As datas ficam salvas neste navegador.</div>
+        </div>
+        <div class="hint" id="feriadosAno"></div>
+      </details>
+    </section>
+
+    <section class="card" id="resultado">
+      <h2>Resultado</h2>
+      <div id="out"><div class="empty">Informe a data e escolha a manifestação.</div></div>
+    </section>
+  </div>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="avisos">
+    <div class="avt"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="6.2" r="1.05" fill="currentColor"/></svg>Avisos</div>
+    <ul>
+      <li>Ferramenta de apoio, sem caráter oficial. Não é mantida e nem é de responsabilidade do Ministério Público Federal.</li>
+      <li>A conferência dos prazos cabe exclusivamente ao usuário. O desenvolvedor não se responsabiliza por erros de cálculo nem por mudanças na legislação, na jurisprudência ou nas portarias sobre feriados e expediente forense.</li>
+      <li>Confira sempre as portarias do TRF e da Seção Judiciária sobre suspensão de expediente e de prazos.</li>
+    </ul>
+  </div>
+  <div class="credito">
+    <div class="autor"><span>Idealizado e desenvolvido por <b>André Luiz Porreca Ferreira Cunha</b></span><a class="ig" href="https://www.instagram.com/prof.andreporreca/" target="_blank" rel="noopener" title="Instagram de André Porreca"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg>@prof.andreporreca</a></div>
+    <div class="versao">Versão 2.0 <span>·</span> dezembro de 2026</div>
+  </div>
+ </div>
+</footer>
+<div class="modal" id="ajuda" role="dialog" aria-modal="true" aria-labelledby="ajTit" hidden>
+  <div class="mbox">
+    <div class="mhead"><h2 id="ajTit">Como funciona o Sistema Átropos</h2><button type="button" class="mx" data-fecha aria-label="Fechar">×</button></div>
+    <nav class="mnav"><a href="#aj-o">Visão geral</a><a href="#aj-l">Prazo de leitura</a><a href="#aj-c">“Dar ciência”</a><a href="#aj-e">E-mail</a><a href="#aj-p">Área penal</a><a href="#aj-v">Área cível</a><a href="#aj-f">Feriados</a><a href="#aj-x">Alertas</a></nav>
+    <div class="mbody">
+      <section id="aj-o"><h3>Visão geral</h3>
+        <p>O Sistema Átropos indica três datas para as manifestações do MPF na primeira instância da Justiça Federal: o fim do prazo de leitura da intimação eletrônica e o início e o término do prazo processual.</p>
+        <ol><li>Selecione a forma de intimação.</li>
+        <li>Informe a data, o local do juízo e a área.</li>
+        <li>Escolha a manifestação. Se o juízo fixou prazo diverso, use “O juízo fixou prazo diferente?”.</li>
+        <li>Na área penal, indique se há investigado ou réu preso.</li></ol>
+        <p>Havendo dúvida, adota-se o critério mais seguro, isto é, o que antecipa o término do prazo.</p></section>
+      <section id="aj-l"><h3>Prazo de leitura</h3>
+        <p>Disponibilizada a intimação no Sistema Único, há 10 dias corridos para consultá-la, contados do dia seguinte. Sem consulta, a intimação considera-se feita no 10º dia (Lei 11.419/2006, art. 5º, §3º). O prazo processual começa no primeiro dia útil seguinte.</p>
+        <p>O 10º dia não se prorroga, ainda que não haja expediente (STJ, 5ª Turma, AgRg no AREsp 2.492.606/DF, 2025).</p></section>
+      <section id="aj-c" class="alerta"><h3><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 18.5 17h-17z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 8v4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="14.6" r="1" fill="currentColor"/></svg>Nunca clique em “Dar ciência”</h3>
+        <p>A ciência registrada antecipa a intimação para aquele dia (Lei 11.419/2006, art. 5º, §1º). O MPF perde, assim, até 10 dias do prazo de leitura.</p></section>
+      <section id="aj-e"><h3>Intimação por e-mail</h3>
+        <p>A Lei 11.419/2006 prevê a intimação em portal próprio, com 10 dias para consulta (art. 5º, caput e §3º). Nos casos urgentes, o ato deve ser realizado por outro meio que atinja sua finalidade, conforme determinado pelo juiz (art. 5º, §5º).</p>
+        <p>Há divergência sobre o momento em que se considera feita a intimação por e-mail. Por cautela, a calculadora adota a interpretação mais desfavorável ao MPF: o e-mail é o meio urgente do §5º e, por isso, não há prazo de leitura. A intimação ocorre no recebimento do e-mail pela COJUD.</p></section>
+      <section id="aj-p"><h3>Área penal</h3>
+        <ul><li>O prazo é contínuo e peremptório. Exclui-se o dia do começo e inclui-se o do vencimento. Terminando em dia sem expediente, prorroga-se para o primeiro dia útil (CPP, art. 798, caput e §§1º e 3º).</li>
+        <li>Intimação na sexta-feira: o prazo começa na segunda-feira ou no primeiro dia útil seguinte (Súmula 310/STF).</li>
+        <li>Não há prazo em dobro para o MPF.</li>
+        <li>Os prazos suspendem-se de 20/12 a 20/1 (CPP, art. 798-A), salvo havendo réu preso (inciso I). Nesse caso, o recesso de 20/12 a 6/1 equivale a feriado.</li></ul></section>
+      <section id="aj-v"><h3>Área cível</h3>
+        <ul><li>Contam-se somente os dias úteis (CPC, art. 219).</li>
+        <li>O MP tem prazo em dobro (CPC, art. 180), salvo quando a lei fixa prazo próprio (art. 180, §2º), como no parecer em mandado de segurança. No prazo fixado pelo juízo, cabe ao usuário decidir sobre a dobra.</li>
+        <li>Os prazos suspendem-se de 20/12 a 20/1 (CPC, art. 220).</li>
+        <li>Terminando em dia de expediente reduzido, o prazo prorroga-se para o dia útil seguinte (CPC, art. 224, §1º).</li>
+        <li>A impetração de mandado de segurança tem prazo decadencial de 120 dias corridos (Lei 12.016/2009, art. 23). Se o último dia não for útil, a calculadora antecipa o término para o dia útil anterior.</li></ul></section>
+      <section id="aj-f"><h3>Feriados e dias sem expediente</h3>
+        <p>Excluem-se sábados, domingos, feriados nacionais, feriados da Justiça Federal (Lei 5.010/1966, art. 62), inclusive o recesso de 20/12 a 6/1, feriados estaduais e municipais do local escolhido e dias sem expediente fixados pelo TRF ou pela Seção Judiciária.</p>
+        <p>Dias com prazos suspensos por portaria não são contados. Indisponibilidade do sistema e expediente reduzido protraem o início e o término do prazo para o primeiro dia útil seguinte (CPC, art. 224, §1º).</p>
+        <p>Os dados ficam em base própria, verificada diariamente em fontes oficiais. O aplicativo guarda cópia neste navegador e funciona sem internet; a data da base aparece abaixo do local. Datas ainda não confirmadas aparecem como sugestão “a confirmar”. Outras podem ser incluídas em “Feriados e outros dias sem expediente”.</p></section>
+      <section id="aj-x"><h3>Alertas</h3>
+        <p>São peremptórios a interposição de recursos, o rol do art. 422 do CPP, a contestação, a impetração de mandado de segurança e os prazos com investigado ou réu preso. Nos demais, o atraso não acarreta perda do direito processual, mas pode ter reflexos correicionais.</p>
+        <p>A calculadora também alerta quando o prazo alcança o período de 20/12 a 20/1.</p>
+        <p class="nota">A ferramenta não dispensa a conferência pelo usuário, sobretudo das portarias do TRF e da Seção Judiciária.</p></section>
+    </div>
+  </div>
+</div>
+
+
+<script>
+/* =================== MANIFESTAÇÕES =================== */
+const J={judicial:true};
+const G = {
+  ipl:"Inquérito e denúncia", iplp:"Inquérito com investigado preso", cautelar:"Medidas cautelares e incidentes",
+  instr:"Instrução e julgamento", rec:"Recursos e contrarrazões", jec:"Juizado Especial Criminal (Turma Recursal)",
+  ms:"Mandado de segurança", cms:"Mandado de segurança", jud:"Prazo fixado pelo juízo (informe os dias)",
+  crec:"Recursos e contrarrazões", cdef:"Defesa, réplica e instrução", cprop:"Prazos próprios do MP (sem dobra)", cjud:"Prazo fixado pelo juízo (informe os dias)"
+};
+const P46 = "CPP, art. 46 (réu preso: 5 dias; solto: 15 dias, contados do recebimento dos autos)";
+const TIPOS = [
+ {g:"ipl",a:"penal",id:"p_ipl",n:"IPL relatado: denúncia, ANPP, arquivamento ou diligências",reu:true,preso:5,solto:15,base:P46,
+  nota:"A lei fixa o prazo para a denúncia; ele também serve de referência para arquivamento, diligências ou ANPP. Se o IPL voltou à polícia, conta-se do novo recebimento (art. 46, parte final)."},
+ {g:"ipl",a:"penal",id:"p_drogas",n:"IPL relatado: Lei de Drogas",reu:true,preso:10,solto:10,base:"Lei 11.343/2006, art. 54 (10 dias, preso ou solto)"},
+ {g:"ipl",a:"penal",id:"p_lav",n:"IPL relatado: lavagem de capitais",reu:true,preso:5,solto:15,base:P46,
+  nota:"A Lei 9.613/1998 não fixa prazo próprio para a denúncia; aplica-se o CPP, art. 46."},
+ {g:"ipl",a:"penal",id:"p_orcrim",n:"IPL relatado: organização criminosa",reu:true,preso:5,solto:15,base:P46,
+  nota:"A Lei 12.850/2013 não fixa prazo próprio para a denúncia; aplica-se o CPP, art. 46. Em relação ao colaborador, o prazo pode ser suspenso por até 6 meses, prorrogáveis (Lei 12.850/2013, art. 4º, §3º)."},
+ {g:"ipl",a:"penal",id:"p_hed",n:"IPL relatado: crime hediondo ou equiparado",reu:true,preso:5,solto:15,base:P46,
+  nota:"A Lei 8.072/1990 não altera o prazo da denúncia. Para tráfico de drogas, use a opção “Lei de Drogas”."},
+ {g:"ipl",a:"penal",id:"p_repr",n:"Peças de informação ou representação suficientes (sem IPL): denúncia",dias:15,base:"CPP, art. 39, §5º, e art. 46, §1º"},
+ {g:"iplp",a:"penal",id:"pj_prorrog",n:"Pedido de prorrogação do prazo do IPL (vista judicial)",judicial:true,
+  nota:"Com investigado preso, o IPL tem 15 dias, prorrogáveis por mais 15 por decisão judicial, ouvido o MP (Lei 5.010/1966, art. 66; CPP, art. 3º-B, §2º). A lei não fixa prazo para o MP: informe o prazo da vista."},
+ {g:"iplp",a:"penal",id:"pj_prisao",n:"Representação por prisão preventiva ou temporária",...J},
+ {g:"cautelar",a:"penal",id:"p_lav4",n:"Lavagem: medidas assecuratórias sobre bens",dias:1,base:"Lei 9.613/1998, art. 4º (MP ouvido em 24 horas)"},
+ {g:"cautelar",a:"penal",id:"p_145",n:"Incidente de falsidade documental: resposta",dias:2,base:"CPP, art. 145, I (48 horas)"},
+ {g:"cautelar",a:"penal",id:"pj_rep",n:"Representação da PF: busca, interceptação, quebra de sigilo etc.",...J},
+ {g:"cautelar",a:"penal",id:"pj_orcrim",n:"Organização criminosa: colaboração, infiltração ou ação controlada",...J},
+ {g:"cautelar",a:"penal",id:"pj_lib",n:"Liberdade provisória, revogação ou relaxamento de prisão",...J},
+ {g:"cautelar",a:"penal",id:"pj_cautelar",n:"Medidas cautelares diversas da prisão",...J},
+ {g:"cautelar",a:"penal",id:"pj_bens",n:"Restituição de bens, sequestro, arresto ou alienação antecipada",...J},
+ {g:"instr",a:"penal",id:"p_memoriais",n:"Alegações finais por memoriais",dias:5,base:"CPP, art. 403, §3º, e art. 404, parágrafo único"},
+ {g:"instr",a:"penal",id:"p_384",n:"Aditamento da denúncia (mutatio libelli)",dias:5,base:"CPP, art. 384"},
+ {g:"instr",a:"penal",id:"p_409",n:"Júri: preliminares e documentos da defesa",dias:5,base:"CPP, art. 409"},
+ {g:"instr",a:"penal",id:"p_417",n:"Júri: indícios contra outras pessoas na pronúncia",dias:15,base:"CPP, art. 417"},
+ {g:"instr",a:"penal",id:"p_422",n:"Júri: rol de testemunhas e diligências para o plenário",dias:5,per:"juri",base:"CPP, art. 422"},
+ {g:"rec",a:"penal",id:"p_apel",n:"Apelação: interposição",dias:5,per:"rec",base:"CPP, art. 593"},
+ {g:"rec",a:"penal",id:"p_apelraz",n:"Apelação: razões",dias:8,base:"CPP, art. 600"},
+ {g:"rec",a:"penal",id:"p_apelcontra",n:"Contrarrazões de apelação",dias:8,base:"CPP, art. 600"},
+ {g:"rec",a:"penal",id:"p_rese",n:"Recurso em sentido estrito: interposição",dias:5,per:"rec",base:"CPP, art. 586"},
+ {g:"rec",a:"penal",id:"p_reseraz",n:"Recurso em sentido estrito: razões",dias:2,base:"CPP, art. 588"},
+ {g:"rec",a:"penal",id:"p_resecontra",n:"Contrarrazões de recurso em sentido estrito",dias:2,base:"CPP, art. 588"},
+ {g:"rec",a:"penal",id:"p_ed",n:"Embargos de declaração",dias:2,per:"rec",base:"CPP, art. 382"},
+ {g:"rec",a:"penal",id:"p_carta",n:"Carta testemunhável",dias:2,per:"rec",base:"CPP, art. 640 (48 horas)"},
+ {g:"rec",a:"penal",id:"p_agexec",n:"Agravo em execução: interposição",dias:5,per:"rec",base:"LEP, art. 197; Súmula 700/STF"},
+ {g:"rec",a:"penal",id:"p_agexeccontra",n:"Contrarrazões de agravo em execução",dias:2,base:"Rito do RESE: CPP, art. 588 (Súmula 700/STF)"},
+ {g:"jec",a:"penal",id:"p_jecapel",n:"Apelação com razões",dias:10,per:"rec",base:"Lei 9.099/1995, art. 82, §1º"},
+ {g:"jec",a:"penal",id:"p_jeccontra",n:"Contrarrazões de apelação",dias:10,base:"Lei 9.099/1995, art. 82, §2º"},
+ {g:"jec",a:"penal",id:"p_jeced",n:"Embargos de declaração",dias:5,per:"rec",base:"Lei 9.099/1995, art. 83, §1º"},
+ {g:"ms",a:"penal",id:"p_msimp",n:"Impetração pelo MPF",dias:120,decad:true,per:"decad",base:"Lei 12.016/2009, art. 23 (120 dias da ciência do ato impugnado)"},
+ {g:"ms",a:"penal",id:"p_msparecer",n:"Parecer",dias:10,base:"Lei 12.016/2009, art. 12 (prazo improrrogável)",nota:"Em matéria criminal, a contagem é feita em dias corridos (critério mais seguro)."},
+ {g:"jud",a:"penal",id:"pj_resposta",n:"Manifestação sobre resposta à acusação",...J},
+ {g:"jud",a:"penal",id:"pj_hc",n:"Informações ou parecer em habeas corpus",...J},
+ {g:"jud",a:"penal",id:"pj_exec",n:"Execução penal (progressão, livramento, indulto etc.)",...J},
+ {g:"jud",a:"penal",id:"pj_outro",n:"Outra manifestação",...J},
+
+ {g:"crec",a:"civel",id:"c_apel",n:"Apelação",dias:15,per:"rec",base:"CPC, art. 1.003, §5º"},
+ {g:"crec",a:"civel",id:"c_apelcontra",n:"Contrarrazões de apelação",dias:15,base:"CPC, art. 1.010, §1º"},
+ {g:"crec",a:"civel",id:"c_adesivo",n:"Apelação adesiva",dias:15,per:"rec",base:"CPC, art. 997, §2º, I (prazo das contrarrazões)"},
+ {g:"crec",a:"civel",id:"c_ai",n:"Agravo de instrumento",dias:15,per:"rec",base:"CPC, art. 1.003, §5º"},
+ {g:"crec",a:"civel",id:"c_ed",n:"Embargos de declaração",dias:5,per:"rec",base:"CPC, art. 1.023"},
+ {g:"crec",a:"civel",id:"c_edcontra",n:"Manifestação sobre embargos de declaração",dias:5,base:"CPC, art. 1.023, §2º"},
+ {g:"cdef",a:"civel",id:"c_contest",n:"Contestação",dias:15,per:"revelia",base:"CPC, art. 335"},
+ {g:"cdef",a:"civel",id:"c_replica",n:"Réplica",dias:15,base:"CPC, arts. 350 e 351"},
+ {g:"cdef",a:"civel",id:"c_terceiro",n:"Contestação a embargos de terceiro",dias:15,per:"revelia",base:"CPC, art. 679",
+  nota:"Vale também para embargos de terceiro contra medidas assecuratórias penais, que seguem o CPC."},
+ {g:"cdef",a:"civel",id:"c_docs",n:"Manifestação sobre documentos juntados",dias:15,base:"CPC, art. 437, §1º"},
+ {g:"cdef",a:"civel",id:"c_quesitos",n:"Quesitos e assistente técnico",dias:15,base:"CPC, art. 465, §1º"},
+ {g:"cdef",a:"civel",id:"c_laudo",n:"Manifestação sobre laudo pericial",dias:15,base:"CPC, art. 477, §1º"},
+ {g:"cdef",a:"civel",id:"c_semprazo",n:"Ato sem prazo em lei nem fixado pelo juízo",dias:5,base:"CPC, art. 218, §3º"},
+ {g:"cprop",a:"civel",id:"c_custos",n:"Parecer como fiscal da ordem jurídica",dias:30,proprio:true,base:"CPC, art. 178"},
+
+ {g:"cms",a:"civel",id:"c_msimp",n:"Impetração pelo MPF",dias:120,decad:true,per:"decad",base:"Lei 12.016/2009, art. 23 (120 dias da ciência do ato impugnado)"},
+ {g:"cms",a:"civel",id:"c_ms",n:"Parecer",dias:10,proprio:true,base:"Lei 12.016/2009, art. 12 (prazo improrrogável)"},
+ {g:"cms",a:"civel",id:"c_msapel",n:"Apelação contra a sentença",dias:15,per:"rec",base:"Lei 12.016/2009, art. 14; CPC, art. 1.003, §5º"},
+ {g:"cjud",a:"civel",id:"cj_tutela",n:"Tutela de urgência ou liminar",...J},
+ {g:"cjud",a:"civel",id:"cj_provas",n:"Especificação de provas",...J},
+ {g:"cjud",a:"civel",id:"cj_acp",n:"Ação civil pública ou improbidade",...J},
+ {g:"cjud",a:"civel",id:"cj_acordo",n:"Acordo, cumprimento de sentença ou execução",...J},
+ {g:"cjud",a:"civel",id:"cj_outro",n:"Outra manifestação",...J},
+];
+
+/* =================== BASE DE DADOS =================== */
+/* Feriados locais, portarias, suspensões e avisos ficam em arquivos JSON por região (pasta dados/ do repositório).
+   O app baixa só a região escolhida, guarda cópia no navegador e usa a cópia embutida abaixo se estiver sem internet. */
+const DADOS_URL=(location.hostname==="porrecaandre.github.io")?"dados/":"https://porrecaandre.github.io/sistema-atropos/dados/";
+const INDICE_EMB=/*INDICE*/{"atualizado_em":"2026-12-04","verificado_em":"2026-12-04","regioes":[{"id":"amazonia-ocidental","nome":"Norte – Amazônia Ocidental","ufs":["AC","AM","RO","RR"],"locais":8,"atualizado_em":"2026-12-04"}]}/*FIM_INDICE*/;
+const EMBUTIDO=/*EMBUTIDO*/{"amazonia-ocidental":{"regiao":"amazonia-ocidental","nome":"Norte – Amazônia Ocidental","atualizado_em":"2026-12-04","verificado_em":"2026-12-04","tribunais":{"TRF1":{"nome":"TRF da 1ª Região","dias":{"2026-02-18":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF1 5/2026)","red":true},"2026-04-20":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-06-04":{"n":"Corpus Christi, ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-06-05":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-08-10":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2026-10-30":{"n":"Dia do Servidor, transferido (Portaria Presi TRF1 5/2026)"},"2026-12-07":{"n":"Ponto facultativo (Portaria Presi TRF1 5/2026)"},"2027-02-10":{"n":"Quarta-feira de Cinzas, expediente a partir das 14h (previsto)","red":true}},"provaveis":[["2027-05-27","Corpus Christi"],["2027-05-28","Emenda de Corpus Christi"],["2027-10-29","Dia do Servidor (se transferido)"]],"pendente_ano":2027}},"secoes":{},"locais":[{"id":"am-manaus","nome":"Manaus","uf":"AM","trf":"TRF1","fer":[[9,5,"Elevação do Amazonas (feriado estadual)"],[10,24,"Aniversário de Manaus (feriado municipal)"]],"conf":[]},{"id":"am-tabatinga","nome":"Tabatinga","uf":"AM","trf":"TRF1","fer":[[2,1,"Aniversário de Tabatinga (feriado municipal)"],[9,5,"Elevação do Amazonas (feriado estadual)"],[9,29,"Santos Anjos, padroeiro (feriado municipal)"]],"conf":[]},{"id":"rr-boavista","nome":"Boa Vista","uf":"RR","trf":"TRF1","fer":[[1,20,"São Sebastião (feriado municipal)"],[6,29,"São Pedro (feriado municipal)"],[7,9,"Aniversário de Boa Vista (feriado municipal)"],[10,5,"Dia do Estado de Roraima (feriado estadual)"]],"conf":[]},{"id":"ac-riobranco","nome":"Rio Branco","uf":"AC","trf":"TRF1","fer":[[6,15,"Aniversário do Acre (feriado estadual)"],[12,28,"Fundação de Rio Branco (feriado municipal)"]],"conf":[[1,20,"Dia do Católico (estadual)"],[1,23,"Dia do Evangélico (estadual)"],[3,8,"Dia Internacional da Mulher (estadual)"],[9,5,"Dia da Amazônia (estadual)"],[11,17,"Tratado de Petrópolis (estadual)"]]},{"id":"ac-cruzeirodosul","nome":"Cruzeiro do Sul","uf":"AC","trf":"TRF1","fer":[[6,15,"Aniversário do Acre (feriado estadual)"],[8,15,"N. Sra. da Glória (feriado municipal)"],[9,28,"Aniversário de Cruzeiro do Sul (feriado municipal)"]],"conf":[[1,20,"Dia do Católico (estadual)"],[1,23,"Dia do Evangélico (estadual)"],[3,8,"Dia Internacional da Mulher (estadual)"],[9,5,"Dia da Amazônia (estadual)"],[11,17,"Tratado de Petrópolis (estadual)"]]},{"id":"ro-portovelho","nome":"Porto Velho","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[1,24,"São Francisco de Sales (feriado municipal)"],[5,24,"N. Sra. Auxiliadora (feriado municipal)"],[10,2,"Santa Teresinha (feriado municipal)"]],"conf":[]},{"id":"ro-vilhena","nome":"Vilhena","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[5,24,"N. Sra. Auxiliadora (feriado municipal)"],[11,23,"Aniversário de Vilhena (feriado municipal)"]],"conf":[]},{"id":"ro-jiparana","nome":"Ji-Paraná","uf":"RO","trf":"TRF1","fer":[[1,4,"Criação do Estado de Rondônia (feriado estadual)"],[8,16,"São João Bosco (feriado municipal)"]],"conf":[[11,22,"Aniversário de Ji-Paraná (municipal)"]]}],"avisos":[]}}/*FIM_EMBUTIDO*/;
+let INDICE=INDICE_EMB, REG=null, FONTE="";
+
+const DIAS_SEM=["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"];
+const mk=(y,m,d)=>new Date(y,m-1,d,12);
+const add=(dt,n)=>new Date(dt.getFullYear(),dt.getMonth(),dt.getDate()+n,12);
+const key=dt=>dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0");
+const parse=s=>{const[y,m,d]=s.split("-").map(Number);return mk(y,m,d);};
+const br=dt=>String(dt.getDate()).padStart(2,"0")+"/"+String(dt.getMonth()+1).padStart(2,"0")+"/"+dt.getFullYear();
+const wd=dt=>DIAS_SEM[dt.getDay()];
+const diff=(a,b)=>Math.round((b-a)/864e5);
+function pascoa(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),
+ h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),
+ mes=Math.floor((h+l-7*m+114)/31),dia=((h+l-7*m+114)%31)+1;return mk(y,mes,dia);}
+
+const cfg={regiao:"amazonia-ocidental",local:"am-manaus",extras:[]};
+const locAtual=()=>REG&&(REG.locais.find(l=>l.id===cfg.local)||REG.locais[0]);
+const nomeLoc=l=>l?l.nome+"/"+l.uf:"";
+/* Dias de portaria aplicáveis ao local: TRF, depois Seção Judiciária (UF), depois o próprio local.
+   red = expediente reduzido ou indisponibilidade (CPC, art. 224, §1º); susp = prazos suspensos (dia não contado). */
+function portarias(){
+  const l=locAtual(); if(!l) return {};
+  if(portarias.c&&portarias.k===REG.atualizado_em+l.id) return portarias.c;
+  const t=(REG.tribunais||{})[l.trf]||{}, sc=(REG.secoes||{})[l.uf]||{};
+  const M=Object.assign({},t.dias||{},sc.dias||{},l.dias||{});
+  portarias.k=REG.atualizado_em+l.id; portarias.c=M; return M;
+}
+const cache={};
+function feriados(y){
+  const loc=locAtual();
+  const ck=y+"|"+(REG?REG.atualizado_em:"")+"|"+cfg.local+"|"+cfg.extras.join(",");
+  if(cache[ck]) return cache[ck];
+  const F=new Map(); const put=(dt,n)=>{ if(!F.has(key(dt))) F.set(key(dt),n); };
+  [[1,1,"Confraternização Universal"],[4,21,"Tiradentes"],[5,1,"Dia do Trabalho"],[9,7,"Independência"],
+   [10,12,"Nossa Senhora Aparecida"],[11,2,"Finados"],[11,15,"Proclamação da República"],
+   [11,20,"Dia Nacional de Zumbi e da Consciência Negra"],[12,25,"Natal"]].forEach(([m,d,n])=>put(mk(y,m,d),n+" (feriado nacional)"));
+  const L50="Lei 5.010/1966, art. 62";
+  put(mk(y,8,11),`Dia da Justiça (${L50}, IV)`); put(mk(y,11,1),`Todos os Santos (${L50}, IV)`); put(mk(y,12,8),`Imaculada Conceição (${L50}, IV)`);
+  for(let d=20;d<=31;d++) put(mk(y,12,d),`Recesso forense (${L50}, I)`);
+  for(let d=1;d<=6;d++) put(mk(y,1,d),`Recesso forense (${L50}, I)`);
+  const P=pascoa(y);
+  put(add(P,-48),`Carnaval (${L50}, III)`); put(add(P,-47),`Carnaval (${L50}, III)`);
+  for(let i=-4;i<=0;i++) put(add(P,i),`Semana Santa (${L50}, II)`);
+  if(loc) (loc.fer||[]).forEach(([m,d,n])=>put(mk(y,m,d),n));
+  Object.entries(portarias()).forEach(([k,v])=>{ if(k.startsWith(y+"-") && !v.red) put(parse(k),v.n); });
+  cfg.extras.forEach(s=>{ if(s.startsWith(y+"-")) put(parse(s),"Dia sem expediente informado pelo usuário"); });
+  cache[ck]=F; return F;
+}
+const motivo=dt=>{const f=feriados(dt.getFullYear()).get(key(dt)); if(f) return f; if(dt.getDay()===0) return "domingo"; if(dt.getDay()===6) return "sábado"; return null;};
+const naoUtil=dt=>motivo(dt)!==null;
+const reduz=dt=>{const v=portarias()[key(dt)]; return v&&v.red&&!naoUtil(dt)?v.n:null;};
+const suspP=dt=>{const v=portarias()[key(dt)]; return !!(v&&v.susp);};
+const emSusp=dt=>{const m=dt.getMonth()+1,d=dt.getDate();return (m===12&&d>=20)||(m===1&&d<=20);};
+
+/* =================== CÁLCULO =================== */
+function contarPrazo(area,intim,n,susp){
+  let d=add(intim,1);
+  if(area==="decad"){ // prazo decadencial: corrido, sem suspensão; se o último dia não for útil, antecipa (critério seguro)
+    const fimN=add(d,n-1); let fim=fimN;
+    while(naoUtil(fim)||reduz(fim)) fim=add(fim,-1);
+    return {ini:d,fimNominal:fimN,fim,antecipado:key(fim)!==key(fimN)};
+  }
+  if(area==="penal"){
+    while(naoUtil(d)||reduz(d)||(susp&&emSusp(d))) d=add(d,1);
+    const ini=d; let c=0,cur=ini;
+    while(true){ if(!(susp&&emSusp(cur))&&!suspP(cur)){c++; if(c===n) break;} cur=add(cur,1); }
+    const fimN=cur; let fim=cur;
+    while(naoUtil(fim)||reduz(fim)||(susp&&emSusp(fim))) fim=add(fim,1);
+    return {ini,fimNominal:fimN,fim,prorrogado:key(fim)!==key(fimN)};
+  }
+  while(naoUtil(d)||reduz(d)||emSusp(d)) d=add(d,1);
+  const ini=d; let c=0,cur=ini;
+  while(true){ if(!naoUtil(cur)&&!emSusp(cur)){c++; if(c===n) break;} cur=add(cur,1); }
+  const fimN=cur; let fim=cur;
+  while(naoUtil(fim)||reduz(fim)||emSusp(fim)) fim=add(fim,1);
+  return {ini,fimNominal:fimN,fim,prorrogado:key(fim)!==key(fimN)};
+}
+function calcular(p){
+  const r={p};
+  if(p.forma==="eletronica"){ r.lIni=add(p.disp,1); r.intim=add(p.disp,10); r.motFim=motivo(r.intim); }
+  else r.intim=p.disp;
+  r.modo=p.tipo.decad&&!p.judicial?"decad":p.area;
+  r.base=p.diasBase; r.dobro=r.modo==="civel"&&p.dobro; r.n=r.dobro?r.base*2:r.base;
+  r.susp=r.modo==="civel"?true:r.modo==="decad"?false:!p.exc;
+  Object.assign(r,contarPrazo(r.modo,r.intim,r.n,r.susp));
+  r.per = p.tipo.per||null;
+  if(p.area==="penal"&&p.preso) r.per = r.per||"preso", r.preso=true;
+  return r;
+}
+function pulo(r){ const d=add(r.intim,1); if(key(d)===key(r.ini)) return ""; const m=motivo(d)||reduz(d)||(emSusp(d)?"suspensão de 20/12 a 20/1":""); const fim=add(r.ini,-1); return diff(d,r.ini)>1 ? ` De ${br(d)} a ${br(fim)} não houve dia útil para a contagem.` : ` ${br(d)} não foi dia útil (${m.split(" (")[0].split(",")[0]}).`; }
+const PER={rec:"Perdido o prazo, o recurso não será conhecido (intempestividade).",
+  juri:"Perdido o prazo, preclui o direito de arrolar testemunhas e requerer diligências para o plenário.",
+  revelia:"Perdido o prazo, ocorre a revelia (CPC, art. 344), ressalvadas as hipóteses do art. 345.",
+  decad:"Perdido o prazo, extingue-se o direito de impetrar o mandado de segurança (Lei 12.016/2009, art. 23).",
+  preso:"Investigado ou réu preso: o excesso de prazo pode levar ao relaxamento da prisão."};
+function perAlerta(r){
+  if(!r.per) return `<div class="info" style="background:#f4f6f8;border-color:#e1e6eb;color:#4a5866">Prazo não peremptório: o atraso não faz o MPF perder o direito processual, mas pode ter reflexos correicionais.</div>`;
+  const tx=[PER[r.per]]; if(r.preso&&r.per!=="preso") tx.push(PER.preso);
+  return `<div class="perem"><b>Prazo peremptório.</b> ${tx.join(" ")}</div>`;
+}
+function barra(r){
+  const p=r.p, D=p.disp, tot=diff(D,r.fim)+1, pc=(a,b)=>((diff(a,b)+1)/tot*100).toFixed(3);
+  const sg=(a,b,c,t)=> diff(a,b)>=0?`<div class="sg ${c}" style="width:${pc(a,b)}%" title="${t}"></div>`:"";
+  const ini0={eletronica:"Ingresso",ciencia:"Ciência",email:"E-mail"}[p.forma];
+  let h=sg(D,D,"s0",ini0), leg=[];
+  if(p.forma==="eletronica"){ h+=sg(add(D,1),r.intim,"s1","Leitura"); leg.push(`<span><i class="k1"></i>Leitura ${br(r.lIni).slice(0,5)} a ${br(r.intim).slice(0,5)}</span>`); }
+  const ga=add(r.intim,1), gb=add(r.ini,-1);
+  if(diff(ga,gb)>=0){ h+=sg(ga,gb,"s2","Sem contagem"); leg.push(`<span><i class="k2"></i>Sem contagem</span>`); }
+  h+=sg(r.ini,r.fim,"s3","Prazo processual"); leg.push(`<span><i class="k3"></i>Prazo ${br(r.ini).slice(0,5)} a ${br(r.fim).slice(0,5)}</span>`);
+  const n0=new Date(), hj=mk(n0.getFullYear(),n0.getMonth()+1,n0.getDate());
+  const mark = (hj>=D&&hj<=r.fim) ? `<div class="hoje" style="left:${((diff(D,hj)+.5)/tot*100).toFixed(2)}%" title="Hoje"></div>` : "";
+  if(mark) leg.push(`<span><i class="kh"></i>Hoje</span>`);
+  return `<div class="tlbar"><div class="ends"><span>${ini0} ${br(D)}</span><span>Término ${br(r.fim)}</span></div>
+    <div class="bar">${h}${mark}</div><div class="leg">${leg.join("")}</div></div>`;
+}
+function tocaSusp(a,b){ for(let d=a;d<=b;d=add(d,1)) if(emSusp(d)) return true; return false; }
+
+/* =================== EXPLICAÇÃO (concisa) =================== */
+function explicar(r){
+  const p=r.p,t=p.tipo,S=[],B=[],I=[];
+  if(p.forma==="eletronica"){
+    let s=`<b>Leitura:</b> 10 dias corridos a partir do dia seguinte ao ingresso, de ${br(r.lIni)} a ${br(r.intim)}. A intimação considera-se feita no 10º dia.`;
+    if(r.motFim) s+=` Esse dia é ${r.motFim.split(" (")[0].toLowerCase()==="sábado"||r.motFim==="domingo"?r.motFim:"dia sem expediente ("+r.motFim.split(" (")[0]+")"}, mas a intimação não se prorroga (critério mais seguro).`;
+    S.push(s);
+    B.push("Lei 11.419/2006, art. 5º, §3º (10 dias corridos)");
+    if(r.motFim) B.push("STJ, 5ª Turma, AgRg no AREsp 2.492.606/DF, 2025 (sem prorrogação do 10º dia)");
+  } else if(p.forma==="email"){
+    S.push(`<b>Intimação por e-mail</b> recebida pela COJUD em ${br(r.intim)}. Não há prazo de leitura.`);
+    B.push("Lei 11.419/2006, art. 5º, §5º (intimação por outro meio em casos urgentes)");
+  } else {
+    S.push(`<b>Ciência</b> registrada em ${br(r.intim)}. Não há prazo de leitura.`);
+    B.push("Lei 11.419/2006, art. 5º, §1º (intimação no dia da ciência)");
+  }
+  const orig = p.judicial ? "fixado pelo juízo" : `(${t.base.split(" (")[0]})`;
+  if(r.modo==="decad"){
+    S.push(`<b>Prazo decadencial:</b> ${r.n} dias corridos ${orig}, contados a partir de ${br(r.ini)}. Não se suspende nem se interrompe, nem no recesso.`);
+    S.push(`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)})`+(r.antecipado?`. O 120º dia (${br(r.fimNominal)}) não tem expediente; por segurança, considere o último dia útil anterior.`:"."));
+    B.push(t.base);
+  } else if(p.area==="penal"){
+    S.push(`<b>Prazo:</b> ${r.n} dia(s) corridos ${orig}, sem dobra para o MP. Começa no primeiro dia útil após a intimação: ${br(r.ini)}.${pulo(r)}`);
+    let f=`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)})`;
+    if(r.prorrogado) f+=`. O último dia (${br(r.fimNominal)}) não era útil, por isso passou para o dia útil seguinte`;
+    S.push(f+".");
+    B.push("CPP, art. 798, caput, §§1º e 3º (prazo contínuo; exclui o dia do começo; prorroga se terminar em dia sem expediente)");
+    if(r.intim.getDay()===5||naoUtil(add(r.intim,1))) B.push("Súmula 310/STF (prazo começa no primeiro dia útil seguinte)");
+    if(!p.judicial) B.push(t.base);
+    if(tocaSusp(r.intim,r.fim)){
+      if(r.susp){ I.push("Os dias de 20/12 a 20/1 não foram contados (suspensão de prazos)."); B.push("CPP, art. 798-A (suspensão de 20/12 a 20/1)"); }
+      else { I.push("Réu preso: o prazo corre de 20/12 a 20/1. Se terminar no recesso (20/12 a 6/1), passa para o primeiro dia útil seguinte."); B.push("CPP, art. 798-A, I"); }
+    }
+  } else {
+    let how = r.dobro ? `${r.base} dias ${orig}, em dobro para o MP: <b>${r.n} dias úteis</b>` :
+      (t.proprio ? `${r.n} dias úteis ${orig}. Prazo próprio do MP, sem dobra` : `${r.n} dias úteis fixados pelo juízo para o MP, sem dobra`);
+    S.push(`<b>Prazo:</b> ${how}. Começa no primeiro dia útil após a intimação: ${br(r.ini)}.${pulo(r)}`);
+    S.push(`<b>Término:</b> ${br(r.fim)} (${wd(r.fim)})`+(r.prorrogado?`. O último dia (${br(r.fimNominal)}) teve expediente reduzido, por isso passou para o dia útil seguinte (CPC, art. 224, §1º).`:"."));
+    B.push("CPC, art. 219 (dias úteis), art. 224 e art. 231, V (início no dia útil seguinte)");
+    if(r.dobro) B.push("CPC, art. 180 (prazo em dobro)");
+    if(t.proprio) B.push(t.base+"; CPC, art. 180, §2º (sem dobra)");
+    else if(!p.judicial) B.push(t.base);
+    if(tocaSusp(r.intim,r.fim)){ I.push("Os dias de 20/12 a 20/1 não foram contados (suspensão de prazos)."); B.push("CPC, art. 220 (suspensão de 20/12 a 20/1)"); }
+  }
+  B.push(`Feriados nacionais, Lei 5.010/1966, art. 62, e feriados de ${nomeLoc(locAtual())}`);
+  const pt=portarias(); if(Object.keys(pt).some(k=>k>=key(r.p.disp)&&k<=key(r.fim))) B.push("Portarias sobre expediente e prazos indicadas na contagem dia a dia");
+  if(t.nota) I.push(t.nota);
+  r.steps=S; r.bases=B; r.infos=I;
+}
+
+function linhaTempo(r){
+  const p=r.p,rows=[]; let cnt=0;
+  const ate = r.fimNominal>r.fim ? r.fimNominal : r.fim;
+  for(let d=p.disp; d<=ate; d=add(d,1)){
+    const k=key(d),mot=motivo(d); let cls="",tag="";
+    if(k===key(p.disp)) tag=`<span class="pill p-l">${{eletronica:"Ingresso",ciencia:"Ciência",email:"E-mail (COJUD)"}[p.forma]}</span>`;
+    else if(p.forma==="eletronica"&&d<=r.intim) tag=`<span class="pill p-l">Leitura ${diff(p.disp,d)}/10</span>`;
+    if(k===key(r.intim)){ tag+=` <span class="pill p-l">Intimação</span>`; cls="ki"; }
+    if(d>=r.ini){
+      const susp=((r.modo==="civel"||r.susp)&&emSusp(d))||(r.modo!=="decad"&&suspP(d));
+      const conta=(r.modo!=="civel"? !susp : (!mot&&!susp)) && d<=r.fimNominal;
+      if(conta){cnt++; tag+=` <span class="pill p-p">Prazo ${cnt}/${r.n}</span>`;}
+      else if(susp){tag+=` <span class="pill p-s">Suspenso</span>`; cls=cls||"sus";}
+      else if(d>r.fimNominal) tag+=` <span class="pill p-n">Prorrogação</span>`;
+    }
+    if(k===key(r.fim)) cls="key";
+    if(mot&&!cls) cls="nu";
+    rows.push(`<tr class="${cls}"><td>${br(d)}</td><td>${wd(d)}</td><td>${tag}</td><td>${mot||reduz(d)||""}</td></tr>`);
+  }
+  return `<table class="tl">${rows.join("")}</table>`;
+}
+
+/* =================== INTERFACE =================== */
+const $=id=>document.getElementById(id);
+const st={area:"penal",reu:"solto",forma:"eletronica",override:false};
+const LS="atropos2";
+function salvar(){ try{localStorage.setItem(LS,JSON.stringify(cfg));}catch(e){} }
+function carregar(){
+  try{ let c=JSON.parse(localStorage.getItem(LS)||"null");
+    if(!c){ const v=JSON.parse(localStorage.getItem("mpfPrazos2")||"null"); if(v) c={regiao:"amazonia-ocidental",local:v.local,extras:v.extras}; }
+    if(c){ if(c.regiao) cfg.regiao=c.regiao; if(c.local) cfg.local=c.local; if(Array.isArray(c.extras)) cfg.extras=c.extras; }
+  }catch(e){}
+}
+const lerCache=id=>{ try{ return JSON.parse(localStorage.getItem("atropos:r:"+id)||"null"); }catch(e){ return null; } };
+const gravarCache=(id,d)=>{ try{ localStorage.setItem("atropos:r:"+id,JSON.stringify(d)); }catch(e){} };
+const maisNovo=(a,b)=>!b||((a.atualizado_em||"")+(a.verificado_em||""))>((b.atualizado_em||"")+(b.verificado_em||""));
+async function baixar(arq){ const r=await fetch(DADOS_URL+arq+"?v="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error(r.status); return r.json(); }
+function aplicarRegiao(d,fonte){
+  REG=d; FONTE=fonte; portarias.c=null; for(const k in cache) delete cache[k];
+  if(!REG.locais.some(l=>l.id===cfg.local)){
+    const m=REG.locais.find(l=>l.id.endsWith("-"+cfg.local)); cfg.local=m?m.id:REG.locais[0].id;
+  }
+  preencherLocais(); render();
+}
+async function usarRegiao(id){
+  cfg.regiao=id; salvar();
+  let d=lerCache(id), f="cópia salva neste navegador";
+  const e=EMBUTIDO[id]; if(e&&maisNovo(e,d)){ d=e; f="cópia incluída no aplicativo"; }
+  if(d) aplicarRegiao(d,f); else { REG=null; $("local").innerHTML=`<option>Carregando…</option>`; $("baseInfo").innerHTML="Baixando a base de dados da região…"; render(); }
+  try{ const n=await baixar(id+".json"); if(cfg.regiao!==id) return; gravarCache(id,n); aplicarRegiao(n,"online"); }
+  catch(err){ if(cfg.regiao!==id) return; if(!d){ $("baseInfo").innerHTML=`<span class="dot off"></span>Sem conexão e sem cópia salva desta região. Conecte-se à internet uma vez para baixá-la.`; } else FONTE=f+" (sem conexão)"; mostrarBase(); }
+}
+async function atualizarIndice(){
+  try{ const n=await baixar("indice.json"); if(maisNovo(n,INDICE)||!INDICE.regioes){ INDICE=n; try{localStorage.setItem("atropos:indice",JSON.stringify(n));}catch(e){} preencherRegioes(); } }catch(e){}
+}
+function preencherRegioes(){
+  const regs=(INDICE.regioes||[]);
+  $("regiao").innerHTML=regs.map(r=>`<option value="${r.id}">${r.nome}</option>`).join("");
+  if(!regs.some(r=>r.id===cfg.regiao)&&regs[0]) cfg.regiao=regs[0].id;
+  $("regiao").value=cfg.regiao;
+}
+function preencherLocais(){
+  if(!REG) return;
+  const g={}; REG.locais.forEach(l=>(g[l.uf]=g[l.uf]||[]).push(l));
+  $("local").innerHTML=Object.keys(g).sort().map(uf=>`<optgroup label="${uf}">`+g[uf].sort((a,b)=>a.nome.localeCompare(b.nome,"pt")).map(l=>`<option value="${l.id}">${l.nome}/${l.uf}</option>`).join("")+`</optgroup>`).join("");
+  $("local").value=cfg.local; mostrarBase();
+}
+const dbr=s=>s?s.split("-").reverse().join("/"):"";
+function mostrarBase(){
+  if(!REG) return;
+  const off=/sem conexão|cópia/.test(FONTE);
+  $("baseInfo").innerHTML=`<span class="dot${off?" off":""}"></span>Base de dados de ${dbr(REG.atualizado_em)}${REG.verificado_em?`, verificada em ${dbr(REG.verificado_em)}`:""} · ${FONTE}`;
+  const l=locAtual(), hoje=key(new Date()), av=avisosDo(l).filter(a=>!a.ate||a.ate>=hoje);
+  $("avisosLocal").innerHTML=av.map(a=>`<div class="alert">${a.texto}</div>`).join("")+(l&&l.pendente?`<div class="alert"><b>Feriados locais a confirmar.</b> ${l.pendente===true?"Os feriados municipais deste local ainda não foram confirmados em fonte oficial.":l.pendente} Confira a portaria da Seção Judiciária e acrescente as datas em “Feriados e outros dias sem expediente”.</div>`:"");
+}
+function avisosDo(l){
+  if(!REG||!l) return [];
+  return (REG.avisos||[]).filter(a=>(!a.locais||a.locais.includes(l.id))&&(!a.ufs||a.ufs.includes(l.uf))&&(!a.trf||a.trf===l.trf));
+}
+
+function preencherTipos(){
+  const sel=$("tipo"),prev=sel.value; sel.innerHTML="";
+  const grupos={}; TIPOS.filter(t=>t.a===st.area).forEach(t=>(grupos[t.g]=grupos[t.g]||[]).push(t));
+  for(const g in grupos){ const og=document.createElement("optgroup"); og.label=G[g];
+    grupos[g].forEach(t=>{const o=document.createElement("option"); o.value=t.id; o.textContent=t.n+(t.judicial||t.reu?"":` (${t.dias===1?"24 horas":t.dias===2&&/horas/.test(t.base)?"48 horas":t.dias+" dias"})`); og.appendChild(o);});
+    sel.appendChild(og); }
+  if([...sel.options].some(o=>o.value===prev)) sel.value=prev;
+}
+const tipoAtual=()=>TIPOS.find(t=>t.id===$("tipo").value);
+
+function atualizarCampos(){
+  const t=tipoAtual(); if(!t) return;
+  const judicial=t.judicial||st.override;
+  $("boxReu").classList.toggle("hide",!t.reu);
+  $("boxLegal").classList.toggle("hide",!!t.judicial);
+  $("boxDias").classList.toggle("hide",!judicial);
+  $("boxDobro").classList.toggle("hide",!(judicial&&st.area==="civel"));
+  $("boxExc").classList.toggle("hide",st.area!=="penal"||!!t.reu||!!t.decad&&!st.override);
+  $("boxPreso").classList.toggle("hide",!!t.reu);
+  $("lblDias").textContent = t.id==="pj_prorrog" ? "Prazo da vista (em dias)" : "Prazo fixado pelo juízo (em dias)";
+  $("btnOverride").textContent=st.override?"Voltar ao prazo legal":"O juízo fixou prazo diferente?";
+  $("lblData").textContent = {eletronica:"Data de ingresso dos autos no Sistema Único",ciencia:"Data em que o usuário deu ciência",email:"Data de recebimento do e-mail pela COJUD"}[st.forma];
+  if(!t.judicial){
+    const d=t.reu?t[st.reu]:t.dias;
+    let txt=`<b>Prazo legal: ${d} dia${d>1?"s":""}</b>`;
+    if(st.area==="civel") txt+=t.proprio?" úteis, sem dobra":` · em dobro: <b>${d*2} dias úteis</b>`;
+    else txt+=" corridos";
+    $("legalTxt").innerHTML=txt+`<div class="hint" style="margin-top:4px">${t.base}</div>`;
+  }
+}
+function desenharExtras(){
+  $("listaDatas").innerHTML=cfg.extras.length?cfg.extras.slice().sort().map(s=>`<span class="tag">${br(parse(s))}<button type="button" title="Remover" data-r="${s}">×</button></span>`).join(""):`<span class="hint">Nenhuma data acrescentada.</span>`;
+}
+function listarFeriados(){
+  const v=$("dataDisp").value; const y=v?parse(v).getFullYear():new Date().getFullYear();
+  const F=[...feriados(y).entries()].filter(([k,n])=>!n.startsWith("Recesso")).sort();
+  const loc=locAtual(); if(!loc){ $("feriadosAno").innerHTML=""; return; }
+  const tr=(REG.tribunais||{})[loc.trf]||{};
+  const red=Object.entries(portarias()).filter(([k,v])=>v.red&&k.startsWith(y+"-")).map(([k,v])=>`${br(parse(k)).slice(0,5)} ${v.n.split(",")[0]} (expediente reduzido)`);
+  const sug=[...(tr.provaveis||[]).filter(([k])=>k.startsWith(y+"-")).map(([k,n])=>[k,n+" · provável"]),
+    ...(loc.conf||[]).map(([m,d,n])=>[key(mk(y,m,d)),n+" · confirmar"])].filter(([k])=>!cfg.extras.includes(k));
+  $("feriadosAno").innerHTML=`<b>Dias sem expediente em ${y} — ${nomeLoc(loc)}</b> (além de fins de semana e do recesso de 20/12 a 6/1):<br>`+
+    F.map(([k,n])=>`${br(parse(k)).slice(0,5)} ${n.split(" (")[0]}`).concat(red).join(" · ")+
+    (sug.length?`<div style="margin-top:10px"><b>A confirmar</b>: datas prováveis${tr.pendente_ano?" em "+tr.pendente_ano:""} ainda sem portaria do ${loc.trf}, ou feriados locais sem confirmação oficial. Clique para acrescentar se não houver expediente.</div><div class="chips">`+
+      sug.map(([k,n])=>`<button type="button" class="chip" data-add="${k}">${br(parse(k)).slice(0,5)} ${n}</button>`).join("")+`</div>`:"");
+}
+
+function render(){
+  atualizarCampos(); listarFeriados();
+  const out=$("out"),t=tipoAtual(),v=$("dataDisp").value;
+  if(!REG){ out.innerHTML=`<div class="empty">Aguardando a base de dados da região.</div>`; return; }
+  if(!v||!t){ out.innerHTML=`<div class="empty">Informe a data e escolha a manifestação.</div>`; return; }
+  const judicial=t.judicial||st.override;
+  let diasBase;
+  if(judicial){ diasBase=parseInt($("dias").value,10); if(!diasBase||diasBase<1){ out.innerHTML=`<div class="empty">Informe o prazo em dias (mínimo de 1).</div>`; return; } }
+  else diasBase=t.reu?t[st.reu]:t.dias;
+  const p={disp:parse(v),forma:st.forma,area:st.area,tipo:t,judicial,diasBase,
+    dobro:st.area==="civel"&&(judicial?$("dobro").checked:!t.proprio), override:st.override,
+    preso: t.reu ? st.reu==="preso" : $("preso").checked};
+  p.exc = p.preso;
+  const r=calcular(p); explicar(r);
+
+  const n0=new Date(), hoje=mk(n0.getFullYear(),n0.getMonth()+1,n0.getDate()), falta=diff(hoje,r.fim);
+  const stt = falta<0?`<div class="status bad">Prazo encerrado em ${br(r.fim)}.</div>`
+    : falta===0?`<div class="status warn">O prazo termina hoje.</div>`
+    : `<div class="status ${falta<=3?"warn":"ok"}">Faltam ${falta} dia${falta>1?"s":""} para o término.</div>`;
+  const unid=r.modo==="civel"?"dias úteis":"dias corridos";
+  const leitura=p.forma==="eletronica"?`
+    <div class="phase read"><div class="ph">Prazo de leitura · 10 dias corridos (prazo Lei 11.419)</div><div class="rows">
+      <div class="cell"><small>Início</small><div class="d">${br(r.lIni)}</div><div class="w">${wd(r.lIni)}</div></div>
+      <div class="cell"><small>Término (intimação)</small><div class="d">${br(r.intim)}</div><div class="w">${wd(r.intim)}</div></div>
+    </div></div>`:`
+    <div class="phase read"><div class="ph">${p.forma==="email"?"Intimação por e-mail":"Ciência"}</div><div class="rows">
+      <div class="cell"><small>${p.forma==="email"?"Recebido pela COJUD":"Intimação"}</small><div class="d">${br(r.intim)}</div><div class="w">${wd(r.intim)}</div></div>
+      <div class="cell"><small>Prazo de leitura</small><div class="d" style="font-size:15px;white-space:normal">Não se aplica</div></div>
+    </div></div>`;
+  const nome=t.n+(t.reu?` (réu ${st.reu})`:"");
+  const resumo=`${nome}: ${p.forma==="eletronica"?`leitura de ${br(r.lIni)} a ${br(r.intim)}`:p.forma==="email"?`e-mail recebido pela COJUD em ${br(r.intim)}`:`ciência em ${br(r.intim)}`}; prazo processual de ${r.n} ${unid}, de ${br(r.ini)} a ${br(r.fim)}.`;
+  out.innerHTML=`
+    <div class="tiles">${leitura}
+      <div class="phase proc"><div class="ph">Prazo processual · ${r.n} ${unid}</div><div class="rows">
+        <div class="cell"><small>Início</small><div class="d">${br(r.ini)}</div><div class="w">${wd(r.ini)}</div></div>
+        <div class="cell"><small>Término</small><div class="d">${br(r.fim)}</div><div class="w">${wd(r.fim)}</div></div>
+      </div></div></div>
+    ${barra(r)}
+    ${stt}
+    ${perAlerta(r)}
+    ${(()=>{const l=locAtual(),av=avisosDo(l).filter(a=>(!a.ate||a.ate>=key(r.p.disp))&&(!a.desde||a.desde<=key(r.fim)));
+      return av.map(a=>`<div class="alert">${a.texto}</div>`).join("")+(l.pendente?`<div class="alert"><b>Confira os feriados locais.</b> Os feriados municipais de ${nomeLoc(l)} ainda não foram confirmados em fonte oficial e podem alterar o resultado.</div>`:"");})()}
+    ${tocaSusp(r.intim,r.fim)?`<div class="alert"><b>Recesso forense.</b> O prazo alcança o período de 20/12 a 20/1. Verifique se há réu preso ou medida que, nos termos do CPP ou do CPC, exija manifestação ainda no recesso, a cargo do procurador plantonista.</div>`:""}
+    <h3>Como foi contado</h3>
+    <ol class="steps">${r.steps.map(s=>`<li>${s}</li>`).join("")}</ol>
+    ${r.infos.map(a=>`<div class="info">${a}</div>`).join("")}
+    <h3>Base legal</h3>
+    <ul class="base">${r.bases.map(b=>`<li>${b}</li>`).join("")}</ul>
+    <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600;color:var(--navy)">Ver contagem dia a dia</summary>${linhaTempo(r)}</details>
+    <div class="summary"><b>Resumo:</b> <span id="txtResumo">${resumo}</span></div>
+    <div class="actions no-print">
+      <button type="button" class="btn sec" id="btnCopiar">Copiar resumo</button>
+      <button type="button" class="btn sec" id="btnPrint">Imprimir</button>
+    </div>`;
+  $("btnCopiar").onclick=()=>{ const s=$("txtResumo").textContent, ok=()=>{$("btnCopiar").textContent="Copiado ✓";};
+    const fb=()=>{const ta=document.createElement("textarea");ta.value=s;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}ta.remove();ok();};
+    try{ navigator.clipboard.writeText(s).then(ok,fb); }catch(e){ fb(); } };
+  $("btnPrint").onclick=()=>{ try{ window.print(); }catch(e){} };
+}
+
+seg_init();
+function seg_init(){
+  $("segArea").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; [...$("segArea").children].forEach(x=>x.classList.toggle("on",x===b)); st.area=b.dataset.v; st.override=false; preencherTipos(); render();});
+  $("segReu").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b) return; [...$("segReu").children].forEach(x=>x.classList.toggle("on",x===b)); st.reu=b.dataset.v; render();});
+  document.querySelectorAll('input[name=forma]').forEach(i=>i.addEventListener("change",()=>{ st.forma=document.querySelector('input[name=forma]:checked').value;
+    $("optE").classList.toggle("on",st.forma==="eletronica"); $("optC").classList.toggle("on",st.forma==="ciencia"); $("optM").classList.toggle("on",st.forma==="email");
+    render(); }));
+  $("tipo").addEventListener("change",()=>{ st.override=false; const t=tipoAtual(); if(t&&t.g==="iplp") $("preso").checked=true; render(); });
+  $("btnOverride").addEventListener("click",()=>{ st.override=!st.override; render(); });
+  ["dataDisp","dias","dobro","preso"].forEach(id=>$(id).addEventListener("input",render));
+  $("local").addEventListener("change",()=>{ cfg.local=$("local").value; salvar(); mostrarBase(); render(); });
+  $("regiao").addEventListener("change",()=>usarRegiao($("regiao").value));
+  $("chipsDias").addEventListener("click",e=>{const b=e.target.closest(".chip"); if(!b) return; $("dias").value=b.dataset.d; render();});
+  $("btnAdd").addEventListener("click",()=>{const v=$("novaData").value; if(v&&!cfg.extras.includes(v)){cfg.extras.push(v); salvar(); desenharExtras(); render();} $("novaData").value="";});
+  $("feriadosAno").addEventListener("click",e=>{const b=e.target.closest("button[data-add]"); if(!b) return; if(!cfg.extras.includes(b.dataset.add)){cfg.extras.push(b.dataset.add); salvar(); desenharExtras(); render();}});
+  $("listaDatas").addEventListener("click",e=>{const b=e.target.closest("button[data-r]"); if(!b) return; cfg.extras=cfg.extras.filter(x=>x!==b.dataset.r); salvar(); desenharExtras(); render();});
+}
+carregar();
+try{ const ci=JSON.parse(localStorage.getItem("atropos:indice")||"null"); if(ci&&maisNovo(ci,INDICE)) INDICE=ci; }catch(e){}
+preencherRegioes(); desenharExtras(); preencherTipos();
+$("dataDisp").value=key(new Date());
+usarRegiao(cfg.regiao); atualizarIndice();
+if("serviceWorker" in navigator && location.hostname==="porrecaandre.github.io") navigator.serviceWorker.register("sw.js").catch(()=>{});
+window.__prazos={calcular,explicar,TIPOS,cfg,parse,br,key,feriados};
+/* =================== COMO FUNCIONA =================== */
+(function(){
+  const M=document.getElementById("ajuda"), B=M.querySelector(".mbody");
+  const abre=sec=>{ M.hidden=false; document.body.classList.add("semscroll"); const el=document.getElementById(sec); B.scrollTop=el&&sec!=="aj-o"?el.offsetTop-B.offsetTop-6:0; M.querySelector(".mx").focus(); };
+  const fecha=()=>{ M.hidden=true; document.body.classList.remove("semscroll"); };
+  document.addEventListener("click",e=>{ const a=e.target.closest("[data-abre]"); if(a){e.preventDefault();abre(a.dataset.abre);return;}
+    if(e.target===M||e.target.closest("[data-fecha]")) fecha();
+    const n=e.target.closest(".mnav a"); if(n){e.preventDefault(); const el=document.querySelector(n.getAttribute("href")); B.scrollTo({top:el.offsetTop-B.offsetTop-6,behavior:"smooth"});} });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&!M.hidden) fecha(); });
+})();
+</script>
+</body>
+</html>
