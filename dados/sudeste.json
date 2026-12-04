@@ -42,19 +42,25 @@
     },
     "2026-10-30": {
      "n": "Dia do Servidor, transferido (calendário TRF3 2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria CATRF3R 59/2026)",
+     "red": true
+    },
+    "2027-05-28": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-09-06": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-10-11": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, transferido (Portaria CATRF3R 59/2026)"
     }
    },
-   "provaveis": [
-    [
-     "2027-05-27",
-     "Corpus Christi"
-    ],
-    [
-     "2027-10-29",
-     "Dia do Servidor (se transferido)"
-    ]
-   ],
-   "pendente_ano": 2027
+   "provaveis": []
   },
   "TRF6": {
    "nome": "TRF da 6ª Região",
@@ -112,6 +118,22 @@
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    }
+   }
+  },
+  "ES": {
+   "dias": {
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 845/2025 e 32/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 845/2025 e 32/2026)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 845/2025 e 32/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portarias PRES/TRF2 845/2025 e 32/2026)"
     }
    }
   }
@@ -1267,8 +1289,7 @@
      "São Jorge (feriado estadual)"
     ]
    ],
-   "conf": [],
-   "pendente": "Não constam feriados municipais desta subseção no calendário de 2026 da JFRJ."
+   "conf": []
   },
   {
    "id": "rj-novafriburgo",
@@ -1282,8 +1303,7 @@
      "São Jorge (feriado estadual)"
     ]
    ],
-   "conf": [],
-   "pendente": "Não constam feriados municipais desta subseção no calendário de 2026 da JFRJ."
+   "conf": []
   },
   {
    "id": "rj-novaiguacu",
@@ -1297,26 +1317,47 @@
      "São Jorge (feriado estadual)"
     ]
    ],
-   "conf": [],
-   "pendente": "Não constam feriados municipais desta subseção no calendário de 2026 da JFRJ."
+   "conf": []
   },
   {
    "id": "es-vitoria",
    "nome": "Vitória",
    "uf": "ES",
    "trf": "TRF2",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     8,
+     "N. Sra. da Vitória (Portaria PRES/TRF2 845/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "penha",
+     "N. Sra. da Penha, padroeira do Espírito Santo (feriado estadual, Portaria PRES/TRF2 845/2025)"
+    ]
+   ]
   },
   {
    "id": "es-cachoeirodeitapemirim",
    "nome": "Cachoeiro de Itapemirim",
    "uf": "ES",
    "trf": "TRF2",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     29,
+     "São Pedro (Portaria PRES/TRF2 845/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "penha",
+     "N. Sra. da Penha, padroeira do Espírito Santo (feriado estadual, Portaria PRES/TRF2 845/2025)"
+    ]
+   ]
   },
   {
    "id": "es-colatina",
@@ -1325,7 +1366,16 @@
    "trf": "TRF2",
    "fer": [],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "penha",
+     "N. Sra. da Penha, padroeira do Espírito Santo (feriado estadual, Portaria PRES/TRF2 845/2025)"
+    ],
+    [
+     "scj",
+     "Sagrado Coração de Jesus (Portaria PRES/TRF2 845/2025)"
+    ]
+   ]
   },
   {
    "id": "es-linhares",
@@ -1334,25 +1384,52 @@
    "trf": "TRF2",
    "fer": [],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "penha",
+     "N. Sra. da Penha, padroeira do Espírito Santo (feriado estadual, Portaria PRES/TRF2 845/2025)"
+    ]
+   ]
   },
   {
    "id": "es-saomateus",
    "nome": "São Mateus",
    "uf": "ES",
    "trf": "TRF2",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     21,
+     "Dia da Cidade de São Mateus (Portaria PRES/TRF2 845/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "penha",
+     "N. Sra. da Penha, padroeira do Espírito Santo (feriado estadual, Portaria PRES/TRF2 845/2025)"
+    ]
+   ]
   },
   {
    "id": "es-serra",
    "nome": "Serra",
    "uf": "ES",
    "trf": "TRF2",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     29,
+     "São Pedro (Portaria PRES/TRF2 845/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "penha",
+     "N. Sra. da Penha, padroeira do Espírito Santo (feriado estadual, Portaria PRES/TRF2 845/2025)"
+    ]
+   ]
   },
   {
    "id": "sp-americana",
@@ -2527,14 +2604,12 @@
    "dias": {
     "2026-01-25": {
      "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2027-01-25": {
+     "n": "Aniversário da cidade de São Paulo (Portaria CATRF3R 59/2026)"
     }
    },
-   "provaveis": [
-    [
-     "2027-01-25",
-     "Feriado municipal (provável)"
-    ]
-   ]
+   "provaveis": []
   },
   {
    "id": "sp-saovicente",

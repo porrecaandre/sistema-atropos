@@ -6,18 +6,18 @@
  "tribunais": {
   "TRF4": {
    "nome": "TRF da 4ª Região",
-   "dias": {},
+   "dias": {
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    }
+   },
    "provaveis": [
     [
-     "2027-05-27",
-     "Corpus Christi"
-    ],
-    [
      "2027-10-28",
-     "Dia do Servidor"
+     "Dia do Servidor (data provável)"
     ]
    ],
-   "pendente_ano": 2026
+   "pendente_ano": 2027
   }
  },
  "secoes": {},
@@ -27,72 +27,195 @@
    "nome": "Curitiba",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     8,
+     "N. Sra. da Luz dos Pinhais, padroeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-apucarana",
    "nome": "Apucarana",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     1,
+     28,
+     "Aniversário de Apucarana (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     2,
+     11,
+     "N. Sra. de Lourdes, padroeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-campomourao",
    "nome": "Campo Mourão",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     3,
+     19,
+     "São José, padroeiro (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     10,
+     19,
+     "Dia do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-cascavel",
    "nome": "Cascavel",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     11,
+     14,
+     "Aniversário de Cascavel (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-fozdoiguacu",
    "nome": "Foz do Iguaçu",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     10,
+     "Dia do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     6,
+     24,
+     "São João Batista, padroeiro (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-franciscobeltrao",
    "nome": "Francisco Beltrão",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     15,
+     "N. Sra. da Glória, padroeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     11,
+     14,
+     "Dia do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-guaira",
    "nome": "Guaíra",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. dos Navegantes (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     10,
+     31,
+     "Dia do Evangélico (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     11,
+     14,
+     "Aniversário de Guaíra (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-guarapuava",
    "nome": "Guarapuava",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     2,
+     2,
+     "Padroeira de Guarapuava (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     12,
+     9,
+     "Fundação de Guarapuava (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-ivaipora",
@@ -100,44 +223,117 @@
    "uf": "PR",
    "trf": "TRF4",
    "fer": [],
-   "conf": [],
-   "pendente": true
+   "conf": [
+    [
+     8,
+     6,
+     "Senhor Bom Jesus, padroeiro (previsto no calendário JFPR 2026)"
+    ],
+    [
+     11,
+     19,
+     "Aniversário de Ivaiporã (previsto no calendário JFPR 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-jacarezinho",
    "nome": "Jacarezinho",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     1,
+     20,
+     "Santo padroeiro (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     4,
+     2,
+     "Aniversário de Jacarezinho (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-londrina",
    "nome": "Londrina",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     12,
+     10,
+     "Aniversário de Londrina (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     "scj",
+     "Sagrado Coração de Jesus, padroeiro (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-maringa",
    "nome": "Maringá",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     5,
+     10,
+     "Aniversário de Maringá (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     8,
+     15,
+     "N. Sra. da Glória, padroeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-paranagua",
    "nome": "Paranaguá",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     7,
+     29,
+     "Fundação de Paranaguá e Dia do Evangelho (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     10,
+     7,
+     "N. Sra. do Rosário (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-paranavai",
@@ -145,80 +341,193 @@
    "uf": "PR",
    "trf": "TRF4",
    "fer": [],
-   "conf": [],
-   "pendente": true
+   "conf": [
+    [
+     1,
+     19,
+     "Dia do Padroeiro (data de 2026 no calendário JFPR)"
+    ]
+   ]
   },
   {
    "id": "pr-patobranco",
    "nome": "Pato Branco",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     29,
+     "São Pedro, padroeiro (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     12,
+     14,
+     "Emancipação de Pato Branco (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-pontagrossa",
    "nome": "Ponta Grossa",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     7,
+     26,
+     "Sant'Ana, padroeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     9,
+     15,
+     "Aniversário de Ponta Grossa (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-toledo",
    "nome": "Toledo",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [],
-   "pendente": true
+   "fer": [
+    [
+     12,
+     14,
+     "Aniversário de Toledo (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
+   "conf": [
+    [
+     11,
+     22,
+     "Dia do Padroeiro (previsto no calendário JFPR 2026)"
+    ]
+   ],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "pr-umuarama",
    "nome": "Umuarama",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [],
-   "pendente": true
+   "fer": [
+    [
+     6,
+     26,
+     "Fundação de Umuarama (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     8,
+     15,
+     "Assunção de Nossa Senhora (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     10,
+     4,
+     "São Francisco de Assis (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
+   "conf": []
   },
   {
    "id": "pr-uniaodavitoria",
    "nome": "União da Vitória",
    "uf": "PR",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     3,
+     27,
+     "Aniversário de União da Vitória (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "scj",
+     "Sagrado Coração de Jesus, padroeiro (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-florianopolis",
    "nome": "Florianópolis",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     3,
+     23,
+     "Emancipação de Florianópolis (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-blumenau",
    "nome": "Blumenau",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     2,
+     "Fundação de Blumenau (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-brusque",
    "nome": "Brusque",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     4,
+     "Dia do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-cacador",
@@ -226,523 +535,974 @@
    "uf": "SC",
    "trf": "TRF4",
    "fer": [],
-   "conf": [],
-   "pendente": true
+   "conf": [
+    [
+     3,
+     25,
+     "Dia do Município (antecipado para 23/3 em 2026)"
+    ]
+   ],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
+   "dias": {
+    "2026-03-23": {
+     "n": "Antecipação do Dia do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    }
+   }
   },
   {
    "id": "sc-chapeco",
    "nome": "Chapecó",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [],
-   "pendente": true
+   "fer": [
+    [
+     8,
+     25,
+     "Feriado municipal, Lei Municipal 5.495/2009 (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
+   "conf": []
   },
   {
    "id": "sc-concordia",
    "nome": "Concórdia",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [],
-   "pendente": true
+   "fer": [
+    [
+     7,
+     29,
+     "Instalação de Concórdia (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
+   "conf": []
   },
   {
    "id": "sc-criciuma",
    "nome": "Criciúma",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     1,
+     6,
+     "Fundação de Criciúma (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     12,
+     4,
+     "Santa Bárbara, padroeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-itajai",
    "nome": "Itajaí",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     15,
+     "Dia do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-jaraguadosul",
    "nome": "Jaraguá do Sul",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     7,
+     25,
+     "Fundação de Jaraguá do Sul (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-joacaba",
    "nome": "Joaçaba",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     24,
+     "Emancipação de Joaçaba (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-joinville",
    "nome": "Joinville",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     3,
+     9,
+     "Fundação de Joinville (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-lages",
    "nome": "Lages",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     15,
+     "Padroeira de Lages (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-laguna",
    "nome": "Laguna",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. dos Navegantes (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     6,
+     13,
+     "Santo Antônio dos Anjos (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-mafra",
    "nome": "Mafra",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     8,
+     "Emancipação de Mafra (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-riodosul",
    "nome": "Rio do Sul",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     4,
+     15,
+     "Emancipação de Rio do Sul (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-saomigueldooeste",
    "nome": "São Miguel do Oeste",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     2,
+     15,
+     "Instalação do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     9,
+     29,
+     "São Miguel Arcanjo, padroeiro (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "sc-tubarao",
    "nome": "Tubarão",
    "uf": "SC",
    "trf": "TRF4",
-   "fer": [],
+   "fer": [
+    [
+     5,
+     27,
+     "Aniversário de Tubarão (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     9,
+     15,
+     "N. Sra. da Piedade, padroeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-portoalegre",
    "nome": "Porto Alegre",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. dos Navegantes (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-bage",
    "nome": "Bagé",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     1,
+     20,
+     "São Sebastião (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     5,
+     24,
+     "N. Sra. Auxiliadora (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-bentogoncalves",
    "nome": "Bento Gonçalves",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     13,
+     "Santo Antônio (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-cachoeiradosul",
    "nome": "Cachoeira do Sul",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-canoas",
    "nome": "Canoas",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. dos Navegantes (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-capaodacanoa",
    "nome": "Capão da Canoa",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     11,
+     "Padroeira do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     4,
+     12,
+     "Emancipação do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-carazinho",
    "nome": "Carazinho",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     1,
+     24,
+     "Dia do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-caxiasdosul",
    "nome": "Caxias do Sul",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     5,
+     26,
+     "N. Sra. de Caravaggio (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-cruzalta",
    "nome": "Cruz Alta",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     8,
+     18,
+     "Fundação de Cruz Alta (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-erechim",
    "nome": "Erechim",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José, padroeiro, e aniversário do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-gravatai",
    "nome": "Gravataí",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     8,
+     2,
+     "N. Sra. dos Anjos (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-ijui",
    "nome": "Ijuí",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
+    ],
+    [
+     10,
+     19,
+     "Início da colonização do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-lajeado",
    "nome": "Lajeado",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
+    ],
+    [
+     10,
+     31,
+     "Dia da Reforma (calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-novohamburgo",
    "nome": "Novo Hamburgo",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     4,
+     5,
+     "Emancipação do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     "asc",
+     "Ascensão do Senhor (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-palmeiradasmissoes",
    "nome": "Palmeira das Missões",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     5,
+     6,
+     "Aniversário do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     6,
+     13,
+     "Santo Antônio, padroeiro (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-passofundo",
    "nome": "Passo Fundo",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-pelotas",
    "nome": "Pelotas",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. dos Navegantes (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-riogrande",
    "nome": "Rio Grande",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. dos Navegantes (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     6,
+     29,
+     "São Pedro, padroeiro (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-santacruzdosul",
    "nome": "Santa Cruz do Sul",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     7,
+     25,
+     "São Cristóvão (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-santamaria",
    "nome": "Santa Maria",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     5,
+     17,
+     "Aniversário do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     8,
+     15,
+     "N. Sra. Medianeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-santarosa",
    "nome": "Santa Rosa",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     8,
+     10,
+     "São Lourenço e emancipação do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
+    ],
+    [
+     10,
+     31,
+     "Dia da Reforma (calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-santanadolivramento",
    "nome": "Santana do Livramento",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     2,
+     "Dia de Iemanjá (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
+    [
+     7,
+     30,
+     "Dia do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-santiago",
    "nome": "Santiago",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     1,
+     4,
+     "Emancipação do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-santoangelo",
    "nome": "Santo Ângelo",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     22,
+     "Dia da Padroeira (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-uruguaiana",
    "nome": "Uruguaiana",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     7,
+     26,
+     "N. Sra. de Sant'Ana (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "rs-vacaria",
    "nome": "Vacaria",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
+    ],
+    [
+     10,
+     22,
+     "Emancipação do Município (calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   }
  ],
- "avisos": [
-  {
-   "trf": "TRF4",
-   "texto": "<b>TRF4.</b> Pontos facultativos e feriados locais de 2026 ainda em conferência nas fontes oficiais. Confira as portarias do tribunal e da Seção Judiciária."
-  }
- ],
+ "avisos": [],
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {

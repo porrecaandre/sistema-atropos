@@ -303,225 +303,367 @@
    "nome": "Belém",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria SJPA-Diref 17/2025)"
+    ]
+   ]
   },
   {
    "id": "pa-altamira",
    "nome": "Altamira",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     1,
+     20,
+     "São Sebastião, padroeiro (Portaria SJPA-Diref 17/2025)"
+    ],
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pa-castanhal",
    "nome": "Castanhal",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José, padroeiro (Portaria SJPA-Diref 17/2025)"
+    ],
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pa-itaituba",
    "nome": "Itaituba",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     7,
+     26,
+     "Sant'Ana, padroeira (Portaria SJPA-Diref 17/2025)"
+    ],
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pa-maraba",
    "nome": "Marabá",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria SJPA-Diref 17/2025)"
+    ]
+   ]
   },
   {
    "id": "pa-paragominas",
    "nome": "Paragominas",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pa-redencao",
    "nome": "Redenção",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
+    ],
+    [
+     9,
+     14,
+     "Cristo Redentor, padroeiro (Portaria SJPA-Diref 17/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pa-santarem",
    "nome": "Santarém",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pa-tucurui",
    "nome": "Tucuruí",
    "uf": "PA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José, padroeiro (Portaria SJPA-Diref 17/2025)"
+    ],
     [
      8,
      15,
-     "Adesão do Pará (estadual)"
+     "Adesão do Grão-Pará à Independência (feriado estadual)"
+    ],
+    [
+     10,
+     31,
+     "Dia Municipal da Consciência Evangélica (Portaria SJPA-Diref 17/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ap-macapa",
    "nome": "Macapá",
    "uf": "AP",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     4,
+     "Aniversário de Macapá (Portaria SJAP-Diref 2/2025)"
+    ],
+    [
+     3,
+     19,
+     "São José (feriado estadual, Portaria SJAP-Diref 2/2025)"
+    ],
+    [
+     5,
+     15,
+     "Dia de Cabralzinho (feriado estadual, Portaria SJAP-Diref 2/2025)"
+    ],
     [
      9,
      13,
-     "Criação do Território do Amapá (estadual)"
+     "Criação do Território Federal do Amapá (feriado estadual, Portaria SJAP-Diref 2/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ap-oiapoque",
    "nome": "Oiapoque",
    "uf": "AP",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José (feriado estadual, Portaria SJAP-Diref 2/2025)"
+    ],
+    [
+     5,
+     15,
+     "Dia de Cabralzinho (feriado estadual, Portaria SJAP-Diref 2/2025)"
+    ],
+    [
+     5,
+     23,
+     "Aniversário de Oiapoque (Portaria SJAP-Diref 2/2025)"
+    ],
+    [
+     8,
+     15,
+     "N. Sra. das Graças (Portaria SJAP-Diref 2/2025)"
+    ],
     [
      9,
      13,
-     "Criação do Território do Amapá (estadual)"
+     "Criação do Território Federal do Amapá (feriado estadual, Portaria SJAP-Diref 2/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ap-laranjaldojari",
    "nome": "Laranjal do Jari",
    "uf": "AP",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José (feriado estadual, Portaria SJAP-Diref 2/2025)"
+    ],
+    [
+     5,
+     15,
+     "Dia de Cabralzinho (feriado estadual, Portaria SJAP-Diref 2/2025)"
+    ],
+    [
+     6,
+     13,
+     "Santo Antônio (Portaria SJAP-Diref 2/2025)"
+    ],
     [
      9,
      13,
-     "Criação do Território do Amapá (estadual)"
+     "Criação do Território Federal do Amapá (feriado estadual, Portaria SJAP-Diref 2/2025)"
+    ],
+    [
+     12,
+     17,
+     "Aniversário de Laranjal do Jari (Portaria SJAP-Diref 2/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "to-palmas",
    "nome": "Palmas",
    "uf": "TO",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José, padroeiro (Lei Municipal 577/1996, Portaria SJTO-Diref 1/2025)"
+    ],
+    [
+     5,
+     20,
+     "Aniversário de Palmas (Lei Municipal 108/1991, Portaria SJTO-Diref 1/2025)"
+    ],
+    [
+     8,
+     15,
+     "Senhor do Bonfim (feriado estadual, Lei 4.509/2024)"
+    ],
+    [
+     9,
+     8,
+     "N. Sra. da Natividade, padroeira do Estado (Lei Estadual 627/1993)"
+    ],
     [
      10,
      5,
-     "Criação do Estado do Tocantins (estadual)"
+     "Criação do Estado do Tocantins (Lei Estadual 98/1989)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "to-araguaina",
    "nome": "Araguaína",
    "uf": "TO",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     15,
+     "Sagrado Coração de Jesus, padroeiro (Lei Municipal 1.508/1994, Portaria SJTO-Diref 1/2025)"
+    ],
+    [
+     8,
+     15,
+     "Senhor do Bonfim (feriado estadual, Lei 4.509/2024)"
+    ],
+    [
+     9,
+     8,
+     "N. Sra. da Natividade, padroeira do Estado (Lei Estadual 627/1993)"
+    ],
     [
      10,
      5,
-     "Criação do Estado do Tocantins (estadual)"
+     "Criação do Estado do Tocantins (Lei Estadual 98/1989)"
+    ],
+    [
+     11,
+     14,
+     "Aniversário de Araguaína (Lei Municipal 997/1989, Portaria SJTO-Diref 1/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "to-gurupi",
    "nome": "Gurupi",
    "uf": "TO",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     13,
+     "Santo Antônio (Lei Municipal 588/1984, Portaria SJTO-Diref 1/2025)"
+    ],
+    [
+     8,
+     15,
+     "Senhor do Bonfim (feriado estadual, Lei 4.509/2024)"
+    ],
+    [
+     9,
+     8,
+     "N. Sra. da Natividade, padroeira do Estado (Lei Estadual 627/1993)"
+    ],
     [
      10,
      5,
-     "Criação do Estado do Tocantins (estadual)"
+     "Criação do Estado do Tocantins (Lei Estadual 98/1989)"
+    ],
+    [
+     11,
+     14,
+     "Aniversário de Gurupi (Lei Municipal 2.565/2022, Portaria SJTO-Diref 1/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   }
  ],
  "avisos": [],

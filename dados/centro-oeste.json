@@ -62,19 +62,25 @@
     },
     "2026-10-30": {
      "n": "Dia do Servidor, transferido (calendário TRF3 2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria CATRF3R 59/2026)",
+     "red": true
+    },
+    "2027-05-28": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-09-06": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-10-11": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, transferido (Portaria CATRF3R 59/2026)"
     }
    },
-   "provaveis": [
-    [
-     "2027-05-27",
-     "Corpus Christi"
-    ],
-    [
-     "2027-10-29",
-     "Dia do Servidor (se transferido)"
-    ]
-   ],
-   "pendente_ano": 2027
+   "provaveis": []
   }
  },
  "secoes": {},
@@ -84,144 +90,297 @@
    "nome": "Goiânia",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     5,
+     24,
+     "N. Sra. Auxiliadora, padroeira (Portaria SJGO-Diref 3/2022)"
+    ],
+    [
+     10,
+     24,
+     "Aniversário de Goiânia (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "go-anapolis",
    "nome": "Anápolis",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     7,
+     26,
+     "N. Sra. de Santana, padroeira (Portaria SJGO-Diref 3/2022)"
+    ],
+    [
+     7,
+     31,
+     "Aniversário de Anápolis (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "go-aparecidadegoiania",
    "nome": "Aparecida de Goiânia",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     5,
+     11,
+     "Aniversário de Aparecida de Goiânia (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "go-formosa",
    "nome": "Formosa",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     1,
+     "Aniversário de Formosa (Portaria SJGO-Diref 3/2022)"
+    ],
+    [
+     11,
+     30,
+     "Dia do Evangélico (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "go-itumbiara",
    "nome": "Itumbiara",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     5,
+     22,
+     "Santa Rita de Cássia, padroeira (Portaria SJGO-Diref 3/2022)"
+    ],
+    [
+     10,
+     12,
+     "Aniversário de Itumbiara (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "go-jatai",
    "nome": "Jataí",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     5,
+     31,
+     "Aniversário de Jataí (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "go-luziania",
    "nome": "Luziânia",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [],
-   "pendente": true
+   "fer": [
+    [
+     12,
+     13,
+     "Aniversário de Luziânia (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
+   "conf": [
+    [
+     6,
+     3,
+     "Folia de Rua (data de 2022)"
+    ]
+   ],
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "go-rioverde",
    "nome": "Rio Verde",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     1,
+     20,
+     "São Sebastião, padroeiro (Portaria SJGO-Diref 3/2022)"
+    ],
+    [
+     8,
+     5,
+     "Aniversário de Rio Verde (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "go-uruacu",
    "nome": "Uruaçu",
    "uf": "GO",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     7,
+     4,
+     "Aniversário de Uruaçu (Portaria SJGO-Diref 3/2022)"
+    ],
+    [
+     7,
+     26,
+     "N. Sra. de Santana, padroeira (Portaria SJGO-Diref 3/2022)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
   },
   {
    "id": "mt-cuiaba",
    "nome": "Cuiabá",
    "uf": "MT",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     4,
+     8,
+     "Fundação de Cuiabá (Portaria SJMT-Diref 9/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
   },
   {
    "id": "mt-barradogarcas",
    "nome": "Barra do Garças",
    "uf": "MT",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     13,
+     "Santo Antônio, padroeiro (Portaria SJMT-Diref 9/2023)"
+    ],
+    [
+     9,
+     15,
+     "Emancipação de Barra do Garças (Portaria SJMT-Diref 9/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
   },
   {
    "id": "mt-caceres",
    "nome": "Cáceres",
    "uf": "MT",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     25,
+     "São Luiz de Cáceres, padroeiro (Portaria SJMT-Diref 9/2023)"
+    ],
+    [
+     10,
+     6,
+     "Aniversário de Cáceres (Portaria SJMT-Diref 9/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
   },
   {
    "id": "mt-diamantino",
    "nome": "Diamantino",
    "uf": "MT",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     18,
+     "Aniversário de Diamantino (Portaria SJMT-Diref 9/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
   },
   {
    "id": "mt-juina",
    "nome": "Juína",
    "uf": "MT",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     5,
+     9,
+     "Aniversário de Juína (Portaria SJMT-Diref 9/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração.",
+   "mov": [
+    [
+     "scj",
+     "Sagrado Coração de Jesus, padroeiro (feriado municipal, Portaria SJMT-Diref 9/2023)"
+    ]
+   ]
   },
   {
    "id": "mt-rondonopolis",
    "nome": "Rondonópolis",
    "uf": "MT",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     12,
+     10,
+     "Fundação de Rondonópolis (Portaria SJMT-Diref 9/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
   },
   {
    "id": "mt-sinop",
    "nome": "Sinop",
    "uf": "MT",
    "trf": "TRF1",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     13,
+     "Santo Antônio, padroeiro (Portaria SJMT-Diref 9/2023)"
+    ],
+    [
+     9,
+     14,
+     "Fundação de Sinop (Portaria SJMT-Diref 9/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
   },
   {
    "id": "df-brasilia",
@@ -229,119 +388,167 @@
    "uf": "DF",
    "trf": "TRF1",
    "fer": [],
-   "conf": [
-    [
-     11,
-     30,
-     "Dia do Evangélico (distrital)"
-    ]
-   ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ms-campogrande",
    "nome": "Campo Grande",
    "uf": "MS",
    "trf": "TRF3",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     8,
+     26,
+     "Aniversário de Campo Grande (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+    ],
     [
      10,
      11,
-     "Criação do Estado de Mato Grosso do Sul (estadual)"
+     "Criação do Estado de Mato Grosso do Sul (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração.",
+   "dias": {
+    "2027-08-26": {
+     "n": "Aniversário de Campo Grande (Portaria CATRF3R 59/2026)"
+    }
+   }
   },
   {
    "id": "ms-corumba",
    "nome": "Corumbá",
    "uf": "MS",
    "trf": "TRF3",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. da Candelária, padroeira (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+    ],
+    [
+     9,
+     21,
+     "Aniversário de Corumbá (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+    ],
     [
      10,
      11,
-     "Criação do Estado de Mato Grosso do Sul (estadual)"
+     "Criação do Estado de Mato Grosso do Sul (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
   },
   {
    "id": "ms-coxim",
    "nome": "Coxim",
    "uf": "MS",
    "trf": "TRF3",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+    ],
     [
      10,
      11,
-     "Criação do Estado de Mato Grosso do Sul (estadual)"
+     "Criação do Estado de Mato Grosso do Sul (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
   },
   {
    "id": "ms-dourados",
    "nome": "Dourados",
    "uf": "MS",
    "trf": "TRF3",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      10,
      11,
-     "Criação do Estado de Mato Grosso do Sul (estadual)"
+     "Criação do Estado de Mato Grosso do Sul (feriado estadual)"
+    ],
+    [
+     12,
+     8,
+     "Imaculada Conceição (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+    ],
+    [
+     12,
+     20,
+     "Aniversário de Dourados (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
   },
   {
    "id": "ms-navirai",
    "nome": "Naviraí",
    "uf": "MS",
    "trf": "TRF3",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     5,
+     13,
+     "N. Sra. de Fátima (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+    ],
     [
      10,
      11,
-     "Criação do Estado de Mato Grosso do Sul (estadual)"
+     "Criação do Estado de Mato Grosso do Sul (feriado estadual)"
+    ],
+    [
+     11,
+     11,
+     "Aniversário de Naviraí (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
   },
   {
    "id": "ms-pontapora",
    "nome": "Ponta Porã",
    "uf": "MS",
    "trf": "TRF3",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+    ],
     [
      10,
      11,
-     "Criação do Estado de Mato Grosso do Sul (estadual)"
+     "Criação do Estado de Mato Grosso do Sul (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
   },
   {
    "id": "ms-treslagoas",
    "nome": "Três Lagoas",
    "uf": "MS",
    "trf": "TRF3",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     15,
+     "Aniversário de Três Lagoas (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+    ],
     [
      10,
      11,
-     "Criação do Estado de Mato Grosso do Sul (estadual)"
+     "Criação do Estado de Mato Grosso do Sul (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
   }
  ],
  "avisos": [],

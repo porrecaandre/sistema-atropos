@@ -103,10 +103,15 @@
     [
      7,
      28,
-     "Adesão do Maranhão (estadual)"
+     "Adesão do Maranhão à Independência (estadual)"
+    ],
+    [
+     9,
+     8,
+     "Fundação de São Luís"
     ]
    ],
-   "pendente": true
+   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
   },
   {
    "id": "ma-bacabal",
@@ -118,10 +123,20 @@
     [
      7,
      28,
-     "Adesão do Maranhão (estadual)"
+     "Adesão do Maranhão à Independência (estadual)"
+    ],
+    [
+     4,
+     17,
+     "Fundação de Bacabal"
+    ],
+    [
+     10,
+     1,
+     "Santa Terezinha, padroeira"
     ]
    ],
-   "pendente": true
+   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
   },
   {
    "id": "ma-balsas",
@@ -133,10 +148,20 @@
     [
      7,
      28,
-     "Adesão do Maranhão (estadual)"
+     "Adesão do Maranhão à Independência (estadual)"
+    ],
+    [
+     3,
+     22,
+     "Fundação de Balsas"
+    ],
+    [
+     6,
+     13,
+     "Santo Antônio, padroeiro"
     ]
    ],
-   "pendente": true
+   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
   },
   {
    "id": "ma-caxias",
@@ -148,10 +173,25 @@
     [
      7,
      28,
-     "Adesão do Maranhão (estadual)"
+     "Adesão do Maranhão à Independência (estadual)"
+    ],
+    [
+     3,
+     19,
+     "São José, padroeiro"
+    ],
+    [
+     8,
+     1,
+     "Adesão de Caxias à Independência"
+    ],
+    [
+     10,
+     4,
+     "São Francisco"
     ]
    ],
-   "pendente": true
+   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
   },
   {
    "id": "ma-imperatriz",
@@ -163,10 +203,20 @@
     [
      7,
      28,
-     "Adesão do Maranhão (estadual)"
+     "Adesão do Maranhão à Independência (estadual)"
+    ],
+    [
+     7,
+     16,
+     "Fundação de Imperatriz"
+    ],
+    [
+     10,
+     15,
+     "Santa Teresa d'Ávila, padroeira"
     ]
    ],
-   "pendente": true
+   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
   },
   {
    "id": "pi-teresina",
@@ -263,240 +313,468 @@
    "nome": "Salvador",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria SJBA-Diref 25/2025)"
+    ]
+   ]
   },
   {
    "id": "ba-alagoinhas",
    "nome": "Alagoinhas",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     13,
+     "Santo Antônio, padroeiro (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Emancipação de Alagoinhas (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     7,
+     2,
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-barreiras",
    "nome": "Barreiras",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     5,
+     26,
+     "Aniversário de Barreiras (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     2,
+     "Dia do Evangélico (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-bomjesusdalapa",
    "nome": "Bom Jesus da Lapa",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     6,
+     "Senhor Bom Jesus da Lapa (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     31,
+     "Aniversário de Bom Jesus da Lapa (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     9,
+     15,
+     "N. Sra. da Soledade (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-campoformoso",
    "nome": "Campo Formoso",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     13,
+     "Santo Antônio (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     7,
+     28,
+     "Aniversário de Campo Formoso (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-eunapolis",
    "nome": "Eunápolis",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     5,
+     12,
+     "Emancipação de Eunápolis (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     5,
+     24,
+     "N. Sra. Auxiliadora, padroeira (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": [
+    [
+     6,
+     24,
+     "São João (ponto facultativo em 2025)"
+    ]
+   ],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria SJBA-Diref 25/2025)"
+    ]
+   ]
   },
   {
    "id": "ba-feiradesantana",
    "nome": "Feira de Santana",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     7,
+     26,
+     "Senhora Santana, padroeira (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     9,
+     18,
+     "Aniversário de Feira de Santana (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-guanambi",
    "nome": "Guanambi",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     13,
+     "Santo Antônio, padroeiro (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     14,
+     "Emancipação de Guanambi (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-ilheus",
    "nome": "Ilhéus",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     4,
+     23,
+     "São Jorge, padroeiro (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     6,
+     28,
+     "Dia da Cidade (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     15,
+     "N. Sra. da Vitória (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-irece",
    "nome": "Irecê",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     2,
+     "Emancipação de Irecê (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     4,
+     "São Domingos, padroeiro (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-itabuna",
    "nome": "Itabuna",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     3,
+     19,
+     "São José, padroeiro (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     7,
+     28,
+     "Emancipação de Itabuna (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-jequie",
    "nome": "Jequié",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     13,
+     "Santo Antônio, padroeiro (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     20,
+     "Dia do Evangélico (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     10,
+     25,
+     "Aniversário de Jequié (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-juazeiro",
    "nome": "Juazeiro",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     7,
+     15,
+     "Emancipação de Juazeiro (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     9,
+     8,
+     "N. Sra. das Grotas, padroeira (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-pauloafonso",
    "nome": "Paulo Afonso",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     7,
+     28,
+     "Emancipação de Paulo Afonso (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     10,
+     4,
+     "São Francisco de Assis, padroeiro (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ba-teixeiradefreitas",
    "nome": "Teixeira de Freitas",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     5,
+     9,
+     "Emancipação de Teixeira de Freitas (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     6,
+     29,
+     "São Pedro, padroeiro (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria SJBA-Diref 25/2025)"
+    ]
+   ]
   },
   {
    "id": "ba-vitoriadaconquista",
    "nome": "Vitória da Conquista",
    "uf": "BA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria SJBA-Diref 25/2025)"
+    ],
     [
      7,
      2,
-     "Independência da Bahia (estadual)"
+     "Independência da Bahia (feriado estadual, Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     8,
+     15,
+     "N. Sra. das Vitórias, padroeira (Portaria SJBA-Diref 25/2025)"
+    ],
+    [
+     11,
+     9,
+     "Dia da Cidade (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "ce-fortaleza",
@@ -507,11 +785,21 @@
    "conf": [
     [
      3,
+     19,
+     "São José (municipal)"
+    ],
+    [
+     3,
      25,
      "Data Magna do Ceará (estadual)"
+    ],
+    [
+     8,
+     15,
+     "N. Sra. da Assunção (municipal)"
     ]
    ],
-   "pendente": true
+   "pendente": "Feriados de Fortaleza localizados apenas no calendário do TRE-CE (Portaria Conjunta 7/2025); a portaria da Seção Judiciária do Ceará não pôde ser consultada. Ficam a confirmar e não entram no cálculo."
   },
   {
    "id": "ce-crateus",
@@ -728,90 +1016,180 @@
    "nome": "João Pessoa",
    "uf": "PB",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
     [
      8,
      5,
-     "Fundação do Estado da Paraíba (estadual)"
+     "Data Magna da Paraíba e N. Sra. das Neves (feriado estadual, Lei Estadual 10.601/2015)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pb-campinagrande",
    "nome": "Campina Grande",
    "uf": "PB",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
     [
      8,
      5,
-     "Fundação do Estado da Paraíba (estadual)"
+     "Data Magna da Paraíba e N. Sra. das Neves (feriado estadual, Lei Estadual 10.601/2015)"
+    ],
+    [
+     10,
+     11,
+     "Fundação de Campina Grande (Portaria da Direção do Foro SJPB 1/2026)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria da Direção do Foro SJPB 1/2026)"
+    ]
+   ]
   },
   {
    "id": "pb-guarabira",
    "nome": "Guarabira",
    "uf": "PB",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. da Luz, padroeira (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
+    [
+     6,
+     24,
+     "São João (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
     [
      8,
      5,
-     "Fundação do Estado da Paraíba (estadual)"
+     "Data Magna da Paraíba e N. Sra. das Neves (feriado estadual, Lei Estadual 10.601/2015)"
+    ],
+    [
+     11,
+     26,
+     "Emancipação de Guarabira (Portaria da Direção do Foro SJPB 1/2026)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria da Direção do Foro SJPB 1/2026)"
+    ]
+   ]
   },
   {
    "id": "pb-monteiro",
    "nome": "Monteiro",
    "uf": "PB",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
+    [
+     6,
+     28,
+     "Emancipação de Monteiro (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
     [
      8,
      5,
-     "Fundação do Estado da Paraíba (estadual)"
+     "Data Magna da Paraíba e N. Sra. das Neves (feriado estadual, Lei Estadual 10.601/2015)"
+    ],
+    [
+     9,
+     15,
+     "N. Sra. das Dores, padroeira (Portaria da Direção do Foro SJPB 1/2026)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pb-patos",
    "nome": "Patos",
    "uf": "PB",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
     [
      8,
      5,
-     "Fundação do Estado da Paraíba (estadual)"
+     "Data Magna da Paraíba e N. Sra. das Neves (feriado estadual, Lei Estadual 10.601/2015)"
+    ],
+    [
+     9,
+     24,
+     "N. Sra. da Guia, padroeira (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
+    [
+     10,
+     24,
+     "Emancipação de Patos (Portaria da Direção do Foro SJPB 1/2026)"
     ]
    ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "pb-sousa",
    "nome": "Sousa",
    "uf": "PB",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     7,
+     10,
+     "Emancipação de Sousa (Portaria da Direção do Foro SJPB 1/2026)"
+    ],
     [
      8,
      5,
-     "Fundação do Estado da Paraíba (estadual)"
+     "Data Magna da Paraíba e N. Sra. das Neves (feriado estadual, Lei Estadual 10.601/2015)"
+    ],
+    [
+     9,
+     8,
+     "N. Sra. dos Remédios, padroeira (Portaria da Direção do Foro SJPB 1/2026)"
     ]
    ],
-   "pendente": true
+   "conf": [
+    [
+     6,
+     24,
+     "São João (decreto municipal de 2026)"
+    ]
+   ],
+   "dias": {
+    "2026-06-04": {
+     "n": "Corpus Christi (Decreto municipal 957/2026) (Portaria da Direção do Foro SJPB 1/2026)"
+    },
+    "2026-06-24": {
+     "n": "São João (Decreto municipal 957/2026) (Portaria da Direção do Foro SJPB 1/2026)"
+    }
+   }
   },
   {
    "id": "pe-recife",

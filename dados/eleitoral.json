@@ -63,11 +63,61 @@
   },
   "TRE-BA": {
    "nome": "TRE-BA",
-   "dias": {}
+   "dias": {
+    "2026-02-12": {
+     "n": "Véspera de Carnaval, ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-02-13": {
+     "n": "Véspera de Carnaval, ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-06-22": {
+     "n": "Ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-06-23": {
+     "n": "Véspera de São João, ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-07-03": {
+     "n": "Ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido (Portaria TRE-BA 396/2025)"
+    }
+   }
   },
   "TRE-CE": {
    "nome": "TRE-CE",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    },
+    "2026-03-20": {
+     "n": "Ponto facultativo (Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    },
+    "2026-04-13": {
+     "n": "300 anos de Fortaleza (feriado municipal) (Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido (Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    }
+   }
   },
   "TRE-DF": {
    "nome": "TRE-DF",
@@ -91,7 +141,29 @@
   },
   "TRE-MS": {
    "nome": "TRE-MS",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas (Portarias TRE-MS 240 e 241/2025)"
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portarias TRE-MS 240 e 241/2025)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (Portarias TRE-MS 240 e 241/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portarias TRE-MS 240 e 241/2025)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portarias TRE-MS 240 e 241/2025)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido (Portarias TRE-MS 240 e 241/2025)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portarias TRE-MS 240 e 241/2025)"
+    }
+   }
   },
   "TRE-MT": {
    "nome": "TRE-MT",
@@ -115,7 +187,24 @@
   },
   "TRE-PR": {
    "nome": "TRE-PR",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-PR 381/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria TRE-PR 381/2025)"
+    },
+    "2026-08-10": {
+     "n": "Dia dos Cursos Jurídicos, transferido de 11/8 (Portaria TRE-PR 381/2025)"
+    },
+    "2026-08-11": {
+     "n": "Expediente normal: feriado transferido para 10/8 (Portaria TRE-PR 381/2025)",
+     "util": true
+    },
+    "2026-12-07": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria TRE-PR 381/2025)"
+    }
+   }
   },
   "TRE-RJ": {
    "nome": "TRE-RJ",
@@ -143,7 +232,32 @@
   },
   "TRE-SE": {
    "nome": "TRE-SE",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria Normativa Conjunta TRE-SE 27/2025)"
+    },
+    "2026-03-16": {
+     "n": "Ponto facultativo (Portaria Normativa Conjunta TRE-SE 27/2025)"
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria Normativa Conjunta TRE-SE 27/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria Normativa Conjunta TRE-SE 27/2025)"
+    },
+    "2026-06-29": {
+     "n": "São Pedro, ponto facultativo (Portaria Normativa Conjunta TRE-SE 27/2025)"
+    },
+    "2026-08-10": {
+     "n": "Ponto facultativo (Portaria Normativa Conjunta TRE-SE 27/2025)"
+    },
+    "2026-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria Normativa Conjunta TRE-SE 27/2025)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portaria Normativa Conjunta TRE-SE 27/2025)"
+    }
+   }
   },
   "TRE-SP": {
    "nome": "TRE-SP",
@@ -271,18 +385,55 @@
    "nome": "TRE-BA · Salvador",
    "uf": "BA",
    "trf": "TRE-BA",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     24,
+     "São João (feriado municipal de Salvador, Lei 1.997/1967, Portaria TRE-BA 396/2025)"
+    ],
+    [
+     7,
+     2,
+     "Independência da Bahia (feriado estadual, Portaria TRE-BA 396/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal de Salvador, Lei 1.997/1967, Portaria TRE-BA 396/2025)"
+    ]
+   ]
   },
   {
    "id": "tre-ce",
    "nome": "TRE-CE · Fortaleza",
    "uf": "CE",
    "trf": "TRE-CE",
-   "fer": [],
+   "fer": [
+    [
+     3,
+     19,
+     "São José (feriado municipal de Fortaleza, Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    ],
+    [
+     3,
+     25,
+     "Data Magna do Ceará (feriado estadual, Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    ],
+    [
+     8,
+     15,
+     "N. Sra. da Assunção, padroeira de Fortaleza (feriado municipal, Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal de Fortaleza, Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    ]
+   ]
   },
   {
    "id": "tre-df",
@@ -334,9 +485,19 @@
    "nome": "TRE-MS · Campo Grande",
    "uf": "MS",
    "trf": "TRE-MS",
-   "fer": [],
-   "conf": [],
-   "pendente": true
+   "fer": [
+    [
+     8,
+     26,
+     "Aniversário de Campo Grande (Portarias TRE-MS 240 e 241/2025)"
+    ],
+    [
+     10,
+     11,
+     "Criação do Estado de Mato Grosso do Sul (feriado estadual, Portarias TRE-MS 240 e 241/2025)"
+    ]
+   ],
+   "conf": []
   },
   {
    "id": "tre-mt",
@@ -388,9 +549,20 @@
    "nome": "TRE-PR · Curitiba",
    "uf": "PR",
    "trf": "TRE-PR",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     8,
+     "N. Sra. da Luz dos Pinhais, padroeira de Curitiba (feriado municipal, Portaria TRE-PR 381/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (Portaria TRE-PR 381/2025)"
+    ]
+   ]
   },
   {
    "id": "tre-rj",
@@ -493,9 +665,30 @@
    "nome": "TRE-SE · Aracaju",
    "uf": "SE",
    "trf": "TRE-SE",
-   "fer": [],
+   "fer": [
+    [
+     3,
+     17,
+     "Mudança da Capital (feriado municipal de Aracaju, Portaria Normativa Conjunta TRE-SE 27/2025)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal de Aracaju, Portaria Normativa Conjunta TRE-SE 27/2025)"
+    ],
+    [
+     7,
+     8,
+     "Emancipação Política de Sergipe (feriado estadual, Portaria Normativa Conjunta TRE-SE 27/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal de Aracaju, Portaria Normativa Conjunta TRE-SE 27/2025)"
+    ]
+   ]
   },
   {
    "id": "tre-sp",

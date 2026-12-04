@@ -37,6 +37,8 @@ for f in sorted(D.glob("*.json")):
             except Exception: erros.append(f"{f.name}: {l['id']} dia inválido {m}/{dd}")
         for k in l.get("dias", {}):
             if not data_ok(k): erros.append(f"{f.name}: {l['id']} data inválida {k}")
+        for k, n in l.get("mov", []):
+            if k not in ("cc", "asc", "scj", "penha"): erros.append(f"{f.name}: {l['id']} feriado móvel inválido {k}")
     regs[rid] = d
 NAC = json.loads((D / "nacional.json").read_text(encoding="utf-8"))
 for k in NAC.get("dias", {}):

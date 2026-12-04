@@ -86,34 +86,40 @@
     },
     "2026-10-30": {
      "n": "Dia do Servidor, transferido (calendário TRF3 2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria CATRF3R 59/2026)",
+     "red": true
+    },
+    "2027-05-28": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-09-06": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-10-11": {
+     "n": "Sem expediente (Portaria CATRF3R 59/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, transferido (Portaria CATRF3R 59/2026)"
+    }
+   },
+   "provaveis": []
+  },
+  "TRF4": {
+   "nome": "TRF da 4ª Região",
+   "dias": {
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido (calendário de feriados da Justiça Federal da 4ª Região 2026)"
     }
    },
    "provaveis": [
     [
-     "2027-05-27",
-     "Corpus Christi"
-    ],
-    [
-     "2027-10-29",
-     "Dia do Servidor (se transferido)"
+     "2027-10-28",
+     "Dia do Servidor (data provável)"
     ]
    ],
    "pendente_ano": 2027
-  },
-  "TRF4": {
-   "nome": "TRF da 4ª Região",
-   "dias": {},
-   "provaveis": [
-    [
-     "2027-05-27",
-     "Corpus Christi"
-    ],
-    [
-     "2027-10-28",
-     "Dia do Servidor"
-    ]
-   ],
-   "pendente_ano": 2026
   },
   "TRF5": {
    "nome": "TRF da 5ª Região",
@@ -208,14 +214,7 @@
    "uf": "DF",
    "trf": "TRF1",
    "fer": [],
-   "conf": [
-    [
-     11,
-     30,
-     "Dia do Evangélico (distrital)"
-    ]
-   ],
-   "pendente": true
+   "conf": []
   },
   {
    "id": "trf2",
@@ -261,29 +260,37 @@
    "dias": {
     "2026-01-25": {
      "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2027-01-25": {
+     "n": "Aniversário da cidade de São Paulo (Portaria CATRF3R 59/2026)"
     }
    },
-   "provaveis": [
-    [
-     "2027-01-25",
-     "Feriado municipal (provável)"
-    ]
-   ]
+   "provaveis": []
   },
   {
    "id": "trf4",
    "nome": "TRF4 · Porto Alegre/RS",
    "uf": "RS",
    "trf": "TRF4",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. dos Navegantes (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ],
     [
      9,
      20,
-     "Revolução Farroupilha (estadual)"
+     "Revolução Farroupilha, Data Magna do Estado (feriado estadual)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    ]
+   ]
   },
   {
    "id": "trf5",
@@ -334,12 +341,7 @@
    ]
   }
  ],
- "avisos": [
-  {
-   "trf": "TRF4",
-   "texto": "<b>TRF4.</b> Pontos facultativos e feriados locais de 2026 ainda em conferência nas fontes oficiais. Confira as portarias do tribunal e da Seção Judiciária."
-  }
- ],
+ "avisos": [],
  "atualizado_em": "2026-12-04",
  "verificado_em": "2026-12-04",
  "nacional": {
