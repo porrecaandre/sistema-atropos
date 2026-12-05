@@ -129,7 +129,17 @@
   },
   "TRE-GO": {
    "nome": "TRE-GO",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria PRES TRE-GO 358/2025)"
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria PRES TRE-GO 358/2025)"
+    },
+    "2026-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria PRES TRE-GO 358/2025)"
+    }
+   }
   },
   "TRE-MA": {
    "nome": "TRE-MA",
@@ -488,8 +498,14 @@
    "uf": "GO",
    "trf": "TRE-GO",
    "fer": [],
-   "conf": [],
-   "pendente": true
+   "conf": [
+    [
+     10,
+     24,
+     "Aniversário de Goiânia (municipal)"
+    ]
+   ],
+   "pendente": "Feriados nacionais e pontos facultativos de 2026 aplicados (Portaria PRES TRE-GO 358/2025). A portaria não lista os feriados municipais de Goiânia (art. 2º remete à lei municipal): confira."
   },
   {
    "id": "tre-ma",
