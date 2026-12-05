@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-04",
- "verificado_em": "2026-12-04",
+ "atualizado_em": "2026-12-05",
+ "verificado_em": "2026-12-05",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -137,7 +137,18 @@
   },
   "TRE-MG": {
    "nome": "TRE-MG",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, sem expediente (Portaria PRE TRE-MG 296/2025)"
+    },
+    "2026-10-28": {
+     "n": "Expediente normal: Dia do Servidor transferido para 30/10 (Portaria PRE TRE-MG 296/2025)",
+     "util": true
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria PRE TRE-MG 296/2025)"
+    }
+   }
   },
   "TRE-MS": {
    "nome": "TRE-MS",
@@ -179,7 +190,25 @@
   },
   "TRE-PE": {
    "nome": "TRE-PE",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas (Regimento Interno do TRE-PE, art. 195, II; Portaria TRE-PE 46/2026)"
+    },
+    "2026-10-28": {
+     "n": "Expediente normal: Dia do Servidor transferido para 30/10 (notícia TRE-PE, outubro/2026)",
+     "util": true
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (notícia TRE-PE, outubro/2026)"
+    },
+    "2026-12-07": {
+     "n": "Dia da Justiça e N. Sra. da Conceição, transferidos de 8/12 (Portaria TRE-PE 1.230/2026)"
+    },
+    "2026-12-08": {
+     "n": "Expediente normal: feriados transferidos para 7/12 (Portaria TRE-PE 1.230/2026)",
+     "util": true
+    }
+   }
   },
   "TRE-PI": {
    "nome": "TRE-PI",
@@ -476,9 +505,20 @@
    "nome": "TRE-MG · Belo Horizonte",
    "uf": "MG",
    "trf": "TRE-MG",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     15,
+     "Assunção de Nossa Senhora (só na capital, Portaria PRE TRE-MG 296/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (só na capital, Portaria PRE TRE-MG 296/2025)"
+    ]
+   ]
   },
   {
    "id": "tre-ms",
@@ -531,9 +571,30 @@
    "nome": "TRE-PE · Recife",
    "uf": "PE",
    "trf": "TRE-PE",
-   "fer": [],
+   "fer": [
+    [
+     3,
+     6,
+     "Data Magna de Pernambuco (Lei Estadual 16.241/2017, Portaria TRE-PE 46/2026)"
+    ],
+    [
+     6,
+     24,
+     "São João (Lei Municipal 9.777/1967, Portaria TRE-PE 46/2026)"
+    ],
+    [
+     7,
+     16,
+     "N. Sra. do Carmo, padroeira do Recife (Lei Municipal 9.777/1967, Portaria TRE-PE 46/2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (Regimento Interno do TRE-PE, art. 195, VII; Portaria TRE-PE 46/2026)"
+    ]
+   ]
   },
   {
    "id": "tre-pi",
