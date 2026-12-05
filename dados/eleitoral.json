@@ -125,7 +125,17 @@
   },
   "TRE-ES": {
    "nome": "TRE-ES",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Ato TRE-ES 237/2025)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Ato TRE-ES 237/2025)"
+    },
+    "2026-06-05": {
+     "n": "Suspensão do expediente, emenda de Corpus Christi (Ato TRE-ES 237/2025, art. 5º)"
+    }
+   }
   },
   "TRE-GO": {
    "nome": "TRE-GO",
@@ -488,9 +498,20 @@
    "nome": "TRE-ES · Vitória",
    "uf": "ES",
    "trf": "TRE-ES",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     8,
+     "N. Sra. da Vitória, feriado municipal da capital (Lei Municipal 1.732/1967; Ato TRE-ES 237/2025, art. 2º)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "penha",
+     "N. Sra. da Penha, feriado estadual (Lei Estadual 11.010/2019; Ato TRE-ES 237/2025)"
+    ]
+   ]
   },
   {
    "id": "tre-go",
