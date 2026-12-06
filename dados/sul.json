@@ -1532,6 +1532,15 @@
    "ufs": [
     "RS"
    ]
+  },
+  {
+   "texto": "<b>Sudoeste do Paraná (eventos climáticos).</b> Prazos processuais suspensos em 24 e 25/11/2026 nos processos em que atuam advogados com domicílio profissional em Clevelândia, Coronel Domingos Soares, Honório Serpa, Mangueirinha e Palmas (Portaria TRF4 1030/2026); em 24, 25 e 26/11/2026 para Ampére, Barracão, Bom Jesus do Sul, Enéas Marques, Francisco Beltrão, Manfrinópolis, Marmeleiro, Nova Esperança do Sudoeste, Pérola d'Oeste, Realeza, Renascença, Salgado Filho, Santa Izabel do Oeste e Santo Antônio do Sudoeste (Portaria TRF4 1031/2026); e em 24 e 25/11/2026 para Boa Esperança do Iguaçu, Bom Sucesso do Sul, Capanema, Chopinzinho, Coronel Vivida, Cruzeiro do Iguaçu, Dois Vizinhos, Itapejara d'Oeste, Mariópolis, Nova Prata do Iguaçu, Pato Branco, Salto do Lontra, São João, São Jorge d'Oeste, Sulina, Verê e Vitorino (Portaria TRF4 1032/2026). Vale na Justiça Federal de 1º e 2º graus da 4ª Região. A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
+   "desde": "2026-11-24",
+   "ate": "2026-11-26",
+   "trf": "TRF4",
+   "ufs": [
+    "PR"
+   ]
   }
  ],
  "nacional": {
