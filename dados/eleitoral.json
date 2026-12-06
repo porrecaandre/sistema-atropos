@@ -198,7 +198,23 @@
   },
   "TRE-MT": {
    "nome": "TRE-MT",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas (Portaria TRE-MT 29/2026; Portaria TRE-MT 511/2025)"
+    },
+    "2026-04-20": {
+     "n": "Expediente suspenso (Portaria TRE-MT 158/2026)"
+    },
+    "2026-06-05": {
+     "n": "Expediente suspenso (Portaria TRE-MT 216/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria TRE-MT 358/2026)"
+    },
+    "2026-12-07": {
+     "n": "Expediente suspenso (Portaria TRE-MT 471/2026)"
+    }
+   }
   },
   "TRE-PA": {
    "nome": "TRE-PA",
@@ -356,44 +372,43 @@
    "trf": "TRE-AC",
    "fer": [
     [
-     6,
-     15,
-     "Aniversário do Acre (feriado estadual)"
-    ],
-    [
-     12,
-     28,
-     "Fundação de Rio Branco (feriado municipal)"
-    ]
-   ],
-   "conf": [
-    [
      1,
      20,
-     "Dia do Católico (estadual)"
+     "Dia do Católico (feriado estadual; Portaria Presidência TRE-AC 1/2026)"
     ],
     [
      1,
      23,
-     "Dia do Evangélico (estadual)"
+     "Dia do Evangélico (feriado estadual; Portaria Presidência TRE-AC 1/2026)"
     ],
     [
      3,
      8,
-     "Dia Internacional da Mulher (estadual)"
+     "Dia Internacional da Mulher (feriado estadual; Portaria Presidência TRE-AC 1/2026)"
+    ],
+    [
+     6,
+     15,
+     "Aniversário do Acre (feriado estadual; Portaria Presidência TRE-AC 1/2026)"
     ],
     [
      9,
      5,
-     "Dia da Amazônia (estadual)"
+     "Dia da Amazônia (feriado estadual; Portaria Presidência TRE-AC 1/2026)"
     ],
     [
      11,
      17,
-     "Tratado de Petrópolis (estadual)"
+     "Tratado de Petrópolis (feriado estadual; Portaria Presidência TRE-AC 1/2026)"
+    ],
+    [
+     12,
+     28,
+     "Aniversário de Rio Branco (feriado municipal; Portaria Presidência TRE-AC 1/2026)"
     ]
    ],
-   "pendente": "Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."
+   "conf": [],
+   "pendente": "Feriados confirmados pela Portaria Presidência TRE-AC 1/2026. Não aplicados, por cautela: pontos facultativos estaduais (Corpus Christi, 6/8, 24/12) e as transferências de 2026 indicadas na tabela (Dia do Católico para 22/1, Dia do Servidor para 30/10, Tratado de Petrópolis para 19/11); conferir na portaria de 2027."
   },
   {
    "id": "tre-al",
@@ -584,9 +599,20 @@
    "nome": "TRE-MT · Cuiabá",
    "uf": "MT",
    "trf": "TRE-MT",
-   "fer": [],
+   "fer": [
+    [
+     12,
+     8,
+     "Imaculada Conceição, feriado municipal em Cuiabá (Lei municipal 5.576/2012; Portaria TRE-MT 511/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi, feriado municipal em Cuiabá (Lei municipal 1.077/1968; Portaria TRE-MT 511/2025)"
+    ]
+   ]
   },
   {
    "id": "tre-pa",
