@@ -1,8 +1,8 @@
 {
  "regiao": "centro-oeste",
  "nome": "Centro-Oeste",
- "atualizado_em": "2026-12-04",
- "verificado_em": "2026-12-05",
+ "atualizado_em": "2026-12-06",
+ "verificado_em": "2026-12-06",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -438,7 +438,12 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração.",
+   "dias": {
+    "2026-11-26": {
+     "n": "Sem expediente: instalação da 2ª Vara Federal; prazos prorrogados (Portaria CJF3R 892/2026)"
+    }
+   }
   },
   {
    "id": "ms-coxim",
@@ -508,7 +513,12 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração.",
+   "dias": {
+    "2026-12-04": {
+     "n": "Sem expediente: instalação da 2ª Vara Federal; prazos prorrogados (Portaria CJF3R 891/2026)"
+    }
+   }
   },
   {
    "id": "ms-pontapora",

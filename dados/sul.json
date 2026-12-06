@@ -1,12 +1,16 @@
 {
  "regiao": "sul",
  "nome": "Sul",
- "atualizado_em": "2026-12-04",
- "verificado_em": "2026-12-05",
+ "atualizado_em": "2026-12-06",
+ "verificado_em": "2026-12-06",
  "tribunais": {
   "TRF4": {
    "nome": "TRF da 4ª Região",
    "dias": {
+    "2026-10-21": {
+     "n": "Prazos suspensos no eproc: interrupção do acesso externo aos sistemas (Portaria TRF4 917/2026)",
+     "susp": true
+    },
     "2026-10-30": {
      "n": "Dia do Servidor Público, transferido (calendário de feriados da Justiça Federal da 4ª Região 2026)"
     }
@@ -487,7 +491,13 @@
      "cc",
      "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
-   ]
+   ],
+   "dias": {
+    "2026-11-04": {
+     "n": "Prazos suspensos (decisão e portaria da JFSC, aviso TRF4 de 04/11/2026)",
+     "susp": true
+    }
+   }
   },
   {
    "id": "sc-blumenau",
@@ -566,7 +576,13 @@
      "Feriado municipal, Lei Municipal 5.495/2009 (calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
    ],
-   "conf": []
+   "conf": [],
+   "dias": {
+    "2026-11-04": {
+     "n": "Prazos suspensos (decisão e portaria da JFSC, aviso TRF4 de 04/11/2026)",
+     "susp": true
+    }
+   }
   },
   {
    "id": "sc-concordia",
@@ -1502,7 +1518,22 @@
    ]
   }
  ],
- "avisos": [],
+ "avisos": [
+  {
+   "texto": "<b>Caixa Econômica Federal.</b> Prazos processuais suspensos de 30/11 a 11/12/2026, inclusive, nos processos em que a Caixa é parte, ré ou terceira interessada, na Justiça Federal de 1º e 2º graus da 4ª Região (Portaria TRF4 1073/2026; pode ser prorrogada). A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
+   "desde": "2026-11-30",
+   "ate": "2026-12-11",
+   "trf": "TRF4"
+  },
+  {
+   "texto": "<b>Tupanciretã/RS.</b> Prazos processuais suspensos até 18/12/2026 nos processos cujas partes ou advogados têm domicílio em Tupanciretã, na Justiça Federal de 1º e 2º graus da 4ª Região (Portarias TRF4 1015, 1023 e 1041/2026). A suspensão não entra no cálculo geral: confira o início da suspensão na portaria e acrescente os dias manualmente.",
+   "ate": "2026-12-18",
+   "trf": "TRF4",
+   "ufs": [
+    "RS"
+   ]
+  }
+ ],
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {
