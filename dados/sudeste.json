@@ -1,8 +1,8 @@
 {
  "regiao": "sudeste",
  "nome": "Sudeste",
- "atualizado_em": "2026-12-04",
- "verificado_em": "2026-12-06",
+ "atualizado_em": "2026-12-07",
+ "verificado_em": "2026-12-07",
  "tribunais": {
   "TRF2": {
    "nome": "TRF da 2ª Região",
@@ -1126,6 +1126,10 @@
    "dias": {
     "2026-09-22": {
      "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2026-12-03": {
+     "n": "Expediente e prazos suspensos (Portaria PRES TRF2 607/2026)",
+     "susp": true
     }
    },
    "provaveis": [
