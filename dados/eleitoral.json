@@ -1,7 +1,7 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-06",
+ "atualizado_em": "2026-12-07",
  "verificado_em": "2026-12-07",
  "periodos": [
   {
@@ -153,7 +153,17 @@
   },
   "TRE-MA": {
    "nome": "TRE-MA",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-MA 10/2026)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (Portaria TRE-MA 10/2026)"
+    },
+    "2026-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria TRE-MA 10/2026)"
+    }
+   }
   },
   "TRE-MG": {
    "nome": "TRE-MG",
@@ -292,7 +302,18 @@
   },
   "TRE-RS": {
    "nome": "TRE-RS",
-   "dias": {}
+   "dias": {
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria TRE-RS P 2526/2025, alterada pela Portaria P 2808/2026)"
+    },
+    "2026-12-07": {
+     "n": "Dia da Justiça, transferido de 8/12 (Portaria TRE-RS P 2526/2025, alterada pela Portaria P 2808/2026)"
+    },
+    "2026-12-08": {
+     "n": "Expediente normal: Dia da Justiça transferido para 7/12 (Portaria TRE-RS P 2526/2025, alterada pela Portaria P 2808/2026)",
+     "util": true
+    }
+   }
   },
   "TRE-SC": {
    "nome": "TRE-SC",
@@ -551,9 +572,25 @@
    "nome": "TRE-MA · São Luís",
    "uf": "MA",
    "trf": "TRE-MA",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     29,
+     "São Pedro, feriado municipal de São Luís (Portaria TRE-MA 10/2026)"
+    ],
+    [
+     7,
+     28,
+     "Adesão do Maranhão à Independência (feriado estadual; Portaria TRE-MA 10/2026)"
+    ],
+    [
+     9,
+     8,
+     "Natividade de Nossa Senhora, feriado municipal de São Luís (Portaria TRE-MA 10/2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados de 2026 aplicados (Portaria TRE-MA 10/2026). Corpus Christi lançado só para 2026; conferir a portaria de 2027."
   },
   {
    "id": "tre-mg",
@@ -774,9 +811,25 @@
    "nome": "TRE-RS · Porto Alegre",
    "uf": "RS",
    "trf": "TRE-RS",
-   "fer": [],
+   "fer": [
+    [
+     2,
+     2,
+     "N. Sra. dos Navegantes, feriado municipal de Porto Alegre (Portaria TRE-RS P 2526/2025, alterada pela Portaria P 2808/2026, art. 2º)"
+    ],
+    [
+     9,
+     20,
+     "Revolução Farroupilha (feriado estadual; Portaria TRE-RS P 2526/2025, alterada pela Portaria P 2808/2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi, feriado municipal de Porto Alegre (Portaria TRE-RS P 2526/2025, alterada pela Portaria P 2808/2026, art. 2º)"
+    ]
+   ]
   },
   {
    "id": "tre-sc",
