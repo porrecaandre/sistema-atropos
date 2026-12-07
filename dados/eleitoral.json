@@ -258,7 +258,17 @@
   },
   "TRE-PI": {
    "nome": "TRE-PI",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria Presidência TRE-PI 479/2025, art. 2º)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (Portaria Presidência TRE-PI 479/2025)"
+    },
+    "2026-10-28": {
+     "n": "Dia do Servidor Público (Portaria Presidência TRE-PI 479/2025)"
+    }
+   }
   },
   "TRE-PR": {
    "nome": "TRE-PR",
@@ -704,9 +714,20 @@
    "nome": "TRE-PI · Teresina",
    "uf": "PI",
    "trf": "TRE-PI",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     16,
+     "Aniversário de Teresina, feriado municipal (Portaria Presidência TRE-PI 479/2025, art. 3º)"
+    ],
+    [
+     10,
+     19,
+     "Dia do Piauí (feriado estadual; Portaria Presidência TRE-PI 479/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados de 2026 aplicados (Portaria Presidência TRE-PI 479/2025). Corpus Christi e Dia do Servidor lançados só para 2026; conferir a portaria de 2027."
   },
   {
    "id": "tre-pr",
