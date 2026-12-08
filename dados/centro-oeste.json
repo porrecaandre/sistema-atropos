@@ -1,7 +1,7 @@
 {
  "regiao": "centro-oeste",
  "nome": "Centro-Oeste",
- "atualizado_em": "2026-12-06",
+ "atualizado_em": "2026-12-08",
  "verificado_em": "2026-12-08",
  "tribunais": {
   "TRF1": {
@@ -265,11 +265,16 @@
     [
      4,
      8,
-     "Fundação de Cuiabá (Portaria SJMT-Diref 9/2023)"
+     "Fundação de Cuiabá (Portaria SJMT-Diref 16/2024)"
+    ],
+    [
+     12,
+     8,
+     "N. Sra. da Conceição (Portaria SJMT-Diref 16/2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 16/2024, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "mt-barradogarcas",
@@ -280,16 +285,16 @@
     [
      6,
      13,
-     "Santo Antônio, padroeiro (Portaria SJMT-Diref 9/2023)"
+     "Santo Antônio, padroeiro (Portaria SJMT-Diref 16/2024)"
     ],
     [
      9,
      15,
-     "Emancipação de Barra do Garças (Portaria SJMT-Diref 9/2023)"
+     "Emancipação de Barra do Garças (Portaria SJMT-Diref 16/2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 16/2024, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "mt-caceres",
@@ -300,16 +305,16 @@
     [
      8,
      25,
-     "São Luiz de Cáceres, padroeiro (Portaria SJMT-Diref 9/2023)"
+     "São Luiz de Cáceres, padroeiro (Portaria SJMT-Diref 16/2024)"
     ],
     [
      10,
      6,
-     "Aniversário de Cáceres (Portaria SJMT-Diref 9/2023)"
+     "Aniversário de Cáceres (Portaria SJMT-Diref 16/2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 16/2024, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "mt-diamantino",
@@ -320,11 +325,16 @@
     [
      9,
      18,
-     "Aniversário de Diamantino (Portaria SJMT-Diref 9/2023)"
+     "Aniversário de Diamantino (Portaria SJMT-Diref 16/2024)"
+    ],
+    [
+     12,
+     8,
+     "N. Sra. da Conceição, padroeira (Portaria SJMT-Diref 16/2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 16/2024, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "mt-juina",
@@ -335,15 +345,15 @@
     [
      5,
      9,
-     "Aniversário de Juína (Portaria SJMT-Diref 9/2023)"
+     "Aniversário de Juína (Portaria SJMT-Diref 16/2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração.",
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 16/2024, calendário de 2024). Confira se houve alteração.",
    "mov": [
     [
      "scj",
-     "Sagrado Coração de Jesus, padroeiro (feriado municipal, Portaria SJMT-Diref 9/2023)"
+     "Sagrado Coração de Jesus, padroeiro (feriado municipal, Portaria SJMT-Diref 16/2024)"
     ]
    ]
   },
@@ -356,11 +366,11 @@
     [
      12,
      10,
-     "Fundação de Rondonópolis (Portaria SJMT-Diref 9/2023)"
+     "Fundação de Rondonópolis (Portaria SJMT-Diref 16/2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 16/2024, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "mt-sinop",
@@ -371,16 +381,16 @@
     [
      6,
      13,
-     "Santo Antônio, padroeiro (Portaria SJMT-Diref 9/2023)"
+     "Santo Antônio, padroeiro (Portaria SJMT-Diref 16/2024)"
     ],
     [
      9,
      14,
-     "Fundação de Sinop (Portaria SJMT-Diref 9/2023)"
+     "Fundação de Sinop (Portaria SJMT-Diref 16/2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 9/2023). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso (Portaria SJMT-Diref 16/2024, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "df-brasilia",

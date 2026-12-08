@@ -971,6 +971,15 @@
     "SP"
    ],
    "trf": "TRE-SP"
+  },
+  {
+   "texto": "<b>TRE-PE.</b> Segundo notícia do TRE-PE (novembro/2026), os feriados de 8/12/2026 foram transferidos para 7/12/2026. O ato formal não foi localizado e o cálculo mantém 8/12 como feriado; no período eleitoral (até a diplomação) os prazos correm sem prorrogação. Confira se houve prorrogação de prazos que começaram ou terminaram em 7 ou 8/12.",
+   "desde": "2026-12-07",
+   "ate": "2026-12-08",
+   "ufs": [
+    "PE"
+   ],
+   "trf": "TRE-PE"
   }
  ],
  "nacional": {
