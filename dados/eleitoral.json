@@ -495,9 +495,30 @@
    "nome": "TRE-AP · Macapá",
    "uf": "AP",
    "trf": "TRE-AP",
-   "fer": [],
+   "fer": [
+    [
+     2,
+     4,
+     "Aniversário de Macapá (feriado municipal; Portaria Presidência TRE-AP 244/2023)"
+    ],
+    [
+     3,
+     19,
+     "São José, padroeiro do Amapá (feriado estadual, Lei Estadual 667/2002; Portaria Presidência TRE-AP 244/2023)"
+    ],
+    [
+     5,
+     15,
+     "Dia de Cabralzinho (feriado estadual, Lei Estadual 2.213/2017; Portaria Presidência TRE-AP 244/2023)"
+    ],
+    [
+     9,
+     13,
+     "Criação do Território Federal do Amapá (feriado estadual; Portaria Presidência TRE-AP 244/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados estaduais e de Macapá aplicados conforme a última lista oficial localizada do TRE-AP (Portaria Presidência 244/2023, calendário de 2024). Pontos facultativos não aplicados. Confira se houve alteração na portaria de 2026/2027."
   },
   {
    "id": "tre-ba",
@@ -797,12 +818,12 @@
     [
      1,
      4,
-     "Criação do Estado de Rondônia (feriado estadual)"
+     "Instalação do Estado de Rondônia (feriado estadual, Lei Estadual 2.291/2010)"
     ],
     [
      1,
      24,
-     "São Francisco de Sales (feriado municipal)"
+     "Instalação do Município de Porto Velho (feriado municipal, Lei Municipal 190/1980)"
     ],
     [
      5,
@@ -812,11 +833,11 @@
     [
      10,
      2,
-     "Santa Teresinha (feriado municipal)"
+     "Criação do Município de Porto Velho (feriado municipal, Lei Municipal 190/1980)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."
+   "pendente": "Feriados conferidos com a última lista oficial localizada do TRE-RO (Portaria 9/2025, calendário de 2025): coincidem com os aplicados. Atenção: o TRE-RO costuma transferir feriados por portaria (em 2025, 2/10 passou para 3/10); confira a portaria de 2026/2027."
   },
   {
    "id": "tre-rr",
@@ -846,7 +867,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados estaduais e municipais da capital aplicados conforme a lei; portaria de expediente do TRE ainda não conferida."
+   "pendente": "Feriados conferidos com a última lista oficial localizada do TRE-RR (Portaria 331/2024, calendário de 2025): coincidem com os aplicados. Corpus Christi e Dia do Servidor são pontos facultativos (não aplicados). Confira a portaria de 2026/2027."
   },
   {
    "id": "tre-rs",

@@ -1,7 +1,7 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-08",
  "verificado_em": "2026-12-08",
  "tribunais": {
   "TRF1": {
@@ -886,6 +886,21 @@
     ]
    ],
    "pendente": true
+  },
+  {
+   "id": "ce-maracanau",
+   "nome": "Maracanaú",
+   "uf": "CE",
+   "trf": "TRF5",
+   "fer": [],
+   "conf": [
+    [
+     3,
+     25,
+     "Data Magna do Ceará (estadual)"
+    ]
+   ],
+   "pendente": "Subseção acrescentada em 08/12/2026 (varas federais em Maracanaú: CJF, 2012; correição presencial prevista na Portaria Corregedoria TRF5 299/2025). Feriados municipais ainda não confirmados."
   },
   {
    "id": "ce-quixada",
