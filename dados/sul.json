@@ -1,8 +1,8 @@
 {
  "regiao": "sul",
  "nome": "Sul",
- "atualizado_em": "2026-12-06",
- "verificado_em": "2026-12-07",
+ "atualizado_em": "2026-12-08",
+ "verificado_em": "2026-12-08",
  "tribunais": {
   "TRF4": {
    "nome": "TRF da 4ª Região",
@@ -1541,6 +1541,15 @@
    "ufs": [
     "PR"
    ]
+  },
+  {
+   "texto": "<b>Justiça Federal de Santa Catarina.</b> Prazos processuais suspensos em 7/12/2026 (Portaria JFSC 1060/2026, aviso do TRF4 de 7/12). O texto da portaria não pôde ser conferido (abrangência não verificada): a data não entra no cálculo; confira a portaria e acrescente o dia manualmente, se aplicável.",
+   "desde": "2026-12-07",
+   "ate": "2026-12-07",
+   "ufs": [
+    "SC"
+   ],
+   "trf": "TRF4"
   }
  ],
  "nacional": {

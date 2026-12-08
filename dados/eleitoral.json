@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-07",
- "verificado_em": "2026-12-07",
+ "atualizado_em": "2026-12-08",
+ "verificado_em": "2026-12-08",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -386,6 +386,27 @@
     },
     "2026-10-28": {
      "n": "Dia do Servidor Público (Portaria TRE-SP 261/2025)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, sem expediente (Portaria TRE-SP 347/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi (Portaria TRE-SP 347/2026)"
+    },
+    "2027-05-28": {
+     "n": "Ponto facultativo (Portaria TRE-SP 347/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Portaria TRE-SP 347/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Portaria TRE-SP 347/2026)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público (Portaria TRE-SP 347/2026)"
+    },
+    "2027-10-29": {
+     "n": "Ponto facultativo (Portaria TRE-SP 347/2026)"
     }
    }
   },
@@ -920,7 +941,17 @@
    "pendente": true
   }
  ],
- "avisos": [],
+ "avisos": [
+  {
+   "texto": "<b>TRE-SP.</b> Sem expediente presencial em 7/12/2026 (antecipação do Dia da Justiça, segundo notícia do TRE-SP); o ato formal de antecipação não foi localizado e a data não entra no cálculo. Confira se houve prorrogação de prazos que começaram ou terminaram em 7/12.",
+   "desde": "2026-12-07",
+   "ate": "2026-12-08",
+   "ufs": [
+    "SP"
+   ],
+   "trf": "TRE-SP"
+  }
+ ],
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {

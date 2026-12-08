@@ -382,14 +382,23 @@
    ]
   },
   {
+   "texto": "<b>Justiça Federal de Santa Catarina.</b> Prazos processuais suspensos em 7/12/2026 (Portaria JFSC 1060/2026, aviso do TRF4 de 7/12). O texto da portaria não pôde ser conferido (abrangência não verificada): a data não entra no cálculo; confira a portaria e acrescente o dia manualmente, se aplicável.",
+   "desde": "2026-12-07",
+   "ate": "2026-12-07",
+   "ufs": [
+    "SC"
+   ],
+   "trf": "TRF4"
+  },
+  {
    "texto": "<b>TRF5 (sede).</b> Expediente exclusivamente remoto em 7/12/2026, véspera do Dia da Justiça (Ato da Presidência TRF5 556/2026). Há expediente: os prazos correm normalmente nesse dia.",
    "desde": "2026-12-07",
    "ate": "2026-12-07",
    "trf": "TRF5"
   }
  ],
- "atualizado_em": "2026-12-07",
- "verificado_em": "2026-12-07",
+ "atualizado_em": "2026-12-08",
+ "verificado_em": "2026-12-08",
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {
