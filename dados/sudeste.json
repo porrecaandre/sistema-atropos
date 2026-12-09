@@ -1,7 +1,7 @@
 {
  "regiao": "sudeste",
  "nome": "Sudeste",
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-09",
  "verificado_em": "2026-12-09",
  "tribunais": {
   "TRF2": {
@@ -2736,6 +2736,15 @@
     "ES"
    ],
    "texto": "<b>Espírito Santo.</b> Pontos facultativos de 2026 da Seção Judiciária ainda não confirmados. Confira as portarias da JFES."
+  },
+  {
+   "texto": "<b>Caixa Econômica Federal (6ª Região).</b> Prazos processuais suspensos de 4 a 11/12/2026 nos processos em que a Caixa é parte ou terceira interessada, no TRF6, na Seção Judiciária de Minas Gerais, nos Juizados Especiais Federais e nas Turmas Recursais (Portaria PRESI TRF6 310/2026, publicada no DOU de 7/12/2026; site do TRF6 inacessível para conferência). A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
+   "desde": "2026-12-04",
+   "ate": "2026-12-11",
+   "ufs": [
+    "MG"
+   ],
+   "trf": "TRF6"
   }
  ],
  "nacional": {

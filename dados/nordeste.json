@@ -1,7 +1,7 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-08",
+ "atualizado_em": "2026-12-09",
  "verificado_em": "2026-12-09",
  "tribunais": {
   "TRF1": {
@@ -234,90 +234,171 @@
    "nome": "Teresina",
    "uf": "PI",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     8,
+     16,
+     "N. Sra. do Amparo, padroeira (Lei Municipal 2.275/1994, Portaria SJPI-Diref 264/2024)"
+    ],
     [
      10,
      19,
-     "Dia do Piauí (estadual)"
+     "Dia do Estado do Piauí (feriado estadual, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     12,
+     8,
+     "N. Sra. da Conceição (feriado municipal, Portaria SJPI-Diref 264/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária do Piauí (Portaria SJPI-Diref 264/2024, para 2025; texto conferido em cópia com código verificador SEI 21969355). A portaria de 2026 não pôde ser aberta: conferir.",
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ]
+   ]
   },
   {
    "id": "pi-corrente",
    "nome": "Corrente",
    "uf": "PI",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      10,
      19,
-     "Dia do Piauí (estadual)"
+     "Dia do Estado do Piauí (feriado estadual, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     12,
+     8,
+     "Aniversário de Corrente (feriado municipal, Portaria SJPI-Diref 264/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária do Piauí (Portaria SJPI-Diref 264/2024, para 2025; texto conferido em cópia com código verificador SEI 21969355). A portaria de 2026 não pôde ser aberta: conferir."
   },
   {
    "id": "pi-floriano",
    "nome": "Floriano",
    "uf": "PI",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     7,
+     2,
+     "N. Sra. das Graças (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     7,
+     8,
+     "Santa Izabel e aniversário de Floriano (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
     [
      10,
      19,
-     "Dia do Piauí (estadual)"
+     "Dia do Estado do Piauí (feriado estadual, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     10,
+     19,
+     "São Pedro de Alcântara (feriado municipal, Portaria SJPI-Diref 264/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária do Piauí (Portaria SJPI-Diref 264/2024, para 2025; texto conferido em cópia com código verificador SEI 21969355). A portaria de 2026 não pôde ser aberta: conferir."
   },
   {
    "id": "pi-parnaiba",
    "nome": "Parnaíba",
    "uf": "PI",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     8,
+     14,
+     "Dia de Parnaíba (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     9,
+     8,
+     "N. Sra. Mãe da Divina Graça, padroeira (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     10,
+     4,
+     "São Francisco (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
     [
      10,
      19,
-     "Dia do Piauí (estadual)"
+     "Dia do Estado do Piauí (feriado estadual, Portaria SJPI-Diref 264/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária do Piauí (Portaria SJPI-Diref 264/2024, para 2025; texto conferido em cópia com código verificador SEI 21969355). A portaria de 2026 não pôde ser aberta: conferir."
   },
   {
    "id": "pi-picos",
    "nome": "Picos",
    "uf": "PI",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     8,
+     15,
+     "N. Sra. dos Remédios, padroeira (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     10,
+     4,
+     "São Francisco (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
     [
      10,
      19,
-     "Dia do Piauí (estadual)"
+     "Dia do Estado do Piauí (feriado estadual, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     12,
+     12,
+     "Dia do Município (feriado municipal, Portaria SJPI-Diref 264/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária do Piauí (Portaria SJPI-Diref 264/2024, para 2025; texto conferido em cópia com código verificador SEI 21969355). A portaria de 2026 não pôde ser aberta: conferir."
   },
   {
    "id": "pi-saoraimundononato",
    "nome": "São Raimundo Nonato",
    "uf": "PI",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     25,
+     "Aniversário de São Raimundo Nonato (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     8,
+     31,
+     "São Raimundo Nonato, padroeiro (feriado municipal, Portaria SJPI-Diref 264/2024)"
+    ],
     [
      10,
      19,
-     "Dia do Piauí (estadual)"
+     "Dia do Estado do Piauí (feriado estadual, Portaria SJPI-Diref 264/2024)"
+    ],
+    [
+     12,
+     13,
+     "Festividades de Santa Luzia (feriado municipal, Portaria SJPI-Diref 264/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária do Piauí (Portaria SJPI-Diref 264/2024, para 2025; texto conferido em cópia com código verificador SEI 21969355). A portaria de 2026 não pôde ser aberta: conferir."
   },
   {
    "id": "ba-salvador",
