@@ -1,7 +1,7 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-08",
+ "atualizado_em": "2026-12-09",
  "verificado_em": "2026-12-09",
  "periodos": [
   {
@@ -867,7 +867,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados conferidos com a última lista oficial localizada do TRE-RR (Portaria 331/2024, calendário de 2025): coincidem com os aplicados. Corpus Christi e Dia do Servidor são pontos facultativos (não aplicados). Confira a portaria de 2026/2027."
+   "pendente": "Feriados conferidos com a última lista oficial localizada do TRE-RR (Portaria 331/2024, calendário de 2025): coincidem com os aplicados. Corpus Christi e Dia do Servidor são pontos facultativos (não aplicados). O TRE-RR já editou a Portaria 450/2026 (feriados e pontos facultativos de 2027), cujo texto ainda não abriu: confira-a."
   },
   {
    "id": "tre-rs",
@@ -980,6 +980,15 @@
     "PE"
    ],
    "trf": "TRE-PE"
+  },
+  {
+   "texto": "<b>TRE-RR.</b> Expediente da Secretaria e dos cartórios eleitorais suspenso em 29/10/2026, por desligamento elétrico do datacenter (Portaria TRE-RR 418/2026, segundo a ementa publicada no site do Tribunal; o texto integral não abriu). A data não entra no cálculo; no período eleitoral os prazos correm sem prorrogação. Confira se houve prorrogação de prazos que começaram ou terminaram nesse dia.",
+   "desde": "2026-10-29",
+   "ate": "2026-10-29",
+   "ufs": [
+    "RR"
+   ],
+   "trf": "TRE-RR"
   }
  ],
  "nacional": {
