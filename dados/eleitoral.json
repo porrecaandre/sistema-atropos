@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-09",
- "verificado_em": "2026-12-09",
+ "atualizado_em": "2026-12-10",
+ "verificado_em": "2026-12-10",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -291,6 +291,21 @@
     },
     "2026-12-07": {
      "n": "Dia do Servidor Público, transferido de 28/10 (Portaria TRE-PR 381/2025)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-PR 363/2026)"
+    },
+    "2027-05-28": {
+     "n": "Ponto facultativo (Portaria TRE-PR 363/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Portaria TRE-PR 363/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Portaria TRE-PR 363/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria TRE-PR 363/2026)"
     }
    }
   },
