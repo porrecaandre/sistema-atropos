@@ -407,9 +407,14 @@
    "trf": "TRF3",
    "fer": [
     [
+     6,
+     13,
+     "Santo Antônio (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
+    ],
+    [
      8,
      26,
-     "Aniversário de Campo Grande (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "Aniversário de Campo Grande (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ],
     [
      10,
@@ -418,7 +423,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração.",
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração.",
    "dias": {
     "2027-08-26": {
      "n": "Aniversário de Campo Grande (Portaria CATRF3R 59/2026)"
@@ -434,12 +439,17 @@
     [
      2,
      2,
-     "N. Sra. da Candelária, padroeira (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "N. Sra. da Candelária, padroeira (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
+    ],
+    [
+     6,
+     13,
+     "Retomada de Corumbá (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ],
     [
      9,
      21,
-     "Aniversário de Corumbá (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "Aniversário de Corumbá (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ],
     [
      10,
@@ -448,7 +458,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração.",
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração.",
    "dias": {
     "2026-11-26": {
      "n": "Sem expediente: instalação da 2ª Vara Federal; prazos prorrogados (Portaria CJF3R 892/2026)"
@@ -464,7 +474,12 @@
     [
      3,
      19,
-     "São José (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "São José (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
+    ],
+    [
+     4,
+     11,
+     "Aniversário de Coxim (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ],
     [
      10,
@@ -473,7 +488,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "ms-dourados",
@@ -489,16 +504,16 @@
     [
      12,
      8,
-     "Imaculada Conceição (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "Imaculada Conceição (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ],
     [
      12,
      20,
-     "Aniversário de Dourados (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "Aniversário de Dourados (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "ms-navirai",
@@ -509,7 +524,7 @@
     [
      5,
      13,
-     "N. Sra. de Fátima (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "N. Sra. de Fátima (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ],
     [
      10,
@@ -519,11 +534,11 @@
     [
      11,
      11,
-     "Aniversário de Naviraí (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "Aniversário de Naviraí (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração.",
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração.",
    "dias": {
     "2026-12-04": {
      "n": "Sem expediente: instalação da 2ª Vara Federal; prazos prorrogados (Portaria CJF3R 891/2026)"
@@ -539,7 +554,12 @@
     [
      3,
      19,
-     "São José (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "São José (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
+    ],
+    [
+     7,
+     18,
+     "Aniversário de Ponta Porã (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ],
     [
      10,
@@ -548,7 +568,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração."
   },
   {
    "id": "ms-treslagoas",
@@ -559,7 +579,7 @@
     [
      6,
      15,
-     "Aniversário de Três Lagoas (lista oficial da SJMS, Portaria SADM-MS 36/2020)"
+     "Aniversário de Três Lagoas (lista oficial da SJMS, Portaria SADM-MS 151/2023, calendário de 2024)"
     ],
     [
      10,
@@ -568,7 +588,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração."
   }
  ],
  "avisos": [
