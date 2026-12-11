@@ -1,8 +1,8 @@
 {
  "regiao": "centro-oeste",
  "nome": "Centro-Oeste",
- "atualizado_em": "2026-12-08",
- "verificado_em": "2026-12-10",
+ "atualizado_em": "2026-12-11",
+ "verificado_em": "2026-12-11",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -571,7 +571,17 @@
    "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 36/2020). Confira se houve alteração."
   }
  ],
- "avisos": [],
+ "avisos": [
+  {
+   "texto": "<b>Caixa Econômica Federal (TRF3, 2º grau).</b> Prazos processuais suspensos de 7 a 11/12/2026 nos processos de 2º grau do TRF3 em que a Caixa é parte ou interessada, por indisponibilidade dos sistemas da Caixa (Portaria CATRF3R 66/2026). Situações ligadas a 4/12/2026 ficam a critério do relator; não alcança atos urgentes. A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
+   "desde": "2026-12-07",
+   "ate": "2026-12-11",
+   "ufs": [
+    "MS"
+   ],
+   "trf": "TRF3"
+  }
+ ],
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {

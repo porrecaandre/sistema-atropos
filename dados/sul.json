@@ -1,8 +1,8 @@
 {
  "regiao": "sul",
  "nome": "Sul",
- "atualizado_em": "2026-12-08",
- "verificado_em": "2026-12-10",
+ "atualizado_em": "2026-12-11",
+ "verificado_em": "2026-12-11",
  "tribunais": {
   "TRF4": {
    "nome": "TRF da 4ª Região",
@@ -1550,6 +1550,15 @@
     "SC"
    ],
    "trf": "TRF4"
+  },
+  {
+   "texto": "<b>Tupanciretã/RS (execuções).</b> Suspensas até 25/2/2027 medidas em execuções e cobranças da União, da Fazenda Nacional e da Caixa contra devedores residentes em Tupanciretã (Portaria Conjunta TRF4/Corregedoria 5/2026, aviso do TRF4 de 26/11/2026). Não altera o cálculo geral de prazos.",
+   "desde": "2026-11-26",
+   "ate": "2027-02-25",
+   "trf": "TRF4",
+   "ufs": [
+    "RS"
+   ]
   }
  ],
  "nacional": {

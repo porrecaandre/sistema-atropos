@@ -359,6 +359,15 @@
  ],
  "avisos": [
   {
+   "texto": "<b>Caixa Econômica Federal (TRF3, 2º grau).</b> Prazos processuais suspensos de 7 a 11/12/2026 nos processos de 2º grau do TRF3 em que a Caixa é parte ou interessada, por indisponibilidade dos sistemas da Caixa (Portaria CATRF3R 66/2026). Situações ligadas a 4/12/2026 ficam a critério do relator; não alcança atos urgentes. A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
+   "desde": "2026-12-07",
+   "ate": "2026-12-11",
+   "ufs": [
+    "SP"
+   ],
+   "trf": "TRF3"
+  },
+  {
    "texto": "<b>Caixa Econômica Federal.</b> Prazos processuais suspensos de 30/11 a 11/12/2026, inclusive, nos processos em que a Caixa é parte, ré ou terceira interessada, na Justiça Federal de 1º e 2º graus da 4ª Região (Portaria TRF4 1073/2026; pode ser prorrogada). A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
    "desde": "2026-11-30",
    "ate": "2026-12-11",
@@ -391,6 +400,15 @@
    "trf": "TRF4"
   },
   {
+   "texto": "<b>Tupanciretã/RS (execuções).</b> Suspensas até 25/2/2027 medidas em execuções e cobranças da União, da Fazenda Nacional e da Caixa contra devedores residentes em Tupanciretã (Portaria Conjunta TRF4/Corregedoria 5/2026, aviso do TRF4 de 26/11/2026). Não altera o cálculo geral de prazos.",
+   "desde": "2026-11-26",
+   "ate": "2027-02-25",
+   "trf": "TRF4",
+   "ufs": [
+    "RS"
+   ]
+  },
+  {
    "texto": "<b>TRF5 (sede).</b> Expediente exclusivamente remoto em 7/12/2026, véspera do Dia da Justiça (Ato da Presidência TRF5 556/2026). Há expediente: os prazos correm normalmente nesse dia.",
    "desde": "2026-12-07",
    "ate": "2026-12-07",
@@ -406,8 +424,8 @@
    "trf": "TRF6"
   }
  ],
- "atualizado_em": "2026-12-09",
- "verificado_em": "2026-12-10",
+ "atualizado_em": "2026-12-11",
+ "verificado_em": "2026-12-11",
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {
