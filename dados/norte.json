@@ -1,8 +1,8 @@
 {
  "regiao": "norte",
  "nome": "Norte",
- "atualizado_em": "2026-12-04",
- "verificado_em": "2026-12-11",
+ "atualizado_em": "2026-12-12",
+ "verificado_em": "2026-12-12",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -666,7 +666,23 @@
    "conf": []
   }
  ],
- "avisos": [],
+ "avisos": [
+  {
+   "texto": "<b>Caixa Econômica Federal (1ª Região).</b> Prazos processuais suspensos até 11/12/2026 nos processos em que a Caixa é parte ou terceira interessada, por indisponibilidade dos sistemas da Caixa, por determinação da Presidência do TRF1 (segundo notícia de 10/12/2026; o ato não pôde ser conferido no portal do TRF1, inacessível). Atos urgentes continuam possíveis; situações anteriores a 4/12/2026 ficam a critério do juiz ou relator. A suspensão não entra no cálculo geral: confira o ato e acrescente os dias manualmente nesses processos.",
+   "desde": "2026-12-04",
+   "ate": "2026-12-11",
+   "ufs": [
+    "AC",
+    "AM",
+    "AP",
+    "PA",
+    "RO",
+    "RR",
+    "TO"
+   ],
+   "trf": "TRF1"
+  }
+ ],
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {

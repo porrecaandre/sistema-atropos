@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-11",
- "verificado_em": "2026-12-11",
+ "atualizado_em": "2026-12-12",
+ "verificado_em": "2026-12-12",
  "regioes": [
   {
    "id": "norte",
@@ -15,7 +15,7 @@
     "TO"
    ],
    "locais": 23,
-   "atualizado_em": "2026-12-04"
+   "atualizado_em": "2026-12-12"
   },
   {
    "id": "nordeste",
@@ -32,7 +32,7 @@
     "SE"
    ],
    "locais": 70,
-   "atualizado_em": "2026-12-09"
+   "atualizado_em": "2026-12-12"
   },
   {
    "id": "centro-oeste",
@@ -44,7 +44,7 @@
     "MT"
    ],
    "locais": 24,
-   "atualizado_em": "2026-12-11"
+   "atualizado_em": "2026-12-12"
   },
   {
    "id": "sudeste",
