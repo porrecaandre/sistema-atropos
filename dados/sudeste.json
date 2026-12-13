@@ -1,8 +1,8 @@
 {
  "regiao": "sudeste",
  "nome": "Sudeste",
- "atualizado_em": "2026-12-11",
- "verificado_em": "2026-12-12",
+ "atualizado_em": "2026-12-13",
+ "verificado_em": "2026-12-13",
  "tribunais": {
   "TRF2": {
    "nome": "TRF da 2ª Região",
@@ -134,6 +134,16 @@
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portarias PRES/TRF2 845/2025 e 32/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria PRES/TRF2 604/2026)",
+     "red": true
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria PRES/TRF2 604/2026)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria PRES/TRF2 604/2026)"
     }
    }
   }
@@ -2762,6 +2772,15 @@
     "SP"
    ],
    "trf": "TRF3"
+  },
+  {
+   "texto": "<b>Caixa Econômica Federal (2ª Região, RJ).</b> Prazos processuais suspensos de 9 a 11/12/2026 nos feitos em que a Caixa figure como parte ou terceira interessada (Portaria PRES/TRF2 611/2026, segundo o calendário de prazos suspensos da JFRJ; PDF do ato inacessível para conferência). A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
+   "desde": "2026-12-09",
+   "ate": "2026-12-11",
+   "ufs": [
+    "RJ"
+   ],
+   "trf": "TRF2"
   }
  ],
  "nacional": {

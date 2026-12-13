@@ -1,6 +1,6 @@
 {
- "atualizado_em": "2026-12-12",
- "verificado_em": "2026-12-12",
+ "atualizado_em": "2026-12-13",
+ "verificado_em": "2026-12-13",
  "regioes": [
   {
    "id": "norte",
@@ -56,7 +56,7 @@
     "SP"
    ],
    "locais": 96,
-   "atualizado_em": "2026-12-11"
+   "atualizado_em": "2026-12-13"
   },
   {
    "id": "sul",
