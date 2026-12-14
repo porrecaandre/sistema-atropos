@@ -1,7 +1,7 @@
 {
  "regiao": "sul",
  "nome": "Sul",
- "atualizado_em": "2026-12-11",
+ "atualizado_em": "2026-12-14",
  "verificado_em": "2026-12-14",
  "tribunais": {
   "TRF4": {
@@ -1465,7 +1465,13 @@
      "cc",
      "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
-   ]
+   ],
+   "dias": {
+    "2026-12-14": {
+     "n": "Expediente e prazos suspensos por eventos climáticos (Portaria TRF4 1999/2026, aviso JFRS de 14/12/2026)",
+     "susp": true
+    }
+   }
   },
   {
    "id": "rs-uruguaiana",
