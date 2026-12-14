@@ -1,7 +1,7 @@
 {
  "regiao": "sudeste",
  "nome": "Sudeste",
- "atualizado_em": "2026-12-13",
+ "atualizado_em": "2026-12-14",
  "verificado_em": "2026-12-14",
  "tribunais": {
   "TRF2": {
@@ -46,6 +46,9 @@
     "2027-02-10": {
      "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria CATRF3R 59/2026)",
      "red": true
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi (Portaria CATRF3R 59/2026; Portaria CJF3R 867/2026, 1º grau)"
     },
     "2027-05-28": {
      "n": "Sem expediente (Portaria CATRF3R 59/2026)"
