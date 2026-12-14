@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-10",
- "verificado_em": "2026-12-13",
+ "atualizado_em": "2026-12-14",
+ "verificado_em": "2026-12-14",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -588,7 +588,12 @@
      "cc",
      "Corpus Christi (feriado municipal de Fortaleza, Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
     ]
-   ]
+   ],
+   "dias": {
+    "2026-04-13": {
+     "n": "Tricentenário de Fortaleza (feriado municipal, Portaria Conjunta TRE-CE 3/2026)"
+    }
+   }
   },
   {
    "id": "tre-df",
