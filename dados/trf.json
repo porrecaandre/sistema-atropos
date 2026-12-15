@@ -118,15 +118,12 @@
     },
     "2026-10-30": {
      "n": "Dia do Servidor Público, transferido (calendário de feriados da Justiça Federal da 4ª Região 2026)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público (calendário de feriados da Justiça Federal da 4ª Região 2027: TRF4, JFRS, JFSC e JFPR)"
     }
    },
-   "provaveis": [
-    [
-     "2027-10-28",
-     "Dia do Servidor (data provável)"
-    ]
-   ],
-   "pendente_ano": 2027
+   "provaveis": []
   },
   "TRF5": {
    "nome": "TRF da 5ª Região",
@@ -373,11 +370,12 @@
    "trf": "TRF1"
   },
   {
-   "texto": "<b>Caixa Econômica Federal (2ª Região, RJ).</b> Prazos processuais suspensos de 9 a 11/12/2026 nos feitos em que a Caixa figure como parte ou terceira interessada (Portaria PRES/TRF2 611/2026, segundo o calendário de prazos suspensos da JFRJ; PDF do ato inacessível para conferência). A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
+   "texto": "<b>Caixa Econômica Federal (2ª Região).</b> Prazos processuais suspensos de 9 a 11/12/2026, inclusive, nos feitos em que a Caixa seja parte ou terceira interessada ou que envolvam obrigações decorrentes de sua atuação como instituição financeira, no TRF2 e nas Seções Judiciárias do Rio de Janeiro e do Espírito Santo, inclusive Juizados Especiais Federais e Turmas Recursais (Portaria PRES/TRF2 611/2026, de 9/12/2026). A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
    "desde": "2026-12-09",
    "ate": "2026-12-11",
    "ufs": [
-    "RJ"
+    "RJ",
+    "ES"
    ],
    "trf": "TRF2"
   },
@@ -438,6 +436,24 @@
    "trf": "TRF4",
    "ufs": [
     "RS"
+   ]
+  },
+  {
+   "texto": "<b>Feriados municipais de 2027 no Paraná e em Santa Catarina.</b> O calendário de feriados da Justiça Federal da 4ª Região para 2027 diverge da base em alguns municípios: Campo Mourão (aniversário em 18/10, e não 19/10; sem Corpus Christi), Ponta Grossa (aniversário em 19/9, e não 15/9; sem Corpus Christi), Cascavel (Corpus Christi previsto em 4/6/2027), Apucarana e Guaíra (sem Corpus Christi) e Joaçaba (emancipação em 25/8, e não 24/8). Várias datas constam como \"previstas\". A base mantém as datas de 2026 até a confirmação: confira o calendário oficial do TRF4 antes de usar essas datas.",
+   "desde": "2027-05-27",
+   "ate": "2027-10-19",
+   "trf": "TRF4",
+   "ufs": [
+    "PR",
+    "SC"
+   ],
+   "locais": [
+    "pr-campomourao",
+    "pr-pontagrossa",
+    "pr-cascavel",
+    "pr-apucarana",
+    "pr-guaira",
+    "sc-joacaba"
    ]
   },
   {

@@ -267,6 +267,24 @@
     },
     "2026-10-28": {
      "n": "Dia do Servidor Público (Portaria Presidência TRE-PI 479/2025)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria da Presidência TRE-PI 822/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria da Presidência TRE-PI 822/2026)"
+    },
+    "2027-05-28": {
+     "n": "Ponto facultativo (Portaria da Presidência TRE-PI 822/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Portaria da Presidência TRE-PI 822/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Portaria da Presidência TRE-PI 822/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, ponto facultativo transferido de 28/10 (Portaria da Presidência TRE-PI 822/2026)"
     }
    }
   },
@@ -815,7 +833,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados de 2026 aplicados (Portaria Presidência TRE-PI 479/2025). Corpus Christi e Dia do Servidor lançados só para 2026; conferir a portaria de 2027."
+   "pendente": "Feriados de 2026 (Portaria Presidência TRE-PI 479/2025) e de 2027 (Portaria da Presidência TRE-PI 822/2026) aplicados. Aniversário de Teresina (16/8) mantido pela portaria de 2026; conferir na de 2027."
   },
   {
    "id": "tre-pr",
