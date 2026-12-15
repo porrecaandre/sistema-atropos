@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-14",
- "verificado_em": "2026-12-14",
+ "atualizado_em": "2026-12-15",
+ "verificado_em": "2026-12-15",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -482,9 +482,35 @@
    "nome": "TRE-AL · Maceió",
    "uf": "AL",
    "trf": "TRE-AL",
-   "fer": [],
+   "fer": [
+    [
+     6,
+     24,
+     "São João (feriado estadual, Lei Estadual 5.508/1993; Portaria Presidência TRE-AL 93/2023)"
+    ],
+    [
+     6,
+     29,
+     "Marechal Floriano Peixoto (feriado estadual, Lei Estadual 5.509/1993; Portaria Presidência TRE-AL 93/2023)"
+    ],
+    [
+     8,
+     27,
+     "Nossa Senhora dos Prazeres (feriado municipal de Maceió, Lei Municipal 1.391/1967; Portaria Presidência TRE-AL 93/2023)"
+    ],
+    [
+     9,
+     16,
+     "Emancipação Política de Alagoas (feriado estadual, Decreto Estadual 68.782/2019; Portaria Presidência TRE-AL 93/2023)"
+    ],
+    [
+     11,
+     30,
+     "Dia Estadual do Evangélico (feriado estadual, Lei Estadual 7.530/2013; Portaria Presidência TRE-AL 93/2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados estaduais e de Maceió aplicados conforme a última lista oficial localizada do TRE-AL (Portaria Presidência 93/2023, calendário de 2023). O TRE-AL costuma transferir feriados para sexta-feira por portaria anual (transferências não aplicadas). Confira a portaria de 2026/2027."
   },
   {
    "id": "tre-am",

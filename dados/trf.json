@@ -432,6 +432,15 @@
    ]
   },
   {
+   "texto": "<b>Santo Ângelo/RS (TRF4, 2º grau).</b> Prazos processuais suspensos em 14/12/2026 no TRF4 nos processos em que atuam advogados com domicílio profissional em Santo Ângelo, por evento climático (Portaria TRF4 1101/2026, aviso do TRF4 de 14/12/2026). A suspensão não entra no cálculo do 2º grau: acrescente o dia manualmente nesses processos.",
+   "desde": "2026-12-14",
+   "ate": "2026-12-14",
+   "trf": "TRF4",
+   "ufs": [
+    "RS"
+   ]
+  },
+  {
    "texto": "<b>TRF5 (sede).</b> Expediente exclusivamente remoto em 7/12/2026, véspera do Dia da Justiça (Ato da Presidência TRF5 556/2026). Há expediente: os prazos correm normalmente nesse dia.",
    "desde": "2026-12-07",
    "ate": "2026-12-07",
@@ -447,8 +456,8 @@
    "trf": "TRF6"
   }
  ],
- "atualizado_em": "2026-12-14",
- "verificado_em": "2026-12-14",
+ "atualizado_em": "2026-12-15",
+ "verificado_em": "2026-12-15",
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {

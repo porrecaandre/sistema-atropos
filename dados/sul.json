@@ -1,8 +1,8 @@
 {
  "regiao": "sul",
  "nome": "Sul",
- "atualizado_em": "2026-12-14",
- "verificado_em": "2026-12-14",
+ "atualizado_em": "2026-12-15",
+ "verificado_em": "2026-12-15",
  "tribunais": {
   "TRF4": {
    "nome": "TRF da 4ª Região",
@@ -1561,6 +1561,15 @@
    "texto": "<b>Tupanciretã/RS (execuções).</b> Suspensas até 25/2/2027 medidas em execuções e cobranças da União, da Fazenda Nacional e da Caixa contra devedores residentes em Tupanciretã (Portaria Conjunta TRF4/Corregedoria 5/2026, aviso do TRF4 de 26/11/2026). Não altera o cálculo geral de prazos.",
    "desde": "2026-11-26",
    "ate": "2027-02-25",
+   "trf": "TRF4",
+   "ufs": [
+    "RS"
+   ]
+  },
+  {
+   "texto": "<b>Santo Ângelo/RS (TRF4, 2º grau).</b> Prazos processuais suspensos em 14/12/2026 no TRF4 nos processos em que atuam advogados com domicílio profissional em Santo Ângelo, por evento climático (Portaria TRF4 1101/2026, aviso do TRF4 de 14/12/2026). A suspensão não entra no cálculo do 2º grau: acrescente o dia manualmente nesses processos.",
+   "desde": "2026-12-14",
+   "ate": "2026-12-14",
    "trf": "TRF4",
    "ufs": [
     "RS"
