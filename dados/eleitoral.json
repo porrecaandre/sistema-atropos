@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-15",
- "verificado_em": "2026-12-15",
+ "atualizado_em": "2026-12-16",
+ "verificado_em": "2026-12-16",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -963,9 +963,15 @@
    "nome": "TRE-SC · Florianópolis",
    "uf": "SC",
    "trf": "TRE-SC",
-   "fer": [],
+   "fer": [
+    [
+     3,
+     23,
+     "Dia do Município de Florianópolis, feriado municipal (lista oficial de feriados municipais do TRE-SC, 2023, sede do Tribunal e 12ª, 13ª e 100ª ZEs)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriado municipal de Florianópolis (23/3) aplicado conforme a última lista oficial localizada do TRE-SC (feriados municipais de 2023). Não há feriado estadual na lista; Corpus Christi não aplicado. Confira a portaria de feriados do TRE-SC do ano."
   },
   {
    "id": "tre-se",
