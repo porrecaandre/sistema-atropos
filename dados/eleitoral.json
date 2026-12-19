@@ -232,7 +232,23 @@
   },
   "TRE-PB": {
    "nome": "TRE-PB",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-PB/PTRE/ASPRE 403/2025)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portaria TRE-PB/PTRE/ASPRE 403/2025)"
+    },
+    "2026-06-23": {
+     "n": "Festejos Juninos, ponto facultativo (Portaria TRE-PB/PTRE/ASPRE 403/2025)"
+    },
+    "2026-06-24": {
+     "n": "Festejos Juninos, ponto facultativo (Portaria TRE-PB/PTRE/ASPRE 403/2025)"
+    },
+    "2026-10-28": {
+     "n": "Dia do Servidor Público (Lei 8.112/1990, art. 236; Portaria TRE-PB/PTRE/ASPRE 403/2025)"
+    }
+   }
   },
   "TRE-PE": {
    "nome": "TRE-PE",
@@ -781,9 +797,15 @@
    "nome": "TRE-PB · João Pessoa",
    "uf": "PB",
    "trf": "TRE-PB",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     5,
+     "Data Magna da Paraíba (Lei Estadual 10.601/2015) e N. Sra. das Neves, padroeira de João Pessoa (Portaria TRE-PB/PTRE/ASPRE 403/2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Feriados de 2026 aplicados (Portaria TRE-PB/PTRE/ASPRE 403/2025). Falta a portaria de 2027."
   },
   {
    "id": "tre-pe",
