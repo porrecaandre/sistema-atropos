@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-16",
- "verificado_em": "2026-12-18",
+ "atualizado_em": "2026-12-19",
+ "verificado_em": "2026-12-19",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -1055,6 +1055,15 @@
    "texto": "<b>TRE-RR.</b> Expediente da Secretaria e dos cartórios eleitorais suspenso em 29/10/2026, por desligamento elétrico do datacenter (Portaria TRE-RR 418/2026, segundo a ementa publicada no site do Tribunal; o texto integral não abriu). A data não entra no cálculo; no período eleitoral os prazos correm sem prorrogação. Confira se houve prorrogação de prazos que começaram ou terminaram nesse dia.",
    "desde": "2026-10-29",
    "ate": "2026-10-29",
+   "ufs": [
+    "RR"
+   ],
+   "trf": "TRE-RR"
+  },
+  {
+   "texto": "<b>TRE-RR.</b> Expediente suspenso em 26/11/2026 na sede e em todas as zonas eleitorais, com disposição sobre a suspensão dos prazos processuais (Portaria TRE-RR 490/2026), e ponto facultativo em 7/12/2026 em todas as unidades da Justiça Eleitoral de Roraima (Portaria TRE-RR 495/2026), segundo as ementas publicadas no site do Tribunal; o texto integral não abriu. As datas não entram no cálculo; no período eleitoral os prazos correm sem prorrogação. Confira se houve prorrogação de prazos que começaram ou terminaram nesses dias.",
+   "desde": "2026-11-26",
+   "ate": "2026-12-07",
    "ufs": [
     "RR"
    ],
