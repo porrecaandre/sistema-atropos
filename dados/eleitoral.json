@@ -1,7 +1,7 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-19",
+ "atualizado_em": "2026-12-21",
  "verificado_em": "2026-12-21",
  "periodos": [
   {
@@ -59,7 +59,32 @@
   },
   "TRE-AP": {
    "nome": "TRE-AP",
-   "dias": {}
+   "dias": {
+    "2026-06-05": {
+     "n": "Expediente suspenso (Portaria Presidência TRE-AP 97/2026)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portarias Presidência TRE-AP 250/2025 e 254/2026)"
+    },
+    "2027-02-05": {
+     "n": "Ponto facultativo (Portaria Presidência TRE-AP 253/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria Presidência TRE-AP 253/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria Presidência TRE-AP 253/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Portaria Presidência TRE-AP 253/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Portaria Presidência TRE-AP 253/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, ponto facultativo transferido de 28/10 (Portaria Presidência TRE-AP 253/2026)"
+    }
+   }
   },
   "TRE-BA": {
    "nome": "TRE-BA",
@@ -87,6 +112,12 @@
     },
     "2026-07-03": {
      "n": "Ponto facultativo (Portaria TRE-BA 396/2025)"
+    },
+    "2026-10-05": {
+     "n": "Expediente suspenso, dia seguinte ao 1º turno (Portaria TRE-BA 1.636/2026)"
+    },
+    "2026-10-26": {
+     "n": "Expediente suspenso, dia seguinte ao 2º turno (Portaria TRE-BA 1.717/2026)"
     },
     "2026-10-30": {
      "n": "Dia do Servidor Público, transferido (Portaria TRE-BA 396/2025)"
@@ -121,7 +152,20 @@
   },
   "TRE-DF": {
    "nome": "TRE-DF",
-   "dias": {}
+   "dias": {
+    "2026-06-05": {
+     "n": "Ponto facultativo (notícia oficial do TRE-DF, junho/2026)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo (Portaria Conjunta TRE-DF 12/2026 e notícia oficial)"
+    },
+    "2026-10-05": {
+     "n": "Ponto facultativo, dia seguinte ao 1º turno (Portaria Conjunta TRE-DF 21/2026)"
+    },
+    "2026-10-26": {
+     "n": "Ponto facultativo, dia seguinte ao 2º turno (Portaria Conjunta TRE-DF 21/2026)"
+    }
+   }
   },
   "TRE-ES": {
    "nome": "TRE-ES",
@@ -217,6 +261,12 @@
     },
     "2026-06-05": {
      "n": "Expediente suspenso (Portaria TRE-MT 216/2026)"
+    },
+    "2026-10-05": {
+     "n": "Ponto facultativo, dia seguinte ao 1º turno (Portaria TRE-MT 441/2026)"
+    },
+    "2026-10-26": {
+     "n": "Ponto facultativo, dia seguinte ao 2º turno (Portaria TRE-MT 452/2026)"
     },
     "2026-10-30": {
      "n": "Dia do Servidor Público, ponto facultativo (Portaria TRE-MT 358/2026)"
@@ -345,7 +395,54 @@
   },
   "TRE-RJ": {
    "nome": "TRE-RJ",
-   "dias": {}
+   "dias": {
+    "2026-02-13": {
+     "n": "Carnaval, ponto facultativo (Ato PR TRE-RJ 369/2025)"
+    },
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Ato PR TRE-RJ 369/2025)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, feriado estadual (Ato PR TRE-RJ 369/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Ato PR TRE-RJ 369/2025)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo; prazos prorrogados (Ato PR TRE-RJ 200/2026)"
+    },
+    "2026-08-07": {
+     "n": "Expediente suspenso a partir das 14h por condições climáticas; prazos prorrogados (Ato PR TRE-RJ 259/2026)",
+     "red": true
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Ato PR TRE-RJ 369/2025)"
+    },
+    "2027-02-05": {
+     "n": "Carnaval, ponto facultativo (Ato PR TRE-RJ 383/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Ato PR TRE-RJ 383/2026)"
+    },
+    "2027-04-22": {
+     "n": "Ponto facultativo (Ato PR TRE-RJ 383/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, feriado estadual (Ato PR TRE-RJ 383/2026)"
+    },
+    "2027-05-28": {
+     "n": "Ponto facultativo (Ato PR TRE-RJ 383/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Ato PR TRE-RJ 383/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Ato PR TRE-RJ 383/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, ponto facultativo transferido de 28/10 (Ato PR TRE-RJ 383/2026)"
+    }
+   }
   },
   "TRE-RN": {
    "nome": "TRE-RN",
@@ -461,7 +558,21 @@
   },
   "TRE-TO": {
    "nome": "TRE-TO",
-   "dias": {}
+   "dias": {
+    "2026-10-26": {
+     "n": "Ponto facultativo (Portaria TRE-TO 810/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, ponto facultativo transferido de 28/10 (Portaria TRE-TO 734/2026)"
+    },
+    "2026-12-08": {
+     "n": "Expediente normal: feriado do Dia da Justiça transferido para 18/12 (Portaria TRE-TO 914/2026)",
+     "util": true
+    },
+    "2026-12-18": {
+     "n": "Dia da Justiça, transferido de 8/12 (Portaria TRE-TO 914/2026)"
+    }
+   }
   }
  },
  "secoes": {},
@@ -574,26 +685,26 @@
     [
      2,
      4,
-     "Aniversário de Macapá (feriado municipal; Portaria Presidência TRE-AP 244/2023)"
+     "Aniversário de Macapá (feriado municipal; Portarias Presidência TRE-AP 244/2023 e 253/2026)"
     ],
     [
      3,
      19,
-     "São José, padroeiro do Amapá (feriado estadual, Lei Estadual 667/2002; Portaria Presidência TRE-AP 244/2023)"
+     "São José, padroeiro do Amapá (feriado estadual, Lei Estadual 667/2002; Portarias Presidência TRE-AP 244/2023 e 253/2026)"
     ],
     [
      5,
      15,
-     "Dia de Cabralzinho (feriado estadual, Lei Estadual 2.213/2017; Portaria Presidência TRE-AP 244/2023)"
+     "Dia de Cabralzinho (feriado estadual, Lei Estadual 2.213/2017; Portarias Presidência TRE-AP 244/2023 e 253/2026)"
     ],
     [
      9,
      13,
-     "Criação do Território Federal do Amapá (feriado estadual; Portaria Presidência TRE-AP 244/2023)"
+     "Criação do Território Federal do Amapá (feriado estadual; Portarias Presidência TRE-AP 244/2023 e 253/2026)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados estaduais e de Macapá aplicados conforme a última lista oficial localizada do TRE-AP (Portaria Presidência 244/2023, calendário de 2024). Pontos facultativos não aplicados. Confira se houve alteração na portaria de 2026/2027."
+   "pendente": "Feriados de 2027 aplicados (Portaria Presidência TRE-AP 253/2026). O calendário de 2026 (Portaria Presidência TRE-AP 250/2025) não abriu: de 2026, só constam os feriados estaduais, os de Macapá e os dias 5/6 e 7/12. Confira os demais pontos facultativos de 2026."
   },
   {
    "id": "tre-ba",
@@ -662,7 +773,7 @@
    "trf": "TRE-DF",
    "fer": [],
    "conf": [],
-   "pendente": true
+   "pendente": "Aplicadas só as datas de 2026 que constam de ementas e notícias oficiais do TRE-DF. Os calendários de 2026 (Portaria Conjunta 16/2025, alterada pelas de nº 2, 10 e 27/2026) e de 2027 (Portaria Conjunta 29/2026) já foram publicados, mas o texto com as datas não abriu. Confira no site do TRE-DF."
   },
   {
    "id": "tre-es",
@@ -882,9 +993,19 @@
    "nome": "TRE-RJ · Rio de Janeiro",
    "uf": "RJ",
    "trf": "TRE-RJ",
-   "fer": [],
-   "conf": [],
-   "pendente": true
+   "fer": [
+    [
+     1,
+     20,
+     "São Sebastião (feriado municipal do Rio de Janeiro, Lei Municipal 5.146/2010; Ato PR TRE-RJ 383/2026)"
+    ],
+    [
+     4,
+     23,
+     "São Jorge (feriado estadual, Lei Estadual 5.198/2008; Atos PR TRE-RJ 369/2025 e 383/2026)"
+    ]
+   ],
+   "conf": []
   },
   {
    "id": "tre-rn",
@@ -1051,7 +1172,7 @@
    "trf": "TRE-TO",
    "fer": [],
    "conf": [],
-   "pendente": true
+   "pendente": "Aplicadas só as datas do fim de 2026 que constam das ementas das Portarias TRE-TO 734, 810 e 914/2026. Faltam o calendário anual de 2026, o de 2027 e os feriados estaduais e de Palmas. Confira no site do TRE-TO."
   }
  ],
  "avisos": [
@@ -1090,6 +1211,24 @@
     "RR"
    ],
    "trf": "TRE-RR"
+  },
+  {
+   "texto": "<b>TRE-RJ (zonas eleitorais).</b> Prazos que começaram ou terminaram nestas datas foram prorrogados para o primeiro dia útil seguinte: 16/11/2026 nas 125ª, 241ª, 243ª e 246ª Zonas, de Santa Cruz (Ato PR 361/2026); 3 e 4/12/2026 na 104ª Zona, de Itaboraí, e 3/12/2026 na 151ª Zona, de Itaboraí e Tanguá (Ato PR 374/2026); 4/12/2026 na 37ª Zona, de São João da Barra (Ato PR 373/2026). Nos prazos penais, a prorrogação alcança só os que terminaram nessas datas. As datas não entram no cálculo, que considera a sede do Tribunal.",
+   "desde": "2026-11-16",
+   "ate": "2026-12-04",
+   "ufs": [
+    "RJ"
+   ],
+   "trf": "TRE-RJ"
+  },
+  {
+   "texto": "<b>TRE-AM (2027).</b> O calendário de feriados e pontos facultativos de 2027 já foi aprovado (Portaria TRE-AM 1.186/2026, de 16/12/2026), mas o texto com as datas não abriu. Os pontos facultativos de 2027 ainda não entram no cálculo: confira a portaria no site do Tribunal.",
+   "desde": "2027-01-01",
+   "ate": "2027-12-31",
+   "ufs": [
+    "AM"
+   ],
+   "trf": "TRE-AM"
   }
  ],
  "nacional": {
