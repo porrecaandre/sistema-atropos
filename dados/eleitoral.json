@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-21",
- "verificado_em": "2026-12-21",
+ "atualizado_em": "2026-12-22",
+ "verificado_em": "2026-12-22",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -44,18 +44,26 @@
     },
     "2026-10-30": {
      "n": "Dia do Servidor, transferido (Portaria TRE-AM 1.127/2025)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-AM 1.186/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria TRE-AM 1.186/2026)"
+    },
+    "2027-05-28": {
+     "n": "Ponto facultativo (Portaria TRE-AM 1.186/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Portaria TRE-AM 1.186/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Portaria TRE-AM 1.186/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, ponto facultativo transferido de 28/10 (Portaria TRE-AM 1.186/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-05-27",
-     "Corpus Christi"
-    ],
-    [
-     "2027-10-29",
-     "Dia do Servidor (se transferido)"
-    ]
-   ]
+   }
   },
   "TRE-AP": {
    "nome": "TRE-AP",
@@ -305,6 +313,13 @@
    "dias": {
     "2026-02-18": {
      "n": "Quarta-feira de Cinzas (Regimento Interno do TRE-PE, art. 195, II; Portaria TRE-PE 46/2026)"
+    },
+    "2026-08-10": {
+     "n": "Criação dos cursos jurídicos, transferido de 11/8 (notícia TRE-PE, julho/2026)"
+    },
+    "2026-08-11": {
+     "n": "Expediente normal: feriado transferido para 10/8 (notícia TRE-PE, julho/2026)",
+     "util": true
     },
     "2026-10-28": {
      "n": "Expediente normal: Dia do Servidor transferido para 30/10 (notícia TRE-PE, outubro/2026)",
@@ -666,12 +681,12 @@
     [
      9,
      5,
-     "Elevação do Amazonas à categoria de Província (Portaria TRE-AM 1.127/2025)"
+     "Elevação do Amazonas à categoria de Província (Portarias TRE-AM 1.127/2025 e 1.186/2026)"
     ],
     [
      10,
      24,
-     "Elevação de Manaus à categoria de Cidade (Portaria TRE-AM 1.127/2025)"
+     "Elevação de Manaus à categoria de Cidade (Portarias TRE-AM 1.127/2025 e 1.186/2026)"
     ]
    ],
    "conf": []
@@ -1186,7 +1201,7 @@
    "trf": "TRE-SP"
   },
   {
-   "texto": "<b>TRE-PE.</b> Segundo notícia do TRE-PE (novembro/2026), os feriados de 8/12/2026 foram transferidos para 7/12/2026. O ato formal não foi localizado e o cálculo mantém 8/12 como feriado; no período eleitoral (até a diplomação) os prazos correm sem prorrogação. Confira se houve prorrogação de prazos que começaram ou terminaram em 7 ou 8/12.",
+   "texto": "<b>TRE-PE.</b> Os feriados de 8/12/2026 foram transferidos para 7/12/2026 (Portaria TRE-PE 1.230/2026; notícia do TRE-PE de novembro/2026). O cálculo considera 7/12 sem expediente e 8/12 com expediente normal; no período eleitoral (até a diplomação) os prazos correm sem prorrogação. Confira na portaria os prazos que começaram ou terminaram em 7 ou 8/12.",
    "desde": "2026-12-07",
    "ate": "2026-12-08",
    "ufs": [
@@ -1220,15 +1235,6 @@
     "RJ"
    ],
    "trf": "TRE-RJ"
-  },
-  {
-   "texto": "<b>TRE-AM (2027).</b> O calendário de feriados e pontos facultativos de 2027 já foi aprovado (Portaria TRE-AM 1.186/2026, de 16/12/2026), mas o texto com as datas não abriu. Os pontos facultativos de 2027 ainda não entram no cálculo: confira a portaria no site do Tribunal.",
-   "desde": "2027-01-01",
-   "ate": "2027-12-31",
-   "ufs": [
-    "AM"
-   ],
-   "trf": "TRE-AM"
   }
  ],
  "nacional": {
