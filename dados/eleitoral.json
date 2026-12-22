@@ -155,6 +155,21 @@
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portarias Conjuntas TRE-CE 7/2025 e 3/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria Conjunta TRE-CE 20/2026)"
+    },
+    "2027-05-28": {
+     "n": "Ponto facultativo (Portaria Conjunta TRE-CE 20/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Portaria Conjunta TRE-CE 20/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Portaria Conjunta TRE-CE 20/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, ponto facultativo transferido de 28/10 (Portaria Conjunta TRE-CE 20/2026)"
     }
    }
   },
@@ -517,7 +532,17 @@
   },
   "TRE-RN": {
    "nome": "TRE-RN",
-   "dias": {}
+   "dias": {
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria Conjunta PRES/CRE TRE-RN 4/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria Conjunta PRES/CRE TRE-RN 7/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria Conjunta PRES/CRE TRE-RN 14/2026)"
+    }
+   }
   },
   "TRE-RO": {
    "nome": "TRE-RO",
@@ -1003,9 +1028,15 @@
    "nome": "TRE-PA · Belém",
    "uf": "PA",
    "trf": "TRE-PA",
-   "fer": [],
+   "fer": [
+    [
+     8,
+     15,
+     "Adesão do Pará à Independência (feriado estadual, Lei Estadual 5.999/1996; notícia do TRE-PA de agosto de 2023)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Aplicado só o feriado estadual de 15/8, confirmado em notícia oficial do TRE-PA. Faltam os feriados municipais de Belém, os pontos facultativos e os calendários de 2026 e de 2027, cujos textos não abriram. Confira no site do TRE-PA."
   },
   {
    "id": "tre-pb",
@@ -1116,9 +1147,25 @@
    "nome": "TRE-RN · Natal",
    "uf": "RN",
    "trf": "TRE-RN",
-   "fer": [],
+   "fer": [
+    [
+     1,
+     6,
+     "Feriado municipal de Natal (Portarias Conjuntas PRES/CRE TRE-RN 13/2025 e 19/2026)"
+    ],
+    [
+     10,
+     3,
+     "Feriado estadual do Rio Grande do Norte (notícias do TRE-RN de outubro de 2023, 2024 e 2025)"
+    ],
+    [
+     11,
+     21,
+     "Padroeira de Natal, feriado municipal (notícias do TRE-RN de novembro de 2022, 2024 e 2025)"
+    ]
+   ],
    "conf": [],
-   "pendente": true
+   "pendente": "Aplicados os feriados locais e as datas de 2026 que constam de portarias, ementas e notícias oficiais do TRE-RN. Os textos das Portarias Conjuntas 9 e 15/2026 (transferência de feriados da Lei 5.010/1966) não abriram, e falta o calendário de 2027. Confira no site do TRE-RN."
   },
   {
    "id": "tre-ro",
@@ -1360,6 +1407,15 @@
     "RO"
    ],
    "trf": "TRE-RO"
+  },
+  {
+   "texto": "<b>TRE-RN (2026).</b> As Portarias Conjuntas PRES/CRE 9/2026, de 8/7/2026, e 15/2026, de 9/9/2026, transferiram feriados do art. 62, IV, da Lei 5.010/1966 (11/8, 1º e 2/11 e 8/12), mas os textos com as novas datas não abriram para conferência. As transferências não entram no cálculo: confira as portarias se o prazo alcançar essas datas.",
+   "desde": "2026-08-03",
+   "ate": "2026-12-18",
+   "trf": "TRE-RN",
+   "ufs": [
+    "RN"
+   ]
   }
  ],
  "nacional": {
