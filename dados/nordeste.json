@@ -1,7 +1,7 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-12",
+ "atualizado_em": "2026-12-22",
  "verificado_em": "2026-12-22",
  "tribunais": {
   "TRF1": {
@@ -88,6 +88,15 @@
     },
     "2026-09-16": {
      "n": "Emancipação Política de Alagoas (Portaria JFAL 199/2025)"
+    },
+    "2027-06-24": {
+     "n": "São João (Portaria JFAL 175/2026)"
+    },
+    "2027-06-29": {
+     "n": "São Pedro (Portaria JFAL 175/2026)"
+    },
+    "2027-09-16": {
+     "n": "Emancipação Política de Alagoas (Portaria JFAL 175/2026)"
     }
    }
   },
@@ -1514,26 +1523,11 @@
    "dias": {
     "2026-08-27": {
      "n": "N. Sra. dos Prazeres (Portaria JFAL 199/2025)"
+    },
+    "2027-08-27": {
+     "n": "N. Sra. dos Prazeres (Portaria JFAL 175/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-08-27",
-     "N. Sra. dos Prazeres (provável)"
-    ],
-    [
-     "2027-06-24",
-     "São João (provável)"
-    ],
-    [
-     "2027-06-29",
-     "São Pedro (provável)"
-    ],
-    [
-     "2027-09-16",
-     "Emancipação Política de Alagoas (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "al-arapiraca",
@@ -1548,30 +1542,14 @@
     },
     "2026-10-30": {
      "n": "Emancipação Política (Portaria JFAL 199/2025)"
+    },
+    "2027-02-02": {
+     "n": "N. Sra. do Bom Conselho (Portaria JFAL 175/2026)"
+    },
+    "2027-10-30": {
+     "n": "Emancipação Política (Portaria JFAL 175/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-02-02",
-     "N. Sra. do Bom Conselho (provável)"
-    ],
-    [
-     "2027-10-30",
-     "Emancipação Política (provável)"
-    ],
-    [
-     "2027-06-24",
-     "São João (provável)"
-    ],
-    [
-     "2027-06-29",
-     "São Pedro (provável)"
-    ],
-    [
-     "2027-09-16",
-     "Emancipação Política de Alagoas (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "al-santanadoipanema",
@@ -1583,26 +1561,17 @@
    "dias": {
     "2026-04-24": {
      "n": "Emancipação Política (Portaria JFAL 199/2025)"
+    },
+    "2027-04-24": {
+     "n": "Emancipação Política (Portaria JFAL 175/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, feriado municipal (Portaria JFAL 175/2026)"
+    },
+    "2027-07-26": {
+     "n": "Sant'Ana, padroeira (Portaria JFAL 175/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-04-24",
-     "Emancipação Política (provável)"
-    ],
-    [
-     "2027-06-24",
-     "São João (provável)"
-    ],
-    [
-     "2027-06-29",
-     "São Pedro (provável)"
-    ],
-    [
-     "2027-09-16",
-     "Emancipação Política de Alagoas (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "al-uniaodospalmares",
@@ -1620,34 +1589,20 @@
     },
     "2026-10-13": {
      "n": "Emancipação Política (Portaria JFAL 199/2025)"
+    },
+    "2027-02-02": {
+     "n": "Festividades da padroeira (Portaria JFAL 175/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, feriado municipal (Portaria JFAL 175/2026)"
+    },
+    "2027-07-22": {
+     "n": "Santa Maria Madalena (Portaria JFAL 175/2026)"
+    },
+    "2027-10-13": {
+     "n": "Emancipação Política (Portaria JFAL 175/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-02-02",
-     "Festividades da padroeira (provável)"
-    ],
-    [
-     "2027-07-22",
-     "Santa Maria Madalena (provável)"
-    ],
-    [
-     "2027-10-13",
-     "Emancipação Política (provável)"
-    ],
-    [
-     "2027-06-24",
-     "São João (provável)"
-    ],
-    [
-     "2027-06-29",
-     "São Pedro (provável)"
-    ],
-    [
-     "2027-09-16",
-     "Emancipação Política de Alagoas (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "se-aracaju",

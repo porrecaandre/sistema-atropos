@@ -186,6 +186,30 @@
     },
     "2026-06-05": {
      "n": "Suspensão do expediente, emenda de Corpus Christi (Ato TRE-ES 237/2025, art. 5º)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, ponto facultativo transferido de 28/10 (Ato TRE-ES 327/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Ato TRE-ES 326/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Ato TRE-ES 326/2026)"
+    },
+    "2027-05-28": {
+     "n": "Suspensão do expediente, emenda de Corpus Christi (Ato TRE-ES 326/2026, art. 5º)"
+    },
+    "2027-09-06": {
+     "n": "Suspensão do expediente, véspera da Independência (Ato TRE-ES 326/2026, art. 5º)"
+    },
+    "2027-10-11": {
+     "n": "Suspensão do expediente, véspera de N. Sra. Aparecida (Ato TRE-ES 326/2026, art. 5º)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Ato TRE-ES 326/2026)"
+    },
+    "2027-10-29": {
+     "n": "Suspensão do expediente, dia seguinte ao Dia do Servidor (Ato TRE-ES 326/2026, art. 5º)"
     }
    }
   },
@@ -193,13 +217,52 @@
    "nome": "TRE-GO",
    "dias": {
     "2026-02-18": {
-     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria PRES TRE-GO 358/2025)"
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria PRES TRE-GO 358/2025, anexo substituído pela Portaria PRES 137/2026)"
     },
     "2026-04-20": {
-     "n": "Ponto facultativo (Portaria PRES TRE-GO 358/2025)"
+     "n": "Ponto facultativo (Portaria PRES TRE-GO 358/2025, anexo substituído pela Portaria PRES 137/2026)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portaria PRES TRE-GO 358/2025, anexo substituído pela Portaria PRES 137/2026)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria PRES TRE-GO 358/2025, anexo substituído pela Portaria PRES 137/2026)"
+    },
+    "2026-10-05": {
+     "n": "Expediente das 14h às 19h, dia seguinte ao 1º turno; prazos prorrogados (Portaria PRES TRE-GO 390/2026)",
+     "red": true
+    },
+    "2026-10-26": {
+     "n": "Expediente das 14h às 19h, dia seguinte ao 2º turno; prazos prorrogados (Portaria PRES TRE-GO 390/2026)",
+     "red": true
     },
     "2026-10-28": {
-     "n": "Dia do Servidor Público, ponto facultativo (Portaria PRES TRE-GO 358/2025)"
+     "n": "Expediente normal: Dia do Servidor transferido para 30/10 (Portaria PRES TRE-GO 395/2026)",
+     "util": true
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria PRES TRE-GO 395/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria PRES TRE-GO 446/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria PRES TRE-GO 446/2026)"
+    },
+    "2027-05-28": {
+     "n": "Ponto facultativo (Portaria PRES TRE-GO 446/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Portaria PRES TRE-GO 446/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Portaria PRES TRE-GO 446/2026)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria PRES TRE-GO 446/2026)"
+    },
+    "2027-10-29": {
+     "n": "Ponto facultativo (Portaria PRES TRE-GO 446/2026)"
     }
    }
   },
@@ -458,7 +521,37 @@
   },
   "TRE-RO": {
    "nome": "TRE-RO",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-RO 416/2025)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (Portaria TRE-RO 416/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria TRE-RO 416/2025)"
+    },
+    "2026-08-10": {
+     "n": "Dia do Magistrado, do Advogado e da Instalação dos Cursos Jurídicos, transferido de 11/8 (Portaria TRE-RO 416/2025)"
+    },
+    "2026-08-11": {
+     "n": "Expediente normal: data transferida para 10/8 (Portaria TRE-RO 416/2025)",
+     "util": true
+    },
+    "2026-10-26": {
+     "n": "Expediente suspenso, dia seguinte ao 2º turno (Portaria PRES TRE-RO 942/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria TRE-RO 416/2025, alterada em 26/6/2026)"
+    },
+    "2026-12-07": {
+     "n": "Dia da Justiça, transferido de 8/12 (Portaria TRE-RO 416/2025)"
+    },
+    "2026-12-08": {
+     "n": "Expediente normal: Dia da Justiça transferido para 7/12 (Portaria TRE-RO 416/2025)",
+     "util": true
+    }
+   }
   },
   "TRE-RR": {
    "nome": "TRE-RR",
@@ -476,6 +569,9 @@
     "2026-12-08": {
      "n": "Expediente normal: Dia da Justiça transferido para 7/12 (Portaria TRE-RS P 2526/2025, alterada pela Portaria P 2808/2026)",
      "util": true
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público (Portaria TRE-RS P 2822/2026)"
     }
    }
   },
@@ -816,7 +912,7 @@
      "Aniversário de Goiânia (municipal)"
     ]
    ],
-   "pendente": "Feriados nacionais e pontos facultativos de 2026 aplicados (Portaria PRES TRE-GO 358/2025). A portaria não lista os feriados municipais de Goiânia (art. 2º remete à lei municipal): confira."
+   "pendente": "Feriados nacionais e pontos facultativos de 2026 (Portaria PRES TRE-GO 358/2025, com o anexo da Portaria 137/2026) e de 2027 (Portaria PRES TRE-GO 446/2026) aplicados. As portarias não listam os feriados municipais de Goiânia (o art. 2º remete à lei municipal): confira."
   },
   {
    "id": "tre-ma",
@@ -1052,7 +1148,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados conferidos com a última lista oficial localizada do TRE-RO (Portaria 9/2025, calendário de 2025): coincidem com os aplicados. Atenção: o TRE-RO costuma transferir feriados por portaria (em 2025, 2/10 passou para 3/10); confira a portaria de 2026/2027."
+   "pendente": "Feriados de 2026 aplicados (Portaria TRE-RO 416/2025). A alteração das datas de abril (Portaria PRES TRE-RO 242/2026) não pôde ser lida. Falta a portaria de 2027."
   },
   {
    "id": "tre-rr",
@@ -1237,6 +1333,33 @@
     "RJ"
    ],
    "trf": "TRE-RJ"
+  },
+  {
+   "texto": "<b>TRE-GO (zonas eleitorais).</b> Prazos que começaram ou terminaram em 26/10/2026 (expediente dos cartórios suspenso, Portaria PRES TRE-GO 408/2026) e em 7/12/2026 (ponto facultativo nos cartórios e nas diretorias dos fóruns eleitorais, Portaria PRES TRE-GO 438/2026) foram prorrogados para o primeiro dia útil seguinte. Em 7/12 a Secretaria do Tribunal teve expediente normal: a data não entra no cálculo, que considera a sede do Tribunal.",
+   "desde": "2026-10-26",
+   "ate": "2026-12-07",
+   "ufs": [
+    "GO"
+   ],
+   "trf": "TRE-GO"
+  },
+  {
+   "texto": "<b>TRE-ES (2026).</b> O calendário de 2026 foi alterado pelo Ato TRE-ES 269/2026, de 28/7/2026, cujo texto não abriu para conferência. O Ato TRE-ES 322/2026 alterou o horário do expediente em 5/10/2026 e previu o mesmo para 26/10/2026, em caso de segundo turno. Essas alterações não entram no cálculo: confira os atos se o prazo alcançar datas a partir de agosto de 2026.",
+   "desde": "2026-07-28",
+   "ate": "2026-12-31",
+   "ufs": [
+    "ES"
+   ],
+   "trf": "TRE-ES"
+  },
+  {
+   "texto": "<b>TRE-RO (abril de 2026).</b> A Portaria PRES TRE-RO 242/2026, de 14/4/2026, alterou as datas de abril do calendário de 2026, mas o texto não abriu para conferência. A alteração não entra no cálculo: confira a portaria se o prazo alcançar esse mês.",
+   "desde": "2026-04-14",
+   "ate": "2026-04-30",
+   "ufs": [
+    "RO"
+   ],
+   "trf": "TRE-RO"
   }
  ],
  "nacional": {
