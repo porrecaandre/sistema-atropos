@@ -545,8 +545,22 @@
     "2026-06-05": {
      "n": "Ponto facultativo (Portaria Conjunta PRES/CRE TRE-RN 7/2026)"
     },
+    "2026-08-10": {
+     "n": "Dia dos Cursos Jurídicos, transferido de 11/8; prazos prorrogados (Portaria Conjunta PRES/CRE TRE-RN 9/2026)"
+    },
+    "2026-08-11": {
+     "n": "Expediente normal: feriado transferido para 10/8 (Portaria Conjunta PRES/CRE TRE-RN 9/2026)",
+     "util": true
+    },
     "2026-10-30": {
      "n": "Dia do Servidor Público, transferido de 28/10 (Portaria Conjunta PRES/CRE TRE-RN 14/2026)"
+    },
+    "2026-12-07": {
+     "n": "Feriado de 8/12 (Lei 5.010/1966, art. 62, IV) transferido; prazos prorrogados (Portaria Conjunta PRES/CRE TRE-RN 15/2026)"
+    },
+    "2026-12-08": {
+     "n": "Expediente normal: feriado transferido para 7/12 (Portaria Conjunta PRES/CRE TRE-RN 15/2026)",
+     "util": true
     }
    }
   },
@@ -555,6 +569,9 @@
    "dias": {
     "2026-02-18": {
      "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-RO 416/2025)"
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria PRES TRE-RO 242/2026)"
     },
     "2026-06-04": {
      "n": "Corpus Christi (Portaria TRE-RO 416/2025)"
@@ -573,7 +590,7 @@
      "n": "Expediente suspenso, dia seguinte ao 2º turno (Portaria PRES TRE-RO 942/2026)"
     },
     "2026-10-30": {
-     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria TRE-RO 416/2025, alterada em 26/6/2026)"
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria PRES TRE-RO 505/2026)"
     },
     "2026-12-07": {
      "n": "Dia da Justiça, transferido de 8/12 (Portaria TRE-RO 416/2025)"
@@ -1171,7 +1188,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Aplicados os feriados locais e as datas de 2026 que constam de portarias, ementas e notícias oficiais do TRE-RN. Os textos das Portarias Conjuntas 9 e 15/2026 (transferência de feriados da Lei 5.010/1966) não abriram, e falta o calendário de 2027. Confira no site do TRE-RN."
+   "pendente": "Aplicados os feriados locais e as datas de 2026 que constam de portarias, ementas e notícias oficiais do TRE-RN (Portarias Conjuntas PRES/CRE 4, 7, 9, 14 e 15/2026). Falta o calendário de 2027. Confira no site do TRE-RN."
   },
   {
    "id": "tre-ro",
@@ -1201,7 +1218,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados de 2026 aplicados (Portaria TRE-RO 416/2025). A alteração das datas de abril (Portaria PRES TRE-RO 242/2026) não pôde ser lida. Falta a portaria de 2027."
+   "pendente": "Feriados de 2026 aplicados (Portaria TRE-RO 416/2025, alterada pelas Portarias PRES 242 e 505/2026). Falta a portaria de 2027."
   },
   {
    "id": "tre-rr",
@@ -1404,24 +1421,6 @@
     "ES"
    ],
    "trf": "TRE-ES"
-  },
-  {
-   "texto": "<b>TRE-RO (abril de 2026).</b> A Portaria PRES TRE-RO 242/2026, de 14/4/2026, alterou as datas de abril do calendário de 2026, mas o texto não abriu para conferência. A alteração não entra no cálculo: confira a portaria se o prazo alcançar esse mês.",
-   "desde": "2026-04-14",
-   "ate": "2026-04-30",
-   "ufs": [
-    "RO"
-   ],
-   "trf": "TRE-RO"
-  },
-  {
-   "texto": "<b>TRE-RN (2026).</b> As Portarias Conjuntas PRES/CRE 9/2026, de 8/7/2026, e 15/2026, de 9/9/2026, transferiram feriados do art. 62, IV, da Lei 5.010/1966 (11/8, 1º e 2/11 e 8/12), mas os textos com as novas datas não abriram para conferência. As transferências não entram no cálculo: confira as portarias se o prazo alcançar essas datas.",
-   "desde": "2026-08-03",
-   "ate": "2026-12-18",
-   "trf": "TRE-RN",
-   "ufs": [
-    "RN"
-   ]
   }
  ],
  "nacional": {

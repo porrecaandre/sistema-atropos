@@ -2650,6 +2650,10 @@
     "2026-01-25": {
      "n": "Feriado municipal (Portaria DFORSP 338/2026)"
     },
+    "2026-03-02": {
+     "n": "Expediente presencial e prazos suspensos na capital e na sede do TRF3; prazos prorrogados para o dia útil seguinte (Portarias CJF3R 809/2026 e CATRF3R 53/2026)",
+     "red": true
+    },
     "2027-01-25": {
      "n": "Aniversário da cidade de São Paulo (Portaria CATRF3R 59/2026)"
     }
@@ -2805,6 +2809,17 @@
     "ES"
    ],
    "trf": "TRF2"
+  },
+  {
+   "texto": "<b>São Paulo, capital (processos físicos).</b> Prazos dos processos físicos suspensos no Fórum Federal das Execuções Fiscais e nas Turmas Recursais de São Paulo por 60 dias, a partir de 26/10/2026, com prorrogação para o primeiro dia útil após o fim da suspensão (Portaria CJF3R 885/2026). Não alcança os processos eletrônicos e não entra no cálculo: confira a portaria.",
+   "desde": "2026-10-26",
+   "ate": "2027-01-21",
+   "ufs": [
+    "SP"
+   ],
+   "locais": [
+    "sp-saopaulo"
+   ]
   }
  ],
  "nacional": {
