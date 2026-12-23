@@ -24,7 +24,11 @@
   },
   "TRE-AL": {
    "nome": "TRE-AL",
-   "dias": {}
+   "dias": {
+    "2026-10-26": {
+     "n": "Dia do Servidor Público, antecipado de 28/10 (notícia oficial do TRE-AL de outubro/2026)"
+    }
+   }
   },
   "TRE-AM": {
    "nome": "TRE-AM",
@@ -625,7 +629,43 @@
   },
   "TRE-SC": {
    "nome": "TRE-SC",
-   "dias": {}
+   "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria P TRE-SC 109/2025)"
+    },
+    "2026-04-20": {
+     "n": "Ponto facultativo (Portaria P TRE-SC 109/2025)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi (Portaria P TRE-SC 109/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo (Portaria P TRE-SC 109/2025)"
+    },
+    "2026-08-10": {
+     "n": "Dia dos Cursos Jurídicos, antecipado de 11/8 (Portaria P TRE-SC 109/2025)"
+    },
+    "2026-08-11": {
+     "n": "Expediente normal: feriado antecipado para 10/8 (Portaria P TRE-SC 109/2025)",
+     "util": true
+    },
+    "2026-10-05": {
+     "n": "Ponto facultativo, dia seguinte ao 1º turno (Portaria P TRE-SC 160/2026)"
+    },
+    "2026-10-26": {
+     "n": "Ponto facultativo, dia seguinte ao 2º turno (Portaria P TRE-SC 160/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria P TRE-SC 109/2025)"
+    },
+    "2026-12-07": {
+     "n": "Dia da Justiça, antecipado de 8/12 (Portaria P TRE-SC 109/2025)"
+    },
+    "2026-12-08": {
+     "n": "Expediente normal: Dia da Justiça antecipado para 7/12 (Portaria P TRE-SC 109/2025)",
+     "util": true
+    }
+   }
   },
   "TRE-SE": {
    "nome": "TRE-SE",
@@ -1284,11 +1324,11 @@
     [
      3,
      23,
-     "Dia do Município de Florianópolis, feriado municipal (lista oficial de feriados municipais do TRE-SC, 2023, sede do Tribunal e 12ª, 13ª e 100ª ZEs)"
+     "Dia do Município de Florianópolis, feriado municipal (lista oficial de feriados municipais do TRE-SC, atualizada em 11/7/2025, sede do Tribunal e 12ª, 13ª e 100ª ZEs)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriado municipal de Florianópolis (23/3) aplicado conforme a última lista oficial localizada do TRE-SC (feriados municipais de 2023). Não há feriado estadual na lista; Corpus Christi não aplicado. Confira a portaria de feriados do TRE-SC do ano."
+   "pendente": "Feriados de 2026 aplicados (Portaria P TRE-SC 109/2025, alterada pela Portaria P 160/2026) e feriado municipal de Florianópolis (23/3) conforme a lista oficial do TRE-SC. O calendário de 2027 já foi publicado (Portaria P 173/2026), mas o anexo com as datas não abriu: confira no site do TRE-SC."
   },
   {
    "id": "tre-se",
