@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-22",
- "verificado_em": "2026-12-22",
+ "atualizado_em": "2026-12-23",
+ "verificado_em": "2026-12-23",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -325,6 +325,9 @@
     "2026-06-05": {
      "n": "Ponto facultativo (Portarias TRE-MS 240 e 241/2025)"
     },
+    "2026-06-16": {
+     "n": "Expediente suspenso, luto oficial (Portaria PRE TRE-MS 129/2026)"
+    },
     "2026-08-10": {
      "n": "Ponto facultativo (Portarias TRE-MS 240 e 241/2025)"
     },
@@ -374,6 +377,9 @@
     },
     "2026-06-04": {
      "n": "Corpus Christi, ponto facultativo (Portaria TRE-PB/PTRE/ASPRE 403/2025)"
+    },
+    "2026-06-05": {
+     "n": "Ponto facultativo após Corpus Christi (notícia oficial do TRE-PB de junho/2026)"
     },
     "2026-06-23": {
      "n": "Festejos Juninos, ponto facultativo (Portaria TRE-PB/PTRE/ASPRE 403/2025)"
@@ -1051,7 +1057,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados de 2026 aplicados (Portaria TRE-PB/PTRE/ASPRE 403/2025). Falta a portaria de 2027."
+   "pendente": "Feriados de 2026 aplicados (Portaria TRE-PB/PTRE/ASPRE 403/2025, mais o ponto facultativo de 5/6, noticiado pelo Tribunal). A Portaria 403/2025 foi alterada pela Portaria TRE-PB 16/2026, de janeiro, cujo texto não abriu: confira. Falta a portaria de 2027."
   },
   {
    "id": "tre-pe",

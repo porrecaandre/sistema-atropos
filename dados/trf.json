@@ -155,8 +155,8 @@
    "nome": "TRF da 6ª Região",
    "dias": {
     "2026-02-18": {
-     "n": "Quarta-feira de Cinzas, expediente a partir das 14h (Portaria Presi TRF6 1/2026)",
-     "red": true
+     "n": "Quarta-feira de Cinzas, ponto facultativo e prazos suspensos (Portaria Conjunta Presi/Coger TRF6 3/2026)",
+     "susp": true
     },
     "2026-04-20": {
      "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
@@ -345,6 +345,10 @@
    "fer": [],
    "conf": [],
    "dias": {
+    "2026-02-13": {
+     "n": "Expediente presencial e prazos suspensos no TRF6 e em Belo Horizonte (Portaria Conjunta Presi/Coger TRF6 3/2026)",
+     "susp": true
+    },
     "2026-08-15": {
      "n": "Assunção de Nossa Senhora (Portaria Presi TRF6 1/2026, art. 2º)"
     }
@@ -472,8 +476,8 @@
    "trf": "TRF6"
   }
  ],
- "atualizado_em": "2026-12-22",
- "verificado_em": "2026-12-22",
+ "atualizado_em": "2026-12-23",
+ "verificado_em": "2026-12-23",
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {
