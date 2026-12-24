@@ -294,8 +294,18 @@
     "2026-06-04": {
      "n": "Corpus Christi (Portaria TRE-MA 10/2026)"
     },
+    "2026-10-05": {
+     "n": "Ponto facultativo, dia seguinte ao 1º turno (Portaria TRE-MA 120/2026)"
+    },
+    "2026-10-26": {
+     "n": "Ponto facultativo, dia seguinte ao 2º turno (Portaria TRE-MA 124/2026)"
+    },
     "2026-10-28": {
-     "n": "Dia do Servidor Público, ponto facultativo (Portaria TRE-MA 10/2026)"
+     "n": "Expediente normal: Dia do Servidor transferido para 3/11 (Portaria TRE-MA 126/2026)",
+     "util": true
+    },
+    "2026-11-03": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria TRE-MA 126/2026)"
     }
    }
   },
@@ -1031,7 +1041,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados de 2026 aplicados (Portaria TRE-MA 10/2026). Corpus Christi lançado só para 2026; conferir a portaria de 2027."
+   "pendente": "Feriados de 2026 aplicados (Portaria TRE-MA 10/2026, com as datas das ementas das Portarias 120, 124 e 126/2026). A Portaria 60/2026 alterou o horário do expediente em 24/6/2026, sem reflexo no cálculo, porque o texto não abriu. O calendário de 2027 já foi publicado (Portaria TRE-MA 144/2026), mas o texto com as datas também não abriu: confira no site do TRE-MA, inclusive quanto a Corpus Christi."
   },
   {
    "id": "tre-mg",
