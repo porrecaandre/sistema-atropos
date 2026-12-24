@@ -1,7 +1,7 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-22",
+ "atualizado_em": "2026-12-24",
  "verificado_em": "2026-12-24",
  "tribunais": {
   "TRF1": {
@@ -118,33 +118,38 @@
    "nome": "São Luís",
    "uf": "MA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     29,
+     "São Pedro, feriado municipal (título de notícia oficial da Justiça Federal no Maranhão; Portaria TRE-MA 10/2026)"
+    ],
     [
      7,
      28,
-     "Adesão do Maranhão à Independência (estadual)"
+     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
     ],
     [
      9,
      8,
-     "Fundação de São Luís"
+     "Feriado municipal de São Luís (título de notícia oficial da Justiça Federal no Maranhão, setembro/2025; Portaria TRE-MA 10/2026)"
     ]
    ],
-   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
+   "pendente": "A portaria anual da Seção Judiciária não abriu. Feriados locais aplicados conforme os títulos de notícias oficiais da Seção Judiciária e a Portaria TRE-MA 10/2026. Confira no site da Justiça Federal no Maranhão."
   },
   {
    "id": "ma-bacabal",
    "nome": "Bacabal",
    "uf": "MA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      7,
      28,
-     "Adesão do Maranhão à Independência (estadual)"
-    ],
+     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
+    ]
+   ],
+   "conf": [
     [
      4,
      17,
@@ -154,22 +159,28 @@
      10,
      1,
      "Santa Terezinha, padroeira"
+    ],
+    [
+     6,
+     29,
+     "São Pedro (título de notícia oficial da Justiça Federal no Maranhão, sem o ano)"
     ]
    ],
-   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
+   "pendente": "A portaria anual da Seção Judiciária não abriu. Aplicado só o feriado estadual de 28/7, que consta de títulos de notícias e avisos oficiais da Seção Judiciária. Os demais feriados, localizados na lista do MPF no Maranhão (Portaria PRMA 4/2026) ou em títulos sem o ano, ficam a confirmar e não entram no cálculo. Confira no site da Justiça Federal no Maranhão."
   },
   {
    "id": "ma-balsas",
    "nome": "Balsas",
    "uf": "MA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      7,
      28,
-     "Adesão do Maranhão à Independência (estadual)"
-    ],
+     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
+    ]
+   ],
+   "conf": [
     [
      3,
      22,
@@ -179,27 +190,33 @@
      6,
      13,
      "Santo Antônio, padroeiro"
+    ],
+    [
+     6,
+     12,
+     "Feriado em Balsas (título de aviso oficial da Justiça Federal no Maranhão, sem o ano)"
     ]
    ],
-   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
+   "pendente": "A portaria anual da Seção Judiciária não abriu. Aplicado só o feriado estadual de 28/7, que consta de títulos de notícias e avisos oficiais da Seção Judiciária. Os demais feriados, localizados na lista do MPF no Maranhão (Portaria PRMA 4/2026) ou em títulos sem o ano, ficam a confirmar e não entram no cálculo. Confira no site da Justiça Federal no Maranhão."
   },
   {
    "id": "ma-caxias",
    "nome": "Caxias",
    "uf": "MA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
-    [
-     7,
-     28,
-     "Adesão do Maranhão à Independência (estadual)"
-    ],
+   "fer": [
     [
      3,
      19,
-     "São José, padroeiro"
+     "São José, feriado em Caxias (título de aviso oficial da Justiça Federal no Maranhão, março/2026)"
     ],
+    [
+     7,
+     28,
+     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
+    ]
+   ],
+   "conf": [
     [
      8,
      1,
@@ -209,22 +226,28 @@
      10,
      4,
      "São Francisco"
+    ],
+    [
+     6,
+     29,
+     "São Pedro (título de notícia oficial da Justiça Federal no Maranhão, sem o ano)"
     ]
    ],
-   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
+   "pendente": "A portaria anual da Seção Judiciária não abriu. Aplicados só os feriados de 28/7 (estadual) e de 19/3 (municipal), que constam de títulos de notícias e avisos oficiais da Seção Judiciária. Os demais feriados, localizados na lista do MPF no Maranhão (Portaria PRMA 4/2026) ou em títulos sem o ano, ficam a confirmar e não entram no cálculo. Confira no site da Justiça Federal no Maranhão."
   },
   {
    "id": "ma-imperatriz",
    "nome": "Imperatriz",
    "uf": "MA",
    "trf": "TRF1",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      7,
      28,
-     "Adesão do Maranhão à Independência (estadual)"
-    ],
+     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
+    ]
+   ],
+   "conf": [
     [
      7,
      16,
@@ -236,7 +259,7 @@
      "Santa Teresa d'Ávila, padroeira"
     ]
    ],
-   "pendente": "Feriados municipais e estaduais localizados apenas na lista do MPF no Maranhão (Portaria PRMA 4/2026), sem portaria da Seção Judiciária. Ficam a confirmar e não entram no cálculo: clique para acrescentar se não houver expediente."
+   "pendente": "A portaria anual da Seção Judiciária não abriu. Aplicado só o feriado estadual de 28/7, que consta de títulos de notícias e avisos oficiais da Seção Judiciária. Os demais feriados, localizados na lista do MPF no Maranhão (Portaria PRMA 4/2026) ou em títulos sem o ano, ficam a confirmar e não entram no cálculo. Confira no site da Justiça Federal no Maranhão."
   },
   {
    "id": "pi-teresina",
@@ -973,6 +996,11 @@
      3,
      25,
      "Data Magna do Ceará (estadual)"
+    ],
+    [
+     12,
+     13,
+     "Feriado municipal de Limoeiro do Norte (título de notícia oficial da JFCE, sem o ano)"
     ]
    ],
    "pendente": true
@@ -1018,6 +1046,11 @@
      3,
      25,
      "Data Magna do Ceará (estadual)"
+    ],
+    [
+     7,
+     5,
+     "Feriado municipal de Sobral (título de notícia oficial da JFCE, sem o ano)"
     ]
    ],
    "pendente": true
