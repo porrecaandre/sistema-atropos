@@ -18,6 +18,9 @@
     "2026-06-05": {
      "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
     },
+    "2026-06-29": {
+     "n": "Ponto facultativo; prazos prorrogados (Portaria Presi TRF1 380/2026)"
+    },
     "2026-08-10": {
      "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
     },
@@ -57,6 +60,9 @@
     },
     "2026-06-04": {
      "n": "Corpus Christi, ponto facultativo (Portarias PRES/TRF2 843 e 844/2025)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo (Portaria PRES/TRF2 338/2026)"
     },
     "2026-10-30": {
      "n": "Dia do Servidor, ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
@@ -112,6 +118,14 @@
   "TRF4": {
    "nome": "TRF da 4ª Região",
    "dias": {
+    "2026-06-24": {
+     "n": "Prazos suspensos, expediente reduzido na 4ª Região (Portaria TRF4 449/2026)",
+     "susp": true
+    },
+    "2026-06-29": {
+     "n": "Prazos suspensos, expediente reduzido na 4ª Região (Portaria TRF4 531/2026)",
+     "susp": true
+    },
     "2026-10-21": {
      "n": "Prazos suspensos no eproc: interrupção do acesso externo aos sistemas (Portaria TRF4 917/2026)",
      "susp": true
@@ -166,6 +180,9 @@
     },
     "2026-06-05": {
      "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo (Portaria Conjunta Presi/Coger TRF6 10/2026)"
     },
     "2026-08-10": {
      "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
@@ -484,8 +501,8 @@
    "trf": "TRF6"
   }
  ],
- "atualizado_em": "2026-12-24",
- "verificado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
+ "verificado_em": "2026-12-25",
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {

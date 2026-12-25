@@ -1,12 +1,20 @@
 {
  "regiao": "sul",
  "nome": "Sul",
- "atualizado_em": "2026-12-15",
- "verificado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
+ "verificado_em": "2026-12-25",
  "tribunais": {
   "TRF4": {
    "nome": "TRF da 4ª Região",
    "dias": {
+    "2026-06-24": {
+     "n": "Prazos suspensos, expediente reduzido na 4ª Região (Portaria TRF4 449/2026)",
+     "susp": true
+    },
+    "2026-06-29": {
+     "n": "Prazos suspensos, expediente reduzido na 4ª Região (Portaria TRF4 531/2026)",
+     "susp": true
+    },
     "2026-10-21": {
      "n": "Prazos suspensos no eproc: interrupção do acesso externo aos sistemas (Portaria TRF4 917/2026)",
      "susp": true

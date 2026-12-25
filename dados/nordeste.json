@@ -1,8 +1,8 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-24",
- "verificado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
+ "verificado_em": "2026-12-25",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -19,6 +19,9 @@
     },
     "2026-06-05": {
      "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo; prazos prorrogados (Portaria Presi TRF1 380/2026)"
     },
     "2026-08-10": {
      "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
@@ -108,6 +111,19 @@
     },
     "2026-10-30": {
      "n": "Dia do Servidor Público, transferido de 28/10 (Portaria DF JFSE 44/2026)"
+    }
+   }
+  },
+  "BA": {
+   "dias": {
+    "2026-02-13": {
+     "n": "Expediente suspenso, Carnaval (notícia oficial da Seção Judiciária da Bahia, fevereiro/2026)"
+    },
+    "2026-06-22": {
+     "n": "Sem expediente, festejos juninos (notícia oficial da Seção Judiciária da Bahia, junho/2026)"
+    },
+    "2026-06-23": {
+     "n": "Sem expediente, festejos juninos (notícia oficial da Seção Judiciária da Bahia, junho/2026)"
     }
    }
   }
@@ -694,7 +710,13 @@
      "N. Sra. da Vitória (Portaria SJBA-Diref 25/2025)"
     ]
    ],
-   "conf": []
+   "conf": [],
+   "dias": {
+    "2026-02-13": {
+     "n": "Expediente normal em Ilhéus (notícia oficial da Seção Judiciária da Bahia, fevereiro/2026)",
+     "util": true
+    }
+   }
   },
   {
    "id": "ba-irece",

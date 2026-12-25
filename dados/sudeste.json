@@ -1,8 +1,8 @@
 {
  "regiao": "sudeste",
  "nome": "Sudeste",
- "atualizado_em": "2026-12-23",
- "verificado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
+ "verificado_em": "2026-12-25",
  "tribunais": {
   "TRF2": {
    "nome": "TRF da 2ª Região",
@@ -13,6 +13,9 @@
     },
     "2026-06-04": {
      "n": "Corpus Christi, ponto facultativo (Portarias PRES/TRF2 843 e 844/2025)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo (Portaria PRES/TRF2 338/2026)"
     },
     "2026-10-30": {
      "n": "Dia do Servidor, ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
@@ -80,6 +83,9 @@
     },
     "2026-06-05": {
      "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo (Portaria Conjunta Presi/Coger TRF6 10/2026)"
     },
     "2026-08-10": {
      "n": "Ponto facultativo (Portaria Presi TRF6 1/2026)"
@@ -2780,12 +2786,6 @@
   }
  ],
  "avisos": [
-  {
-   "ufs": [
-    "ES"
-   ],
-   "texto": "<b>Espírito Santo.</b> Pontos facultativos de 2026 da Seção Judiciária ainda não confirmados. Confira as portarias da JFES."
-  },
   {
    "texto": "<b>Caixa Econômica Federal (6ª Região).</b> Prazos processuais suspensos de 4 a 11/12/2026 nos processos em que a Caixa é parte ou terceira interessada, no TRF6, na Seção Judiciária de Minas Gerais, nos Juizados Especiais Federais e nas Turmas Recursais (Portaria PRESI TRF6 310/2026, publicada no DOU de 7/12/2026; site do TRF6 inacessível para conferência). A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
    "desde": "2026-12-04",

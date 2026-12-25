@@ -1,8 +1,8 @@
 {
  "regiao": "centro-oeste",
  "nome": "Centro-Oeste",
- "atualizado_em": "2026-12-14",
- "verificado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
+ "verificado_em": "2026-12-25",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -19,6 +19,9 @@
     },
     "2026-06-05": {
      "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo; prazos prorrogados (Portaria Presi TRF1 380/2026)"
     },
     "2026-08-10": {
      "n": "Ponto facultativo (Portaria Presi TRF1 5/2026)"

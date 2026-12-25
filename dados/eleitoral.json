@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-24",
- "verificado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
+ "verificado_em": "2026-12-25",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -727,6 +727,9 @@
     },
     "2026-06-05": {
      "n": "Ponto facultativo (Portaria TRE-SP 122/2026)"
+    },
+    "2026-06-29": {
+     "n": "Ponto facultativo; prazos prorrogados (Portaria TRE-SP 218/2026)"
     },
     "2026-07-10": {
      "n": "Ponto facultativo (Portaria TRE-SP 122/2026)"
