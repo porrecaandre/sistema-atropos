@@ -180,8 +180,14 @@
   "TRE-DF": {
    "nome": "TRE-DF",
    "dias": {
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria Conjunta TRE-DF 16/2025)"
+    },
+    "2026-06-04": {
+     "n": "Corpus Christi, ponto facultativo (Portaria Conjunta TRE-DF 16/2025)"
+    },
     "2026-06-05": {
-     "n": "Ponto facultativo (notícia oficial do TRE-DF, junho/2026)"
+     "n": "Ponto facultativo (Portaria Conjunta TRE-DF 16/2025, alterada pela 10/2026)"
     },
     "2026-06-29": {
      "n": "Ponto facultativo (Portaria Conjunta TRE-DF 12/2026 e notícia oficial)"
@@ -191,6 +197,12 @@
     },
     "2026-10-26": {
      "n": "Ponto facultativo, dia seguinte ao 2º turno (Portaria Conjunta TRE-DF 21/2026)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (Portaria Conjunta TRE-DF 16/2025)"
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portaria Conjunta TRE-DF 16/2025, alterada pela 27/2026)"
     }
    }
   },
@@ -306,6 +318,15 @@
     },
     "2026-11-03": {
      "n": "Dia do Servidor Público, transferido de 28/10 (Portaria TRE-MA 126/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-MA 144/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi (Portaria TRE-MA 144/2026)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria TRE-MA 144/2026)"
     }
    }
   },
@@ -623,7 +644,15 @@
   },
   "TRE-RR": {
    "nome": "TRE-RR",
-   "dias": {}
+   "dias": {
+    "2026-11-26": {
+     "n": "Prazos processuais e expediente suspensos em toda a Justiça Eleitoral de Roraima (Portaria TRE-RR 490/2026)",
+     "susp": true
+    },
+    "2026-12-07": {
+     "n": "Ponto facultativo (Portaria TRE-RR 495/2026)"
+    }
+   }
   },
   "TRE-RS": {
    "nome": "TRE-RS",
@@ -984,7 +1013,7 @@
    "trf": "TRE-DF",
    "fer": [],
    "conf": [],
-   "pendente": "Aplicadas só as datas de 2026 que constam de ementas e notícias oficiais do TRE-DF. Os calendários de 2026 (Portaria Conjunta 16/2025, alterada pelas de nº 2, 10 e 27/2026) e de 2027 (Portaria Conjunta 29/2026) já foram publicados, mas o texto com as datas não abriu. Confira no site do TRE-DF."
+   "pendente": "Feriados e pontos facultativos de 2026 aplicados (Portaria Conjunta TRE-DF 16/2025, com as alterações das Portarias Conjuntas 2, 10 e 27/2026, mais as datas das Portarias Conjuntas 12 e 21/2026). O calendário de 2027 já foi publicado (Portaria Conjunta 29/2026), mas o texto com as datas não abriu. Confira no site do TRE-DF."
   },
   {
    "id": "tre-es",
@@ -1030,21 +1059,21 @@
     [
      6,
      29,
-     "São Pedro, feriado municipal de São Luís (Portaria TRE-MA 10/2026)"
+     "São Pedro, feriado municipal de São Luís (Portarias TRE-MA 10/2026 e 144/2026)"
     ],
     [
      7,
      28,
-     "Adesão do Maranhão à Independência (feriado estadual; Portaria TRE-MA 10/2026)"
+     "Adesão do Maranhão à Independência (feriado estadual; Portarias TRE-MA 10/2026 e 144/2026)"
     ],
     [
      9,
      8,
-     "Natividade de Nossa Senhora, feriado municipal de São Luís (Portaria TRE-MA 10/2026)"
+     "Natividade de Nossa Senhora, feriado municipal de São Luís (Portarias TRE-MA 10/2026 e 144/2026)"
     ]
    ],
    "conf": [],
-   "pendente": "Feriados de 2026 aplicados (Portaria TRE-MA 10/2026, com as datas das ementas das Portarias 120, 124 e 126/2026). A Portaria 60/2026 alterou o horário do expediente em 24/6/2026, sem reflexo no cálculo, porque o texto não abriu. O calendário de 2027 já foi publicado (Portaria TRE-MA 144/2026), mas o texto com as datas também não abriu: confira no site do TRE-MA, inclusive quanto a Corpus Christi."
+   "pendente": "Feriados de 2026 (Portaria TRE-MA 10/2026, com as datas das ementas das Portarias 120, 124 e 126/2026) e de 2027 (Portaria TRE-MA 144/2026) aplicados. A Portaria 60/2026 alterou o horário do expediente em 24/6/2026, sem reflexo no cálculo, porque o texto não abriu. Os feriados municipais de 29/6 e 8/9 valem para São Luís: fora da capital, seguem-se os do município."
   },
   {
    "id": "tre-mg",
@@ -1446,9 +1475,9 @@
    "trf": "TRE-RR"
   },
   {
-   "texto": "<b>TRE-RR.</b> Expediente suspenso em 26/11/2026 na sede e em todas as zonas eleitorais, com disposição sobre a suspensão dos prazos processuais (Portaria TRE-RR 490/2026), e ponto facultativo em 7/12/2026 em todas as unidades da Justiça Eleitoral de Roraima (Portaria TRE-RR 495/2026), segundo as ementas publicadas no site do Tribunal; o texto integral não abriu. As datas não entram no cálculo; no período eleitoral os prazos correm sem prorrogação. Confira se houve prorrogação de prazos que começaram ou terminaram nesses dias.",
+   "texto": "<b>TRE-RR.</b> Todos os prazos processuais foram suspensos em 26/11/2026, e os que terminariam nesse dia foram prorrogados para 27/11/2026 (Portaria TRE-RR 490/2026). A data já entra no cálculo dos prazos comuns; na contagem contínua do período eleitoral, por cautela, a suspensão não é descontada. Confira os prazos eleitorais que correram nesse dia.",
    "desde": "2026-11-26",
-   "ate": "2026-12-07",
+   "ate": "2026-11-26",
    "ufs": [
     "RR"
    ],
