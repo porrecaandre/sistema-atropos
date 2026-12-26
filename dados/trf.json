@@ -326,15 +326,25 @@
    "nome": "TRF5 · Recife/PE",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     7,
+     16,
+     "N. Sra. do Carmo (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": "Datas do Ato TRF5 219/2026 (sede do tribunal) aplicadas; falta a portaria da Seção Judiciária de Pernambuco.",
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas do Tribunal (Atos TRF5 219 e 567/2026) também estão aplicadas.",
    "dias": {
     "2026-03-06": {
      "n": "Data Magna de Pernambuco (Ato TRF5 219/2026)"
@@ -501,8 +511,8 @@
    "trf": "TRF6"
   }
  ],
- "atualizado_em": "2026-12-25",
- "verificado_em": "2026-12-25",
+ "atualizado_em": "2026-12-26",
+ "verificado_em": "2026-12-26",
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {

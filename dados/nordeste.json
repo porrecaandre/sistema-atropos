@@ -1,8 +1,8 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-25",
- "verificado_em": "2026-12-25",
+ "atualizado_em": "2026-12-26",
+ "verificado_em": "2026-12-26",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -151,7 +151,7 @@
      "Feriado municipal de São Luís (título de notícia oficial da Justiça Federal no Maranhão, setembro/2025; Portaria TRE-MA 10/2026)"
     ]
    ],
-   "pendente": "A portaria anual da Seção Judiciária não abriu. Feriados locais aplicados conforme os títulos de notícias oficiais da Seção Judiciária e a Portaria TRE-MA 10/2026. Confira no site da Justiça Federal no Maranhão."
+   "pendente": "Feriados locais aplicados conforme a Portaria SJMA-Diref 2/2022 (calendário de 2022), títulos de notícias oficiais da Seção Judiciária e a Portaria TRE-MA 10/2026. As portarias mais recentes da Seção Judiciária não abriram: confira se houve alteração."
   },
   {
    "id": "ma-bacabal",
@@ -160,29 +160,28 @@
    "trf": "TRF1",
    "fer": [
     [
-     7,
-     28,
-     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
-    ]
-   ],
-   "conf": [
-    [
      4,
      17,
-     "Fundação de Bacabal"
-    ],
-    [
-     10,
-     1,
-     "Santa Terezinha, padroeira"
+     "Fundação de Bacabal (feriado municipal, Portaria SJMA-Diref 2/2022)"
     ],
     [
      6,
      29,
-     "São Pedro (título de notícia oficial da Justiça Federal no Maranhão, sem o ano)"
+     "São Pedro (feriado municipal, Portaria SJMA-Diref 2/2022)"
+    ],
+    [
+     7,
+     28,
+     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
+    ],
+    [
+     10,
+     1,
+     "Santa Terezinha, padroeira (feriado municipal, Portaria SJMA-Diref 2/2022)"
     ]
    ],
-   "pendente": "A portaria anual da Seção Judiciária não abriu. Aplicado só o feriado estadual de 28/7, que consta de títulos de notícias e avisos oficiais da Seção Judiciária. Os demais feriados, localizados na lista do MPF no Maranhão (Portaria PRMA 4/2026) ou em títulos sem o ano, ficam a confirmar e não entram no cálculo. Confira no site da Justiça Federal no Maranhão."
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração."
   },
   {
    "id": "ma-balsas",
@@ -191,29 +190,28 @@
    "trf": "TRF1",
    "fer": [
     [
+     3,
+     22,
+     "Fundação de Balsas (feriado municipal, Portaria SJMA-Diref 2/2022)"
+    ],
+    [
+     6,
+     12,
+     "Santo Antônio, padroeiro (feriado municipal, Portaria SJMA-Diref 2/2022)"
+    ],
+    [
+     6,
+     13,
+     "Santo Antônio, padroeiro (feriado municipal, Portaria SJMA-Diref 2/2022)"
+    ],
+    [
      7,
      28,
      "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
     ]
    ],
-   "conf": [
-    [
-     3,
-     22,
-     "Fundação de Balsas"
-    ],
-    [
-     6,
-     13,
-     "Santo Antônio, padroeiro"
-    ],
-    [
-     6,
-     12,
-     "Feriado em Balsas (título de aviso oficial da Justiça Federal no Maranhão, sem o ano)"
-    ]
-   ],
-   "pendente": "A portaria anual da Seção Judiciária não abriu. Aplicado só o feriado estadual de 28/7, que consta de títulos de notícias e avisos oficiais da Seção Judiciária. Os demais feriados, localizados na lista do MPF no Maranhão (Portaria PRMA 4/2026) ou em títulos sem o ano, ficam a confirmar e não entram no cálculo. Confira no site da Justiça Federal no Maranhão."
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração."
   },
   {
    "id": "ma-caxias",
@@ -227,29 +225,28 @@
      "São José, feriado em Caxias (título de aviso oficial da Justiça Federal no Maranhão, março/2026)"
     ],
     [
+     6,
+     29,
+     "São Pedro (feriado municipal, Portaria SJMA-Diref 2/2022)"
+    ],
+    [
      7,
      28,
      "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
-    ]
-   ],
-   "conf": [
+    ],
     [
      8,
      1,
-     "Adesão de Caxias à Independência"
+     "Adesão de Caxias à Independência (feriado municipal, Portaria SJMA-Diref 2/2022)"
     ],
     [
      10,
      4,
-     "São Francisco"
-    ],
-    [
-     6,
-     29,
-     "São Pedro (título de notícia oficial da Justiça Federal no Maranhão, sem o ano)"
+     "São Francisco (feriado municipal, Portaria SJMA-Diref 2/2022)"
     ]
    ],
-   "pendente": "A portaria anual da Seção Judiciária não abriu. Aplicados só os feriados de 28/7 (estadual) e de 19/3 (municipal), que constam de títulos de notícias e avisos oficiais da Seção Judiciária. Os demais feriados, localizados na lista do MPF no Maranhão (Portaria PRMA 4/2026) ou em títulos sem o ano, ficam a confirmar e não entram no cálculo. Confira no site da Justiça Federal no Maranhão."
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração. A lista de 2022 não traz para Caxias os feriados de 19/3 e 28/7, aplicados com base em títulos de avisos e notícias oficiais."
   },
   {
    "id": "ma-imperatriz",
@@ -259,23 +256,22 @@
    "fer": [
     [
      7,
-     28,
-     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
-    ]
-   ],
-   "conf": [
+     16,
+     "Fundação de Imperatriz (feriado municipal, Portaria SJMA-Diref 2/2022)"
+    ],
     [
      7,
-     16,
-     "Fundação de Imperatriz"
+     28,
+     "Adesão do Maranhão à Independência, feriado estadual (título de notícia oficial da Justiça Federal no Maranhão, \"28 de julho: feriado na JFMA\")"
     ],
     [
      10,
      15,
-     "Santa Teresa d'Ávila, padroeira"
+     "Santa Teresa d'Ávila, padroeira (feriado municipal, Portaria SJMA-Diref 2/2022)"
     ]
    ],
-   "pendente": "A portaria anual da Seção Judiciária não abriu. Aplicado só o feriado estadual de 28/7, que consta de títulos de notícias e avisos oficiais da Seção Judiciária. Os demais feriados, localizados na lista do MPF no Maranhão (Portaria PRMA 4/2026) ou em títulos sem o ano, ficam a confirmar e não entram no cálculo. Confira no site da Justiça Federal no Maranhão."
+   "conf": [],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração."
   },
   {
    "id": "pi-teresina",
@@ -1097,90 +1093,131 @@
    "nome": "Natal",
    "uf": "RN",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      10,
      3,
-     "Mártires de Cunhaú e Uruaçu (estadual)"
+     "Protomártires de Cunhaú e Uruaçu (feriado estadual, Lei Estadual 8.913/2006, calendário forense da JFRN de 2025)"
+    ],
+    [
+     11,
+     21,
+     "N. Sra. da Apresentação, padroeira (feriado municipal, calendário forense da JFRN de 2025)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
   },
   {
    "id": "rn-assu",
    "nome": "Assu",
    "uf": "RN",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     6,
+     24,
+     "São João Batista (feriado municipal, calendário forense da JFRN de 2025)"
+    ],
     [
      10,
      3,
-     "Mártires de Cunhaú e Uruaçu (estadual)"
+     "Protomártires de Cunhaú e Uruaçu (feriado estadual, Lei Estadual 8.913/2006, calendário forense da JFRN de 2025)"
+    ],
+    [
+     10,
+     16,
+     "Emancipação de Assu (feriado municipal, calendário forense da JFRN de 2025)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
   },
   {
    "id": "rn-caico",
    "nome": "Caicó",
    "uf": "RN",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      10,
      3,
-     "Mártires de Cunhaú e Uruaçu (estadual)"
+     "Protomártires de Cunhaú e Uruaçu (feriado estadual, Lei Estadual 8.913/2006, calendário forense da JFRN de 2025)"
+    ],
+    [
+     12,
+     16,
+     "Emancipação de Caicó (feriado municipal, calendário forense da JFRN de 2025)"
     ]
    ],
-   "pendente": true
+   "conf": [
+    [
+     7,
+     28,
+     "Feirinha de Sant'Ana (data de 2025; pode variar a cada ano)"
+    ]
+   ],
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O feriado da Feirinha de Sant'Ana (28/7 em 2025) pode ter data variável e também não entra."
   },
   {
    "id": "rn-cearamirim",
    "nome": "Ceará-Mirim",
    "uf": "RN",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     7,
+     30,
+     "Emancipação de Ceará-Mirim (feriado municipal, calendário forense da JFRN de 2025)"
+    ],
     [
      10,
      3,
-     "Mártires de Cunhaú e Uruaçu (estadual)"
+     "Protomártires de Cunhaú e Uruaçu (feriado estadual, Lei Estadual 8.913/2006, calendário forense da JFRN de 2025)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
   },
   {
    "id": "rn-mossoro",
    "nome": "Mossoró",
    "uf": "RN",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      10,
      3,
-     "Mártires de Cunhaú e Uruaçu (estadual)"
+     "Protomártires de Cunhaú e Uruaçu (feriado estadual, Lei Estadual 8.913/2006, calendário forense da JFRN de 2025)"
+    ],
+    [
+     12,
+     13,
+     "Dia da Padroeira (feriado municipal, calendário forense da JFRN de 2025)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
   },
   {
    "id": "rn-paudosferros",
    "nome": "Pau dos Ferros",
    "uf": "RN",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     9,
+     4,
+     "Emancipação de Pau dos Ferros (feriado municipal, calendário forense da JFRN de 2025)"
+    ],
     [
      10,
      3,
-     "Mártires de Cunhaú e Uruaçu (estadual)"
+     "Protomártires de Cunhaú e Uruaçu (feriado estadual, Lei Estadual 8.913/2006, calendário forense da JFRN de 2025)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
   },
   {
    "id": "pb-joaopessoa",
@@ -1367,15 +1404,25 @@
    "nome": "Recife",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     7,
+     16,
+     "N. Sra. do Carmo (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": "Datas do Ato TRF5 219/2026 (sede do tribunal) aplicadas; falta a portaria da Seção Judiciária de Pernambuco.",
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas do Tribunal (Atos TRF5 219 e 567/2026) também estão aplicadas.",
    "dias": {
     "2026-03-06": {
      "n": "Data Magna de Pernambuco (Ato TRF5 219/2026)"
@@ -1408,165 +1455,353 @@
    "nome": "Arcoverde",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     9,
+     11,
+     "Emancipação de Arcoverde (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     9,
+     23,
+     "Padroeira de Arcoverde (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração.",
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ]
+   ]
   },
   {
    "id": "pe-cabodesantoagostinho",
    "nome": "Cabo de Santo Agostinho",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     13,
+     "Santo Antônio (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     7,
+     9,
+     "Fundação do Cabo de Santo Agostinho (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     10,
+     31,
+     "Reforma Protestante (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
   },
   {
    "id": "pe-caruaru",
    "nome": "Caruaru",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     5,
+     18,
+     "Emancipação de Caruaru (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     29,
+     "São Pedro (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     9,
+     15,
+     "N. Sra. das Dores (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
   },
   {
    "id": "pe-garanhuns",
    "nome": "Garanhuns",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     2,
+     4,
+     "Emancipação de Garanhuns (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     13,
+     "Santo Antônio (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
   },
   {
    "id": "pe-goiana",
    "nome": "Goiana",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
   },
   {
    "id": "pe-jaboataodosguararapes",
    "nome": "Jaboatão dos Guararapes",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     1,
+     15,
+     "Santo Amaro (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     5,
+     4,
+     "Fundação de Jaboatão dos Guararapes (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [
+    [
+     4,
+     28,
+     "N. Sra. dos Prazeres (data de 2025; pode variar com a Páscoa)"
+    ]
+   ],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. O feriado de N. Sra. dos Prazeres (28/4 em 2025) pode ter data móvel e não entra no cálculo."
   },
   {
    "id": "pe-ouricuri",
    "nome": "Ouricuri",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
+    [
+     1,
+     20,
+     "São Sebastião (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     2,
+     3,
+     "São Brás (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     5,
+     14,
+     "Emancipação de Ouricuri (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     7,
+     16,
+     "N. Sra. do Carmo (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
   },
   {
    "id": "pe-palmares",
    "nome": "Palmares",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     9,
+     "Emancipação de Palmares (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
   },
   {
    "id": "pe-petrolina",
    "nome": "Petrolina",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     8,
+     15,
+     "N. Sra. Rainha dos Anjos (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     9,
+     21,
+     "Emancipação de Petrolina (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração.",
+   "mov": [
+    [
+     "cc",
+     "Corpus Christi (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ]
+   ]
   },
   {
    "id": "pe-salgueiro",
    "nome": "Salgueiro",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     4,
+     30,
+     "Emancipação de Salgueiro (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     13,
+     "Santo Antônio (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
   },
   {
    "id": "pe-serratalhada",
    "nome": "Serra Talhada",
    "uf": "PE",
    "trf": "TRF5",
-   "fer": [],
-   "conf": [
+   "fer": [
     [
      3,
      6,
-     "Data Magna de Pernambuco (estadual)"
+     "Data Magna de Pernambuco (feriado estadual, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     5,
+     6,
+     "Emancipação de Serra Talhada (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     6,
+     24,
+     "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
+    ],
+    [
+     9,
+     8,
+     "N. Sra. da Penha (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "pendente": true
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
   },
   {
    "id": "al-maceio",
