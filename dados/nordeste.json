@@ -63,9 +63,6 @@
     "2026-06-04": {
      "n": "Corpus Christi, ponto facultativo (Ato TRF5 219/2026)"
     },
-    "2026-10-28": {
-     "n": "Dia do Servidor, ponto facultativo (Ato TRF5 219/2026)"
-    },
     "2027-02-10": {
      "n": "Quarta-feira de Cinzas, ponto facultativo (Ato da Presidência TRF5 567/2026)",
      "red": true
@@ -91,6 +88,9 @@
     },
     "2026-09-16": {
      "n": "Emancipação Política de Alagoas (Portaria JFAL 199/2025)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10; prazos prorrogados para 3/11 (Portaria JFAL 139/2026, com base em ato da Presidência do TRF5)"
     },
     "2027-06-24": {
      "n": "São João (Portaria JFAL 175/2026)"
@@ -124,6 +124,30 @@
     },
     "2026-06-23": {
      "n": "Sem expediente, festejos juninos (notícia oficial da Seção Judiciária da Bahia, junho/2026)"
+    }
+   }
+  },
+  "CE": {
+   "dias": {
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10; prazos prorrogados para 3/11 (Portaria da Direção do Foro JFCE 136/2026)"
+    }
+   }
+  },
+  "PB": {
+   "dias": {
+    "2026-06-23": {
+     "n": "Véspera de São João, ponto facultativo (Portaria da Direção do Foro SJPB 1/2026; Ato TRF5 626/2025)"
+    },
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10; prazos prorrogados para 3/11 (comunicado da Justiça Federal na Paraíba divulgado pela imprensa, outubro/2026; ato não localizado)"
+    }
+   }
+  },
+  "PE": {
+   "dias": {
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (notícia do MPF na 5ª Região sobre a decisão do TRF5 e título de notícia da JFPE, outubro/2026)"
     }
    }
   }
@@ -941,7 +965,12 @@
      "N. Sra. da Assunção (municipal)"
     ]
    ],
-   "pendente": "Feriados de Fortaleza localizados apenas no calendário do TRE-CE (Portaria Conjunta 7/2025); a portaria da Seção Judiciária do Ceará não pôde ser consultada. Ficam a confirmar e não entram no cálculo."
+   "pendente": "Aplicados o feriado municipal de 13/4/2026 (Portaria JFCE 74/2026) e o Dia do Servidor em 30/10/2026 (Portaria JFCE 136/2026). Os demais feriados de Fortaleza foram localizados apenas no calendário do TRE-CE (Portaria Conjunta 7/2025) e não entram no cálculo: confira as Portarias JFCE 156 e 190/2025, que não abriram.",
+   "dias": {
+    "2026-04-13": {
+     "n": "300 anos de Fortaleza, feriado municipal; prazos prorrogados (Portaria da Direção do Foro JFCE 74/2026)"
+    }
+   }
   },
   {
    "id": "ce-crateus",
@@ -1106,7 +1135,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O TRF5 transferiu o Dia do Servidor de 2026 de 28 para 30/10; o ato da Seção Judiciária não abriu, e nenhuma das duas datas entra no cálculo no Rio Grande do Norte."
   },
   {
    "id": "rn-assu",
@@ -1131,7 +1160,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O TRF5 transferiu o Dia do Servidor de 2026 de 28 para 30/10; o ato da Seção Judiciária não abriu, e nenhuma das duas datas entra no cálculo no Rio Grande do Norte."
   },
   {
    "id": "rn-caico",
@@ -1157,7 +1186,7 @@
      "Feirinha de Sant'Ana (data de 2025; pode variar a cada ano)"
     ]
    ],
-   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O feriado da Feirinha de Sant'Ana (28/7 em 2025) pode ter data variável e também não entra."
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O feriado da Feirinha de Sant'Ana (28/7 em 2025) pode ter data variável e também não entra. O TRF5 transferiu o Dia do Servidor de 2026 de 28 para 30/10; o ato da Seção Judiciária não abriu, e nenhuma das duas datas entra no cálculo no Rio Grande do Norte."
   },
   {
    "id": "rn-cearamirim",
@@ -1177,7 +1206,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O TRF5 transferiu o Dia do Servidor de 2026 de 28 para 30/10; o ato da Seção Judiciária não abriu, e nenhuma das duas datas entra no cálculo no Rio Grande do Norte."
   },
   {
    "id": "rn-mossoro",
@@ -1197,7 +1226,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O TRF5 transferiu o Dia do Servidor de 2026 de 28 para 30/10; o ato da Seção Judiciária não abriu, e nenhuma das duas datas entra no cálculo no Rio Grande do Norte."
   },
   {
    "id": "rn-paudosferros",
@@ -1217,7 +1246,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O TRF5 transferiu o Dia do Servidor de 2026 de 28 para 30/10; o ato da Seção Judiciária não abriu, e nenhuma das duas datas entra no cálculo no Rio Grande do Norte."
   },
   {
    "id": "pb-joaopessoa",

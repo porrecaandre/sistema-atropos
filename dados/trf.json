@@ -149,9 +149,6 @@
     "2026-06-04": {
      "n": "Corpus Christi, ponto facultativo (Ato TRF5 219/2026)"
     },
-    "2026-10-28": {
-     "n": "Dia do Servidor, ponto facultativo (Ato TRF5 219/2026)"
-    },
     "2027-02-10": {
      "n": "Quarta-feira de Cinzas, ponto facultativo (Ato da Presidência TRF5 567/2026)",
      "red": true
@@ -228,6 +225,13 @@
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    }
+   }
+  },
+  "PE": {
+   "dias": {
+    "2026-10-30": {
+     "n": "Dia do Servidor Público, transferido de 28/10 (notícia do MPF na 5ª Região sobre a decisão do TRF5 e título de notícia da JFPE, outubro/2026)"
     }
    }
   }
