@@ -1,7 +1,7 @@
 {
  "regiao": "sul",
  "nome": "Sul",
- "atualizado_em": "2026-12-25",
+ "atualizado_em": "2026-12-27",
  "verificado_em": "2026-12-27",
  "tribunais": {
   "TRF4": {
@@ -29,7 +29,44 @@
    "provaveis": []
   }
  },
- "secoes": {},
+ "secoes": {
+  "RS": {
+   "dias": {
+    "2026-09-21": {
+     "n": "Prazos suspensos no Rio Grande do Sul por eventos climáticos (Portaria TRF4 825/2026); no TRF4 (2º grau), confira se alcança processos de origem em SC e PR",
+     "susp": true
+    },
+    "2026-09-22": {
+     "n": "Prazos suspensos no Rio Grande do Sul por eventos climáticos (Portaria TRF4 829/2026); no TRF4 (2º grau), confira se alcança processos de origem em SC e PR",
+     "susp": true
+    },
+    "2026-09-28": {
+     "n": "Prazos suspensos no Rio Grande do Sul por eventos climáticos (Portaria TRF4 840/2026); no TRF4 (2º grau), confira se alcança processos de origem em SC e PR",
+     "susp": true
+    }
+   }
+  },
+  "PR": {
+   "dias": {
+    "2026-01-09": {
+     "n": "Prazos dos processos eletrônicos suspensos na Seção Judiciária do Paraná, instabilidade dos sistemas (Portaria JFPR 18/2026)",
+     "susp": true
+    },
+    "2026-09-22": {
+     "n": "Prazos suspensos no Paraná por eventos climáticos (Portaria TRF4 830/2026)",
+     "susp": true
+    }
+   }
+  },
+  "SC": {
+   "dias": {
+    "2026-04-08": {
+     "n": "Prazos suspensos na Justiça Federal de Santa Catarina, indisponibilidade do eproc (Portaria JFSC 274/2026)",
+     "susp": true
+    }
+   }
+  }
+ },
  "locais": [
   {
    "id": "pr-curitiba",
@@ -74,7 +111,17 @@
      "cc",
      "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
-   ]
+   ],
+   "dias": {
+    "2026-09-22": {
+     "n": "Sede fechada e prazos suspensos na Subseção de Apucarana após temporal (Portaria JFPR 876/2026)",
+     "susp": true
+    },
+    "2026-09-23": {
+     "n": "Sede fechada e prazos suspensos na Subseção de Apucarana após temporal (Portaria JFPR 876/2026)",
+     "susp": true
+    }
+   }
   },
   {
    "id": "pr-campomourao",
@@ -224,7 +271,12 @@
      "cc",
      "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
-   ]
+   ],
+   "dias": {
+    "2026-09-11": {
+     "n": "Expediente suspenso na Subseção de Guarapuava, alerta da Defesa Civil (Portaria JFPR 837/2026)"
+    }
+   }
   },
   {
    "id": "pr-ivaipora",
@@ -317,7 +369,25 @@
      "cc",
      "Corpus Christi (feriado municipal, calendário de feriados da Justiça Federal da 4ª Região 2026)"
     ]
-   ]
+   ],
+   "dias": {
+    "2026-11-03": {
+     "n": "Prazos suspensos na Subseção de Maringá após temporal, exceto medidas urgentes (Portaria JFPR 1081/2026)",
+     "susp": true
+    },
+    "2026-11-04": {
+     "n": "Prazos suspensos na Subseção de Maringá após temporal, exceto medidas urgentes (Portaria JFPR 1081/2026)",
+     "susp": true
+    },
+    "2026-11-05": {
+     "n": "Prazos suspensos na Subseção de Maringá após temporal, exceto medidas urgentes (Portaria JFPR 1091/2026)",
+     "susp": true
+    },
+    "2026-11-06": {
+     "n": "Prazos suspensos na Subseção de Maringá após temporal, exceto medidas urgentes (Portaria JFPR 1091/2026)",
+     "susp": true
+    }
+   }
   },
   {
    "id": "pr-paranagua",
@@ -590,6 +660,10 @@
    "dias": {
     "2026-11-04": {
      "n": "Prazos suspensos (decisão e portaria da JFSC, aviso TRF4 de 04/11/2026)",
+     "susp": true
+    },
+    "2026-09-11": {
+     "n": "Prazos suspensos na Subseção de Chapecó, alerta da Defesa Civil (Portaria JFSC 776/2026)",
      "susp": true
     }
    }

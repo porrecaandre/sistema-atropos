@@ -228,6 +228,22 @@
     }
    }
   },
+  "RS": {
+   "dias": {
+    "2026-09-21": {
+     "n": "Prazos suspensos no Rio Grande do Sul por eventos climáticos (Portaria TRF4 825/2026); no TRF4 (2º grau), confira se alcança processos de origem em SC e PR",
+     "susp": true
+    },
+    "2026-09-22": {
+     "n": "Prazos suspensos no Rio Grande do Sul por eventos climáticos (Portaria TRF4 829/2026); no TRF4 (2º grau), confira se alcança processos de origem em SC e PR",
+     "susp": true
+    },
+    "2026-09-28": {
+     "n": "Prazos suspensos no Rio Grande do Sul por eventos climáticos (Portaria TRF4 840/2026); no TRF4 (2º grau), confira se alcança processos de origem em SC e PR",
+     "susp": true
+    }
+   }
+  },
   "PE": {
    "dias": {
     "2026-10-30": {
@@ -515,7 +531,7 @@
    "trf": "TRF6"
   }
  ],
- "atualizado_em": "2026-12-26",
+ "atualizado_em": "2026-12-27",
  "verificado_em": "2026-12-27",
  "nacional": {
   "atualizado_em": "2026-12-04",

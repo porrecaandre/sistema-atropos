@@ -1,7 +1,7 @@
 {
  "regiao": "sudeste",
  "nome": "Sudeste",
- "atualizado_em": "2026-12-25",
+ "atualizado_em": "2026-12-27",
  "verificado_em": "2026-12-27",
  "tribunais": {
   "TRF2": {
@@ -1939,6 +1939,9 @@
     },
     "2026-10-25": {
      "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-01-27": {
+     "n": "Expediente presencial e prazos suspensos na Subseção de Guaratinguetá (Portaria CJF3R 801/2026)"
     }
    },
    "provaveis": [
@@ -2139,6 +2142,9 @@
     },
     "2026-06-13": {
      "n": "Feriado municipal (Portaria DFORSP 338/2026)"
+    },
+    "2026-01-21": {
+     "n": "Expediente presencial e prazos suspensos na Subseção de Lins (Portaria CJF3R 798/2026)"
     }
    },
    "provaveis": [
