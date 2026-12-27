@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-25",
- "verificado_em": "2026-12-26",
+ "atualizado_em": "2026-12-27",
+ "verificado_em": "2026-12-27",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -25,6 +25,9 @@
   "TRE-AL": {
    "nome": "TRE-AL",
    "dias": {
+    "2026-06-04": {
+     "n": "Corpus Christi, expediente suspenso (nota da Ascom do TRE-AL de junho/2026; ato não localizado)"
+    },
     "2026-10-26": {
      "n": "Dia do Servidor Público, antecipado de 28/10 (notícia oficial do TRE-AL de outubro/2026)"
     }
@@ -74,6 +77,9 @@
    "dias": {
     "2026-06-05": {
      "n": "Expediente suspenso (Portaria Presidência TRE-AP 97/2026)"
+    },
+    "2026-08-10": {
+     "n": "Expediente suspenso, feriado forense; prazos prorrogados para 12/8 (comunicado do TRE-AP divulgado pela imprensa, agosto/2026; ato não localizado)"
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portarias Presidência TRE-AP 250/2025 e 254/2026)"
@@ -944,7 +950,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados de 2027 aplicados (Portaria Presidência TRE-AP 253/2026). O calendário de 2026 (Portaria Presidência TRE-AP 250/2025) não abriu: de 2026, só constam os feriados estaduais, os de Macapá e os dias 5/6 e 7/12. Confira os demais pontos facultativos de 2026."
+   "pendente": "Feriados de 2027 aplicados (Portaria Presidência TRE-AP 253/2026). O calendário de 2026 (Portaria Presidência TRE-AP 250/2025) não abriu: de 2026, só constam os feriados estaduais, os de Macapá e os dias 5/6, 10/8 e 7/12. Confira os demais pontos facultativos de 2026."
   },
   {
    "id": "tre-ba",
@@ -1432,9 +1438,15 @@
    "nome": "TRE-TO · Palmas",
    "uf": "TO",
    "trf": "TRE-TO",
-   "fer": [],
+   "fer": [
+    [
+     9,
+     8,
+     "N. Sra. da Natividade, padroeira do Tocantins (feriado estadual; Resolução TRE-TO 615/2025, segundo nota da Ascom do TRE-TO de setembro/2026)"
+    ]
+   ],
    "conf": [],
-   "pendente": "Aplicadas só as datas do fim de 2026 que constam das ementas das Portarias TRE-TO 734, 810 e 914/2026. Faltam o calendário anual de 2026, o de 2027 e os feriados estaduais e de Palmas. Confira no site do TRE-TO."
+   "pendente": "Aplicados o feriado estadual de 8/9 (Resolução TRE-TO 615/2025, citada em nota do Tribunal) e as datas do fim de 2026 que constam das ementas das Portarias TRE-TO 734, 810 e 914/2026. O texto da Resolução 615/2025 não abriu: faltam as demais datas de 2026, o calendário de 2027 e os outros feriados estaduais e os de Palmas. Confira no site do TRE-TO."
   }
  ],
  "avisos": [
