@@ -1,7 +1,7 @@
 {
  "regiao": "centro-oeste",
  "nome": "Centro-Oeste",
- "atualizado_em": "2026-12-26",
+ "atualizado_em": "2026-12-27",
  "verificado_em": "2026-12-27",
  "tribunais": {
   "TRF1": {
@@ -109,7 +109,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022), coincidentes com a lista de feriados municipais do TJGO atualizada em 4/12/2026. Confira a portaria do ano da Seção Judiciária."
   },
   {
    "id": "go-anapolis",
@@ -143,8 +143,14 @@
      "Aniversário de Aparecida de Goiânia (Portaria SJGO-Diref 3/2022)"
     ]
    ],
-   "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
+   "conf": [
+    [
+     11,
+     14,
+     "Emancipação de Aparecida de Goiânia (lista do TJGO de 4/12/2026, Lei Municipal 467/1983)"
+    ]
+   ],
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). A lista do TJGO atualizada em 4/12/2026 traz também outras datas, que não entram no cálculo e aparecem como sugestão a confirmar."
   },
   {
    "id": "go-formosa",
@@ -164,7 +170,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022), coincidentes com a lista de feriados municipais do TJGO atualizada em 4/12/2026. Confira a portaria do ano da Seção Judiciária."
   },
   {
    "id": "go-itumbiara",
@@ -184,7 +190,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022), coincidentes com a lista de feriados municipais do TJGO atualizada em 4/12/2026. Confira a portaria do ano da Seção Judiciária."
   },
   {
    "id": "go-jatai",
@@ -198,8 +204,14 @@
      "Aniversário de Jataí (Portaria SJGO-Diref 3/2022)"
     ]
    ],
-   "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
+   "conf": [
+    [
+     8,
+     15,
+     "N. Sra. da Abadia (lista do TJGO de 4/12/2026, Lei Municipal 4.445/2022)"
+    ]
+   ],
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). A lista do TJGO atualizada em 4/12/2026 traz também outras datas, que não entram no cálculo e aparecem como sugestão a confirmar."
   },
   {
    "id": "go-luziania",
@@ -215,12 +227,22 @@
    ],
    "conf": [
     [
+     5,
+     22,
+     "Folia de Rua (lista do TJGO de 4/12/2026, Decreto Municipal 1.437/2011)"
+    ],
+    [
      6,
      3,
      "Folia de Rua (data de 2022)"
+    ],
+    [
+     11,
+     30,
+     "Dia do Evangélico (lista do TJGO de 4/12/2026, Decreto Municipal 1.437/2011)"
     ]
    ],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). A lista do TJGO atualizada em 4/12/2026 traz também outras datas, que não entram no cálculo e aparecem como sugestão a confirmar."
   },
   {
    "id": "go-rioverde",
@@ -422,7 +444,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração.",
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024), coincidentes com a lista da Justiça do Trabalho para 2027 (Portaria TRT24-GP-SGJ 62/2026). Confira se houve alteração.",
    "dias": {
     "2027-08-26": {
      "n": "Aniversário de Campo Grande (Portaria CATRF3R 59/2026)"
@@ -456,8 +478,14 @@
      "Criação do Estado de Mato Grosso do Sul (feriado estadual)"
     ]
    ],
-   "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração.",
+   "conf": [
+    [
+     6,
+     24,
+     "São João (Lei Municipal 2.985/2025; lista da Justiça do Trabalho para 2027, Portaria TRT24-GP-SGJ 62/2026)"
+    ]
+   ],
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024), incluídos na lista da Justiça do Trabalho para 2027 (Portaria TRT24-GP-SGJ 62/2026). Esta traz também o dia 24/6, que não entra no cálculo e aparece como sugestão a confirmar.",
    "dias": {
     "2026-11-26": {
      "n": "Sem expediente: instalação da 2ª Vara Federal; prazos prorrogados (Portaria CJF3R 892/2026)"
@@ -487,7 +515,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024), coincidentes com a lista da Justiça do Trabalho para 2027 (Portaria TRT24-GP-SGJ 62/2026). Confira se houve alteração."
   },
   {
    "id": "ms-dourados",
@@ -512,7 +540,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024), coincidentes com a lista da Justiça do Trabalho para 2027 (Portaria TRT24-GP-SGJ 62/2026). Confira se houve alteração."
   },
   {
    "id": "ms-navirai",
@@ -537,7 +565,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração.",
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024), coincidentes com a lista da Justiça do Trabalho para 2027 (Portaria TRT24-GP-SGJ 62/2026). Confira se houve alteração.",
    "dias": {
     "2026-12-04": {
      "n": "Sem expediente: instalação da 2ª Vara Federal; prazos prorrogados (Portaria CJF3R 891/2026)"
@@ -567,7 +595,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024), coincidentes com a lista da Justiça do Trabalho para 2027 (Portaria TRT24-GP-SGJ 62/2026). Confira se houve alteração."
   },
   {
    "id": "ms-treslagoas",
@@ -587,7 +615,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024). Confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária de Mato Grosso do Sul (Portaria SADM-MS 151/2023, calendário de 2024), coincidentes com a lista da Justiça do Trabalho para 2027 (Portaria TRT24-GP-SGJ 62/2026). Confira se houve alteração."
   }
  ],
  "avisos": [
