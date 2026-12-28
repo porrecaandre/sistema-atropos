@@ -1,8 +1,8 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-27",
- "verificado_em": "2026-12-27",
+ "atualizado_em": "2026-12-28",
+ "verificado_em": "2026-12-28",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -205,7 +205,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração. As datas municipais coincidem com o calendário da Justiça do Trabalho no Maranhão para 2027 (Portaria TRT16 762/2026)."
   },
   {
    "id": "ma-balsas",
@@ -235,7 +235,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração. As datas municipais coincidem com o calendário da Justiça do Trabalho no Maranhão para 2027 (Portaria TRT16 762/2026)."
   },
   {
    "id": "ma-caxias",
@@ -270,7 +270,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração. A lista de 2022 não traz para Caxias os feriados de 19/3 e 28/7, aplicados com base em títulos de avisos e notícias oficiais."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração. A lista de 2022 não traz para Caxias os feriados de 19/3 e 28/7, aplicados com base em títulos de avisos e notícias oficiais. As datas municipais coincidem com o calendário da Justiça do Trabalho no Maranhão para 2027 (Portaria TRT16 762/2026)."
   },
   {
    "id": "ma-imperatriz",
@@ -295,7 +295,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração."
+   "pendente": "Feriados municipais aplicados conforme a última lista oficial localizada da Seção Judiciária do Maranhão (Portaria SJMA-Diref 2/2022, calendário de 2022; texto conferido em cópia com código verificador SEI 14777860), mais as datas de títulos de notícias e avisos oficiais. As portarias mais recentes não abriram: confira se houve alteração. As datas municipais coincidem com o calendário da Justiça do Trabalho no Maranhão para 2027 (Portaria TRT16 762/2026)."
   },
   {
    "id": "pi-teresina",
@@ -1163,9 +1163,14 @@
      3,
      25,
      "Data Magna do Ceará (estadual)"
+    ],
+    [
+     10,
+     7,
+     "N. Sra. do Rosário, padroeira de Tauá (Lei Municipal 2.508/2019)"
     ]
    ],
-   "pendente": true
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. O feriado de 7/10, previsto na Lei Municipal 2.508/2019, não entra no cálculo e aparece como sugestão a confirmar."
   },
   {
    "id": "rn-natal",
@@ -1557,7 +1562,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração.",
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas fixas próprias do município constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026.",
    "mov": [
     [
      "cc",
@@ -1598,7 +1603,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas fixas próprias do município constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026."
   },
   {
    "id": "pe-caruaru",
@@ -1633,7 +1638,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas fixas próprias do município constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026."
   },
   {
    "id": "pe-garanhuns",
@@ -1663,7 +1668,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas fixas próprias do município constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026."
   },
   {
    "id": "pe-goiana",
@@ -1682,8 +1687,14 @@
      "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
+   "conf": [
+    [
+     10,
+     27,
+     "Santos Cosme e Damião, padroeiros (lista do TJPE de 14/1/2026)"
+    ]
+   ],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. A lista do TJPE atualizada em 14/1/2026 traz também outra data, que não entra no cálculo e aparece como sugestão a confirmar."
   },
   {
    "id": "pe-jaboataodosguararapes",
@@ -1712,14 +1723,14 @@
      "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "conf": [
+   "conf": [],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. O feriado de N. Sra. dos Prazeres (28/4 em 2025) pode ter data móvel e não entra no cálculo. As datas fixas próprias do município constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026.",
+   "mov": [
     [
-     4,
-     28,
-     "N. Sra. dos Prazeres (data de 2025; pode variar com a Páscoa)"
+     "penha",
+     "N. Sra. dos Prazeres, segunda-feira após a oitava da Páscoa (feriado municipal, Portaria da Direção do Foro JFPE 297/2024; data de 2026 confirmada em notícia do TRE-PE)"
     ]
-   ],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. O feriado de N. Sra. dos Prazeres (28/4 em 2025) pode ter data móvel e não entra no cálculo."
+   ]
   },
   {
    "id": "pe-ouricuri",
@@ -1759,7 +1770,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas fixas próprias do município, salvo a de 16/7, constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026."
   },
   {
    "id": "pe-palmares",
@@ -1783,8 +1794,14 @@
      "São João (feriado municipal, Portaria da Direção do Foro JFPE 297/2024)"
     ]
    ],
-   "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
+   "conf": [
+    [
+     7,
+     20,
+     "Dia dos Comerciários, terceira segunda-feira de julho (20/7 em 2026, 19/7 em 2027; Lei Municipal 2.168/2018, lista do TJPE de 14/1/2026)"
+    ]
+   ],
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. A lista do TJPE atualizada em 14/1/2026 traz também outra data, que não entra no cálculo e aparece como sugestão a confirmar."
   },
   {
    "id": "pe-petrolina",
@@ -1814,7 +1831,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração.",
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas fixas próprias do município constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026.",
    "mov": [
     [
      "cc",
@@ -1850,7 +1867,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas fixas próprias do município constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026."
   },
   {
    "id": "pe-serratalhada",
@@ -1880,7 +1897,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração."
+   "pendente": "Feriados locais aplicados conforme a última lista oficial localizada da Seção Judiciária de Pernambuco (Portaria da Direção do Foro JFPE 297/2024, calendário de 2025; texto conferido em cópia com código verificador SEI 4711729). A portaria de 2026 não pôde ser aberta: confira se houve alteração. As datas fixas próprias do município constam também da lista de feriados das comarcas do TJPE, atualizada em 14/1/2026."
   },
   {
    "id": "al-maceio",
@@ -1996,7 +2013,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira."
+   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira. As datas de padroeiro e de emancipação do município constam também dos calendários do TJSE de 2026 e 2027."
   },
   {
    "id": "se-estancia",
@@ -2026,7 +2043,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira."
+   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira. As datas de padroeiro e de emancipação do município constam também dos calendários do TJSE de 2026 e 2027."
   },
   {
    "id": "se-itabaiana",
@@ -2034,11 +2051,6 @@
    "uf": "SE",
    "trf": "TRF5",
    "fer": [
-    [
-     1,
-     30,
-     "N. Sra. do Bom Parto, padroeira (Portaria DF JFSE 66/2024)"
-    ],
     [
      6,
      13,
@@ -2056,7 +2068,15 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira."
+   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira. As datas de padroeiro e de emancipação do município constam também dos calendários do TJSE de 2026 e 2027.",
+   "dias": {
+    "2026-01-29": {
+     "n": "N. Sra. do Bom Parto, padroeira, última quinta-feira de janeiro (Lei Municipal 1.408/2010; Portaria DF JFSE 66/2024; calendário TJSE 2026)"
+    },
+    "2027-01-28": {
+     "n": "N. Sra. do Bom Parto, padroeira, última quinta-feira de janeiro (Lei Municipal 1.408/2010; Portaria DF JFSE 66/2024; calendário TJSE 2027)"
+    }
+   }
   },
   {
    "id": "se-lagarto",
@@ -2086,7 +2106,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira."
+   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira. As datas de padroeiro e de emancipação do município constam também dos calendários do TJSE de 2026 e 2027."
   },
   {
    "id": "se-propria",
@@ -2116,7 +2136,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira."
+   "pendente": "Feriados locais aplicados conforme a lista oficial de 2025 (Portaria DF JFSE 66/2024); a portaria de 2026 (Portaria DF JFSE 65/2025) está publicada só como imagem: confira. As datas de padroeiro e de emancipação do município constam também dos calendários do TJSE de 2026 e 2027."
   }
  ],
  "avisos": [
