@@ -1,7 +1,7 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-27",
+ "atualizado_em": "2026-12-28",
  "verificado_em": "2026-12-28",
  "periodos": [
   {
@@ -209,6 +209,24 @@
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portaria Conjunta TRE-DF 16/2025, alterada pela 27/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo até as 14h (Portaria Conjunta TRE-DF 29/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria Conjunta TRE-DF 29/2026)"
+    },
+    "2027-05-28": {
+     "n": "Ponto facultativo (Portaria Conjunta TRE-DF 29/2026)"
+    },
+    "2027-09-06": {
+     "n": "Ponto facultativo (Portaria Conjunta TRE-DF 29/2026)"
+    },
+    "2027-10-11": {
+     "n": "Ponto facultativo (Portaria Conjunta TRE-DF 29/2026)"
+    },
+    "2027-10-29": {
+     "n": "Dia do Servidor Público, ponto facultativo transferido de 28/10 (Portaria Conjunta TRE-DF 29/2026)"
     }
    }
   },
@@ -657,6 +675,15 @@
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portaria TRE-RR 495/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria TRE-RR 450/2026)"
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria TRE-RR 450/2026)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria TRE-RR 450/2026)"
     }
    }
   },
@@ -1018,8 +1045,7 @@
    "uf": "DF",
    "trf": "TRE-DF",
    "fer": [],
-   "conf": [],
-   "pendente": "Feriados e pontos facultativos de 2026 aplicados (Portaria Conjunta TRE-DF 16/2025, com as alterações das Portarias Conjuntas 2, 10 e 27/2026, mais as datas das Portarias Conjuntas 12 e 21/2026). O calendário de 2027 já foi publicado (Portaria Conjunta 29/2026), mas o texto com as datas não abriu. Confira no site do TRE-DF."
+   "conf": []
   },
   {
    "id": "tre-es",
@@ -1342,7 +1368,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados conferidos com a última lista oficial localizada do TRE-RR (Portaria 331/2024, calendário de 2025): coincidem com os aplicados. Corpus Christi e Dia do Servidor são pontos facultativos (não aplicados). O TRE-RR já editou a Portaria 450/2026 (feriados e pontos facultativos de 2027), cujo texto ainda não abriu: confira-a."
+   "pendente": "Feriados de 2027 aplicados (Portaria TRE-RR 450/2026). O calendário de 2026 não foi localizado: os feriados locais são os mesmos das listas oficiais de 2025 (Portaria 331/2024) e de 2027, mas Corpus Christi e Dia do Servidor de 2026, pontos facultativos, não entram no cálculo."
   },
   {
    "id": "tre-rs",
