@@ -1,7 +1,7 @@
 {
  "regiao": "centro-oeste",
  "nome": "Centro-Oeste",
- "atualizado_em": "2026-12-27",
+ "atualizado_em": "2026-12-28",
  "verificado_em": "2026-12-28",
  "tribunais": {
   "TRF1": {
@@ -109,7 +109,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022), coincidentes com a lista de feriados municipais do TJGO atualizada em 4/12/2026. Confira a portaria do ano da Seção Judiciária."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022), coincidentes com a lista de feriados municipais do TJGO atualizada em 4/12/2026. Confira a portaria do ano da Seção Judiciária. As datas aplicadas constam também da lista de 2026 do MPF em Goiás (Portaria PR/GO 8/2026), que cita a Portaria SJGO-Diref 5/2026."
   },
   {
    "id": "go-anapolis",
@@ -129,7 +129,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração. As datas aplicadas constam também da lista de 2026 do MPF em Goiás (Portaria PR/GO 8/2026), que cita a Portaria SJGO-Diref 5/2026. Coincidem com a lista de feriados municipais do TJGO atualizada em 4/12/2026."
   },
   {
    "id": "go-aparecidadegoiania",
@@ -170,7 +170,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022), coincidentes com a lista de feriados municipais do TJGO atualizada em 4/12/2026. Confira a portaria do ano da Seção Judiciária."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022), coincidentes com a lista de feriados municipais do TJGO atualizada em 4/12/2026. Confira a portaria do ano da Seção Judiciária. As datas aplicadas constam também da lista de 2026 do MPF em Goiás (Portaria PR/GO 8/2026), que cita a Portaria SJGO-Diref 5/2026."
   },
   {
    "id": "go-itumbiara",
@@ -229,7 +229,7 @@
     [
      5,
      22,
-     "Folia de Rua (lista do TJGO de 4/12/2026, Decreto Municipal 1.437/2011)"
+     "Folia de Rua (lista do TJGO de 4/12/2026, Decreto Municipal 1.437/2011; lista de 2026 do MPF, Portaria PR/GO 8/2026)"
     ],
     [
      6,
@@ -239,10 +239,10 @@
     [
      11,
      30,
-     "Dia do Evangélico (lista do TJGO de 4/12/2026, Decreto Municipal 1.437/2011)"
+     "Dia do Evangélico (lista do TJGO de 4/12/2026, Decreto Municipal 1.437/2011; lista de 2026 do MPF, Portaria PR/GO 8/2026)"
     ]
    ],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). A lista do TJGO atualizada em 4/12/2026 traz também outras datas, que não entram no cálculo e aparecem como sugestão a confirmar."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). A lista do TJGO atualizada em 4/12/2026 traz também outras datas, que não entram no cálculo e aparecem como sugestão a confirmar. As datas aplicadas constam também da lista de 2026 do MPF em Goiás (Portaria PR/GO 8/2026), que cita a Portaria SJGO-Diref 5/2026. Essa lista traz ainda 22/5 e 30/11."
   },
   {
    "id": "go-rioverde",
@@ -282,7 +282,7 @@
     ]
    ],
    "conf": [],
-   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração."
+   "pendente": "Feriados municipais conforme a última lista oficial localizada da Seção Judiciária de Goiás (Portaria SJGO-Diref 3/2022). Confira se houve alteração. As datas aplicadas constam também da lista de 2026 do MPF em Goiás (Portaria PR/GO 8/2026), que cita a Portaria SJGO-Diref 5/2026."
   },
   {
    "id": "mt-cuiaba",
