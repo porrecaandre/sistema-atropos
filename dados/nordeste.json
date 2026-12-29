@@ -1,8 +1,8 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-28",
- "verificado_em": "2026-12-28",
+ "atualizado_em": "2026-12-29",
+ "verificado_em": "2026-12-29",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -1028,9 +1028,19 @@
      3,
      25,
      "Data Magna do Ceará (estadual)"
+    ],
+    [
+     8,
+     31,
+     "Aniversário de Itapipoca (data festiva na página da Prefeitura; feriado a confirmar)"
+    ],
+    [
+     9,
+     24,
+     "N. Sra. das Mercês, padroeira (data festiva na página da Prefeitura; feriado a confirmar)"
     ]
    ],
-   "pendente": "Feriados municipais não aplicados. A Lei Municipal 10/2017 de Itapipoca institui os feriados do município, mas o texto com as datas não abriu, assim como a portaria da Justiça Federal no Ceará. Confira os feriados locais antes de fechar o prazo."
+   "pendente": "Feriados municipais não aplicados. A Lei Municipal 10/2017 de Itapipoca institui os feriados do município, mas o texto com as datas não abriu, assim como a portaria da Justiça Federal no Ceará. As datas de 31/8 e 24/9, que a página da Prefeitura apresenta como festivas, não entram no cálculo e aparecem como sugestão a confirmar. Confira os feriados locais antes de fechar o prazo."
   },
   {
    "id": "ce-juazeirodonorte",
@@ -1237,11 +1247,11 @@
    "conf": [
     [
      7,
-     28,
-     "Feirinha de Sant'Ana (data de 2025; pode variar a cada ano)"
+     30,
+     "Sant'Ana, padroeira (feriado municipal em 30/7/2026, Decreto Municipal 1.238/2026, reproduzido na imprensa; em 2025, a data foi 28/7)"
     ]
    ],
-   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O feriado da Feirinha de Sant'Ana (28/7 em 2025) pode ter data variável e também não entra. O TRF5 transferiu o Dia do Servidor de 2026 de 28 para 30/10; o ato da Seção Judiciária não abriu, e nenhuma das duas datas entra no cálculo no Rio Grande do Norte."
+   "pendente": "Feriados locais aplicados conforme o calendário forense de 2025 da Justiça Federal no Rio Grande do Norte, conferido em cópia da página oficial. O feriado de São Pedro (29/6) aparece ali sem indicação do município e não entra no cálculo. O calendário de 2026 não pôde ser aberto: confira se houve alteração. O feriado municipal de Sant'Ana tem data variável (28/7 em 2025; 30/7 em 2026, segundo o Decreto Municipal 1.238/2026, reproduzido na imprensa) e também não entra: confira a data de cada ano. O TRF5 transferiu o Dia do Servidor de 2026 de 28 para 30/10; o ato da Seção Judiciária não abriu, e nenhuma das duas datas entra no cálculo no Rio Grande do Norte."
   },
   {
    "id": "rn-cearamirim",

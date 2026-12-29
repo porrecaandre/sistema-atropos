@@ -1,8 +1,8 @@
 {
  "regiao": "eleitoral",
  "nome": "Eleitoral (TREs)",
- "atualizado_em": "2026-12-28",
- "verificado_em": "2026-12-28",
+ "atualizado_em": "2026-12-29",
+ "verificado_em": "2026-12-29",
  "periodos": [
   {
    "nome": "Eleições 2026",
@@ -1502,15 +1502,6 @@
     "PE"
    ],
    "trf": "TRE-PE"
-  },
-  {
-   "texto": "<b>TRE-RR.</b> Expediente da Secretaria e dos cartórios eleitorais suspenso em 29/10/2026, por desligamento elétrico do datacenter (Portaria TRE-RR 418/2026, segundo a ementa publicada no site do Tribunal; o texto integral não abriu). A data não entra no cálculo; no período eleitoral os prazos correm sem prorrogação. Confira se houve prorrogação de prazos que começaram ou terminaram nesse dia.",
-   "desde": "2026-10-29",
-   "ate": "2026-10-29",
-   "ufs": [
-    "RR"
-   ],
-   "trf": "TRE-RR"
   },
   {
    "texto": "<b>TRE-RR.</b> Todos os prazos processuais foram suspensos em 26/11/2026, e os que terminariam nesse dia foram prorrogados para 27/11/2026 (Portaria TRE-RR 490/2026). A data já entra no cálculo dos prazos comuns; na contagem contínua do período eleitoral, por cautela, a suspensão não é descontada. Confira os prazos eleitorais que correram nesse dia.",
