@@ -1101,10 +1101,10 @@
     [
      12,
      13,
-     "Feriado municipal de Limoeiro do Norte (título de notícia oficial da JFCE, sem o ano)"
+     "Santa Luzia (Lei Municipal 2.459/2024; título de notícia oficial da JFCE)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. A Lei Municipal 2.459/2024 fixa como feriados religiosos de Limoeiro do Norte a Sexta-Feira da Paixão, 2/11, 8/12 e 13/12. Os três primeiros já entram no cálculo como feriados da Justiça Federal. Os dias 13/12 e 30/8 (este no calendário da Justiça do Trabalho de 2022, Portaria TRT7.GP 158/2021) não entram e aparecem como sugestão a confirmar."
   },
   {
    "id": "ce-maracanau",
@@ -1113,6 +1113,11 @@
    "trf": "TRF5",
    "fer": [],
    "conf": [
+    [
+     3,
+     6,
+     "Aniversário de Maracanaú (título de notícia oficial da Prefeitura)"
+    ],
     [
      3,
      25,
@@ -1124,7 +1129,7 @@
      "Santo Antônio (Lei Orgânica do Município; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar. O dia 6/3 foi localizado em notícia da Prefeitura, só pelo título."
   },
   {
    "id": "ce-quixada",
@@ -1149,7 +1154,7 @@
      "Dia do Município de Quixadá (Lei Municipal 1.960/2000; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar. Atenção: a Lei Municipal 1.960/2000, citada nesse calendário, foi revogada pela Lei Municipal 3.018/2020, cujo texto com as datas não abriu."
   },
   {
    "id": "ce-sobral",
@@ -1166,10 +1171,10 @@
     [
      7,
      5,
-     "Dia do Município de Sobral (Decreto Municipal 190/1998; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
+     "Dia do Município de Sobral (Lei Municipal 2.338/2023)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. A Lei Municipal 2.338/2023 fixa como feriados de Sobral 5/7, 8/12, a Sexta-Feira da Paixão e Corpus Christi, e permite que a Prefeitura antecipe ou adie por decreto as datas fixas. A Sexta-Feira da Paixão e 8/12 já entram no cálculo como feriados da Justiça Federal. O dia 5/7 não entra e aparece como sugestão a confirmar."
   },
   {
    "id": "ce-taua",
