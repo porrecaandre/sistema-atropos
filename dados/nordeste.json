@@ -117,7 +117,12 @@
   "BA": {
    "dias": {
     "2026-02-13": {
-     "n": "Expediente suspenso, Carnaval (notícia oficial da Seção Judiciária da Bahia, fevereiro/2026)"
+     "n": "Carnaval, expediente e prazos suspensos (Decisão Presi TRF1 114/2026, citada na Portaria PR/BA 25/2026 do MPF; notícia oficial da Seção Judiciária da Bahia)",
+     "susp": true
+    },
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente e prazos suspensos (Decisão Presi TRF1 114/2026, citada na Portaria PR/BA 25/2026 do MPF; notícia oficial da Seção Judiciária da Bahia)",
+     "susp": true
     },
     "2026-06-22": {
      "n": "Sem expediente, festejos juninos (notícia oficial da Seção Judiciária da Bahia, junho/2026)"
@@ -635,7 +640,7 @@
     [
      6,
      24,
-     "São João (ponto facultativo em 2025)"
+     "São João (ponto facultativo em 2025; feriado municipal na lista da Procuradoria da República na Bahia para 2026, Portaria PR/BA 10/2026)"
     ]
    ],
    "mov": [
@@ -735,6 +740,10 @@
     "2026-02-13": {
      "n": "Expediente normal em Ilhéus (notícia oficial da Seção Judiciária da Bahia, fevereiro/2026)",
      "util": true
+    },
+    "2026-02-18": {
+     "n": "Quarta-feira de Cinzas, expediente a partir das 14h; a suspensão das demais unidades da Bahia não alcançou Ilhéus (Portaria Presi TRF1 5/2026; notícia oficial da Seção Judiciária da Bahia, fevereiro/2026)",
+     "red": true
     }
    }
   },
