@@ -1,8 +1,8 @@
 {
  "regiao": "nordeste",
  "nome": "Nordeste",
- "atualizado_em": "2026-12-29",
- "verificado_em": "2026-12-29",
+ "atualizado_em": "2026-12-30",
+ "verificado_em": "2026-12-30",
  "tribunais": {
   "TRF1": {
    "nome": "TRF da 1ª Região",
@@ -961,7 +961,7 @@
     [
      3,
      19,
-     "São José (municipal)"
+     "São José (feriado municipal, Lei Municipal 8.796/2003; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
     ],
     [
      3,
@@ -974,7 +974,7 @@
      "N. Sra. da Assunção (municipal)"
     ]
    ],
-   "pendente": "Aplicados o feriado municipal de 13/4/2026 (Portaria JFCE 74/2026) e o Dia do Servidor em 30/10/2026 (Portaria JFCE 136/2026). Os demais feriados de Fortaleza foram localizados apenas no calendário do TRE-CE (Portaria Conjunta 7/2025) e não entram no cálculo: confira as Portarias JFCE 156 e 190/2025, que não abriram.",
+   "pendente": "Aplicados o feriado municipal de 13/4/2026 (Portaria JFCE 74/2026) e o Dia do Servidor em 30/10/2026 (Portaria JFCE 136/2026). Os demais feriados de Fortaleza foram localizados apenas nos calendários do TRE-CE (Portaria Conjunta 7/2025) e da Justiça do Trabalho (Portaria TRT7.GP 518/2025) e não entram no cálculo: confira as Portarias JFCE 156 e 190/2025, que não abriram.",
    "dias": {
     "2026-04-13": {
      "n": "300 anos de Fortaleza, feriado municipal; prazos prorrogados (Portaria da Direção do Foro JFCE 74/2026)"
@@ -996,10 +996,10 @@
     [
      7,
      6,
-     "Emancipação de Crateús (Lei Municipal 605/1972; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
+     "Emancipação de Crateús (Lei Municipal 605/1972; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2026 (Portaria TRT7.GP 518/2025) não entram no cálculo e aparecem como sugestão a confirmar."
   },
   {
    "id": "ce-iguatu",
@@ -1015,6 +1015,11 @@
     ],
     [
      3,
+     19,
+     "São José (feriado municipal, Lei Municipal 1.172/2008; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
+    ],
+    [
+     3,
      25,
      "Data Magna do Ceará (estadual)"
     ],
@@ -1024,7 +1029,7 @@
      "Padroeira de Iguatu (Lei Municipal 286/1967; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas nos calendários da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) e de 2026 (Portaria TRT7.GP 518/2025) não entram no cálculo e aparecem como sugestão a confirmar."
   },
   {
    "id": "ce-itapipoca",
@@ -1061,7 +1066,7 @@
     [
      3,
      24,
-     "Aniversário de Padre Cícero (Lei Municipal 335/1968; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
+     "Aniversário de Padre Cícero (Lei Municipal 335/1968; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
     ],
     [
      3,
@@ -1071,15 +1076,15 @@
     [
      7,
      22,
-     "Dia do Município de Juazeiro do Norte (Lei Municipal 335/1968; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
+     "Dia do Município de Juazeiro do Norte (Lei Municipal 335/1968; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
     ],
     [
      9,
      15,
-     "N. Sra. das Dores (Lei Municipal 335/1968; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
+     "N. Sra. das Dores (Lei Municipal 335/1968; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2026 (Portaria TRT7.GP 518/2025) não entram no cálculo e aparecem como sugestão a confirmar."
   },
   {
    "id": "ce-limoeirodonorte",
@@ -1088,6 +1093,11 @@
    "trf": "TRF5",
    "fer": [],
    "conf": [
+    [
+     3,
+     19,
+     "São José (feriado municipal, Lei Municipal 1.137/2004; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
+    ],
     [
      3,
      25,
@@ -1104,7 +1114,7 @@
      "Santa Luzia (Lei Municipal 2.459/2024; título de notícia oficial da JFCE)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. A Lei Municipal 2.459/2024 fixa como feriados religiosos de Limoeiro do Norte a Sexta-Feira da Paixão, 2/11, 8/12 e 13/12. Os três primeiros já entram no cálculo como feriados da Justiça Federal. Os dias 13/12 e 30/8 (este no calendário da Justiça do Trabalho de 2022, Portaria TRT7.GP 158/2021) não entram e aparecem como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. A Lei Municipal 2.459/2024 fixa como feriados religiosos de Limoeiro do Norte a Sexta-Feira da Paixão, 2/11, 8/12 e 13/12. Os três primeiros já entram no cálculo como feriados da Justiça Federal. Os dias 13/12, 30/8 e 19/3 (os dois últimos nos calendários da Justiça do Trabalho de 2022 e de 2026, Portarias TRT7.GP 158/2021 e 518/2025, respectivamente) não entram e aparecem como sugestão a confirmar."
   },
   {
    "id": "ce-maracanau",
@@ -1116,7 +1126,12 @@
     [
      3,
      6,
-     "Aniversário de Maracanaú (título de notícia oficial da Prefeitura)"
+     "Aniversário de Maracanaú (Lei Orgânica do Município, art. 276; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
+    ],
+    [
+     3,
+     19,
+     "São José (feriado municipal, Lei Orgânica do Município, art. 276; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
     ],
     [
      3,
@@ -1129,7 +1144,7 @@
      "Santo Antônio (Lei Orgânica do Município; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar. O dia 6/3 foi localizado em notícia da Prefeitura, só pelo título."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas nos calendários da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) e de 2026 (Portaria TRT7.GP 518/2025) não entram no cálculo e aparecem como sugestão a confirmar."
   },
   {
    "id": "ce-quixada",
@@ -1141,7 +1156,12 @@
     [
      2,
      11,
-     "Padroeira de Quixadá (Lei Municipal 1.960/2000; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
+     "Padroeira de Quixadá (Lei Municipal 3.018/2020; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
+    ],
+    [
+     3,
+     19,
+     "São José (feriado municipal, Lei Municipal 3.018/2020; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
     ],
     [
      3,
@@ -1151,10 +1171,10 @@
     [
      10,
      27,
-     "Dia do Município de Quixadá (Lei Municipal 1.960/2000; Portaria TRT7.GP 158/2021, calendário da Justiça do Trabalho de 2022)"
+     "Dia do Município de Quixadá (Lei Municipal 3.018/2020; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas localizadas no calendário da Justiça do Trabalho de 2022 (Portaria TRT7.GP 158/2021) não entram no cálculo e aparecem como sugestão a confirmar. Atenção: a Lei Municipal 1.960/2000, citada nesse calendário, foi revogada pela Lei Municipal 3.018/2020, cujo texto com as datas não abriu."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. As datas da Lei Municipal 3.018/2020, conforme o calendário da Justiça do Trabalho de 2026 (Portaria TRT7.GP 518/2025), não entram no cálculo e aparecem como sugestão a confirmar."
   },
   {
    "id": "ce-sobral",
@@ -1163,6 +1183,11 @@
    "trf": "TRF5",
    "fer": [],
    "conf": [
+    [
+     3,
+     19,
+     "São José (feriado municipal, Lei Municipal 2.577/2025; Portaria TRT7.GP 518/2025, calendário da Justiça do Trabalho de 2026)"
+    ],
     [
      3,
      25,
@@ -1174,7 +1199,7 @@
      "Dia do Município de Sobral (Lei Municipal 2.338/2023)"
     ]
    ],
-   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. A Lei Municipal 2.338/2023 fixa como feriados de Sobral 5/7, 8/12, a Sexta-Feira da Paixão e Corpus Christi, e permite que a Prefeitura antecipe ou adie por decreto as datas fixas. A Sexta-Feira da Paixão e 8/12 já entram no cálculo como feriados da Justiça Federal. O dia 5/7 não entra e aparece como sugestão a confirmar."
+   "pendente": "A portaria de feriados desta subseção da Justiça Federal no Ceará não pôde ser aberta. A Lei Municipal 2.338/2023 fixa como feriados de Sobral 5/7, 8/12, a Sexta-Feira da Paixão e Corpus Christi, e permite que a Prefeitura antecipe ou adie por decreto as datas fixas. A Sexta-Feira da Paixão e 8/12 já entram no cálculo como feriados da Justiça Federal. Os dias 5/7 e 19/3 (este previsto na Lei Municipal 2.577/2025, conforme o calendário da Justiça do Trabalho de 2026, Portaria TRT7.GP 518/2025) não entram e aparecem como sugestão a confirmar."
   },
   {
    "id": "ce-taua",
