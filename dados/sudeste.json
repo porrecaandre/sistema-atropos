@@ -1,8 +1,8 @@
 {
  "regiao": "sudeste",
  "nome": "Sudeste",
- "atualizado_em": "2026-12-27",
- "verificado_em": "2027-01-01",
+ "atualizado_em": "2027-01-02",
+ "verificado_em": "2027-01-02",
  "tribunais": {
   "TRF2": {
    "nome": "TRF da 2ª Região",
@@ -20,18 +20,7 @@
     "2026-10-30": {
      "n": "Dia do Servidor, ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-05-27",
-     "Corpus Christi"
-    ],
-    [
-     "2027-10-29",
-     "Dia do Servidor (se transferido)"
-    ]
-   ],
-   "pendente_ano": 2027
+   }
   },
   "TRF3": {
    "nome": "TRF da 3ª Região",
@@ -131,6 +120,16 @@
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria PRES/TRF2 603/2026)",
+     "red": true
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria PRES/TRF2 603/2026)"
     }
    }
   },
@@ -857,14 +856,11 @@
     },
     "2026-02-13": {
      "n": "Suspensão do expediente (Portarias PRES/TRF2 17 e 78/2026)"
+    },
+    "2027-01-20": {
+     "n": "São Sebastião (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-01-20",
-     "São Sebastião (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-angradosreis",
@@ -885,14 +881,11 @@
     },
     "2026-04-06": {
      "n": "São Benedito (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-03-29": {
+     "n": "São Benedito (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-04-06",
-     "São Benedito (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-barradopirai",
@@ -910,14 +903,14 @@
    "dias": {
     "2026-03-10": {
      "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-03-10": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-07-26": {
+     "n": "N. Sra. de Sant'Ana (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-03-10",
-     "Aniversário da cidade (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-camposdosgoytacazes",
@@ -938,18 +931,14 @@
     },
     "2026-08-06": {
      "n": "São Salvador (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-01-15": {
+     "n": "Santo Amaro (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-08-06": {
+     "n": "São Salvador (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-01-15",
-     "Santo Amaro (provável)"
-    ],
-    [
-     "2027-08-06",
-     "São Salvador (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-itaborai",
@@ -970,18 +959,11 @@
     },
     "2026-06-24": {
      "n": "São João (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-06-24": {
+     "n": "São João (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-05-22",
-     "Aniversário da cidade (provável)"
-    ],
-    [
-     "2027-06-24",
-     "São João (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-itaperuna",
@@ -999,14 +981,14 @@
    "dias": {
     "2026-03-19": {
      "n": "São José (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-03-19": {
+     "n": "São José (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-05-10": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-03-19",
-     "São José (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-macae",
@@ -1027,18 +1009,14 @@
     },
     "2026-07-29": {
      "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-06-24": {
+     "n": "São João (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-07-29": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-06-24",
-     "São João (provável)"
-    ],
-    [
-     "2027-07-29",
-     "Aniversário da cidade (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-mage",
@@ -1059,18 +1037,14 @@
     },
     "2026-09-15": {
      "n": "N. Sra. da Piedade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-06-09": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-09-15": {
+     "n": "N. Sra. da Piedade (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-06-09",
-     "Aniversário da cidade (provável)"
-    ],
-    [
-     "2027-09-15",
-     "N. Sra. da Piedade (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-niteroi",
@@ -1088,14 +1062,11 @@
    "dias": {
     "2026-06-24": {
      "n": "São João (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-06-24": {
+     "n": "São João (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-06-24",
-     "São João (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-petropolis",
@@ -1119,22 +1090,17 @@
     },
     "2026-10-19": {
      "n": "São Pedro de Alcântara (Portaria PRES/TRF2 476/2026)"
+    },
+    "2027-03-16": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-06-29": {
+     "n": "Dia do Colono (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-10-19": {
+     "n": "São Pedro de Alcântara (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-03-16",
-     "Aniversário da cidade (provável)"
-    ],
-    [
-     "2027-06-29",
-     "Dia do Colono (provável)"
-    ],
-    [
-     "2027-10-19",
-     "São Pedro de Alcântara (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-resende",
@@ -1152,14 +1118,11 @@
    "dias": {
     "2026-09-29": {
      "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-09-29": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-09-29",
-     "Aniversário da cidade (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-saogoncalo",
@@ -1181,14 +1144,11 @@
     "2026-12-03": {
      "n": "Expediente e prazos suspensos (Portaria PRES TRF2 607/2026)",
      "susp": true
+    },
+    "2027-09-22": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-09-22",
-     "Aniversário da cidade (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-saojoaodemeriti",
@@ -1209,18 +1169,11 @@
     },
     "2026-08-21": {
      "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-06-24": {
+     "n": "São João (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-06-24",
-     "São João (provável)"
-    ],
-    [
-     "2027-08-21",
-     "Aniversário da cidade (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-saopedrodaaldeia",
@@ -1238,14 +1191,11 @@
    "dias": {
     "2026-06-29": {
      "n": "São Pedro (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-06-29": {
+     "n": "São Pedro (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-06-29",
-     "São Pedro (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-teresopolis",
@@ -1266,18 +1216,14 @@
     },
     "2026-10-15": {
      "n": "Santa Teresa (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-07-06": {
+     "n": "Aniversário da cidade (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-10-15": {
+     "n": "Santa Teresa (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-07-06",
-     "Aniversário da cidade (provável)"
-    ],
-    [
-     "2027-10-15",
-     "Santa Teresa (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-tresrios",
@@ -1295,14 +1241,11 @@
    "dias": {
     "2026-01-20": {
      "n": "São Sebastião (Portaria PRES/TRF2 844/2025)"
+    },
+    "2027-01-20": {
+     "n": "São Sebastião (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-01-20",
-     "São Sebastião (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-voltaredonda",
@@ -1324,13 +1267,7 @@
     "2026-07-17": {
      "n": "Aniversário da cidade (Portaria PRES/TRF2 844/2025)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-07-17",
-     "Aniversário da cidade (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "rj-duquedecaxias",
@@ -2830,6 +2767,18 @@
    "locais": [
     "sp-saopaulo"
    ]
+  },
+  {
+   "texto": "<b>TRF2 (2º grau), feriados de 2027.</b> As datas de 2027 aplicadas no Rio de Janeiro são as da Portaria PRES/TRF2 603/2026, editada para a Seção Judiciária. Não foi localizada a portaria de 2027 própria da sede do Tribunal: nos processos de 2º grau, confira os pontos facultativos (Quarta-feira de Cinzas, 10/2; Corpus Christi, 27/5; Dia do Servidor, 28/10) e o feriado municipal de 20/1.",
+   "desde": "2027-01-02",
+   "ate": "2027-12-31",
+   "ufs": [
+    "RJ"
+   ],
+   "locais": [
+    "trf2"
+   ],
+   "trf": "TRF2"
   }
  ],
  "nacional": {

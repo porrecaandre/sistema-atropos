@@ -67,18 +67,7 @@
     "2026-10-30": {
      "n": "Dia do Servidor, ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-05-27",
-     "Corpus Christi"
-    ],
-    [
-     "2027-10-29",
-     "Dia do Servidor (se transferido)"
-    ]
-   ],
-   "pendente_ano": 2027
+   }
   },
   "TRF3": {
    "nome": "TRF da 3ª Região",
@@ -225,6 +214,16 @@
     },
     "2026-12-07": {
      "n": "Ponto facultativo (Portarias PRES/TRF2 30 e 31/2026)"
+    },
+    "2027-02-10": {
+     "n": "Quarta-feira de Cinzas, ponto facultativo (Portaria PRES/TRF2 603/2026)",
+     "red": true
+    },
+    "2027-05-27": {
+     "n": "Corpus Christi, ponto facultativo (Portaria PRES/TRF2 603/2026)"
+    },
+    "2027-10-28": {
+     "n": "Dia do Servidor Público, ponto facultativo (Portaria PRES/TRF2 603/2026)"
     }
    }
   },
@@ -280,14 +279,11 @@
     },
     "2026-02-13": {
      "n": "Suspensão do expediente (Portarias PRES/TRF2 17 e 78/2026)"
+    },
+    "2027-01-20": {
+     "n": "São Sebastião (Portaria PRES/TRF2 603/2026)"
     }
-   },
-   "provaveis": [
-    [
-     "2027-01-20",
-     "São Sebastião (provável)"
-    ]
-   ]
+   }
   },
   {
    "id": "trf3",
@@ -439,6 +435,18 @@
    "trf": "TRF2"
   },
   {
+   "texto": "<b>TRF2 (2º grau), feriados de 2027.</b> As datas de 2027 aplicadas no Rio de Janeiro são as da Portaria PRES/TRF2 603/2026, editada para a Seção Judiciária. Não foi localizada a portaria de 2027 própria da sede do Tribunal: nos processos de 2º grau, confira os pontos facultativos (Quarta-feira de Cinzas, 10/2; Corpus Christi, 27/5; Dia do Servidor, 28/10) e o feriado municipal de 20/1.",
+   "desde": "2027-01-02",
+   "ate": "2027-12-31",
+   "ufs": [
+    "RJ"
+   ],
+   "locais": [
+    "trf2"
+   ],
+   "trf": "TRF2"
+  },
+  {
    "texto": "<b>Caixa Econômica Federal (TRF3, 2º grau).</b> Prazos processuais suspensos de 7 a 11/12/2026 nos processos de 2º grau do TRF3 em que a Caixa é parte ou interessada, por indisponibilidade dos sistemas da Caixa (Portaria CATRF3R 66/2026). Situações ligadas a 4/12/2026 ficam a critério do relator; não alcança atos urgentes. A suspensão não entra no cálculo geral: acrescente os dias manualmente nesses processos.",
    "desde": "2026-12-07",
    "ate": "2026-12-11",
@@ -531,8 +539,8 @@
    "trf": "TRF6"
   }
  ],
- "atualizado_em": "2026-12-30",
- "verificado_em": "2027-01-01",
+ "atualizado_em": "2027-01-02",
+ "verificado_em": "2027-01-02",
  "nacional": {
   "atualizado_em": "2026-12-04",
   "dias": {
